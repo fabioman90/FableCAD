@@ -1,6 +1,8 @@
 name: FableCAD Windows installer
 on:
   workflow_dispatch:
+  push:
+    branches: [main]
   pull_request:
     branches: [main]
     paths:
@@ -38,15 +40,18 @@ jobs:
           python -m pip install ezdxf==1.4.5 pypdfium2==5.15.2 pyclipr==0.1.8 vtracer==0.6.15 cadquery-ocp-novtk==8.0.1.1.0 pyinstaller==6.22.3
           if ($LASTEXITCODE) { exit $LASTEXITCODE }
 
+      - name: Set up the x64 MSVC environment
+        uses: ilammy/msvc-dev-cmd@v1
+        with:
+          arch: x64
+
       - name: Build and deploy the editor
         shell: pwsh
-        env:
-          CXXFLAGS: /MP
         run: |
           $ErrorActionPreference = 'Stop'
-          cmake -S . -B generated -G 'Visual Studio 17 2022' -A x64 "-DBOOST_ROOT=$PWD/boost_1_87_0" -DBUILD_TESTS=OFF -DLIBRECAD_ENABLE_OPENTYPE=OFF -DFABLECAD_EDITION_YEAR=2027
+          cmake -S . -B generated -G Ninja -DCMAKE_BUILD_TYPE=Release "-DBOOST_ROOT=$PWD/boost_1_87_0" -DBUILD_TESTS=OFF -DLIBRECAD_ENABLE_OPENTYPE=OFF -DFABLECAD_EDITION_YEAR=2027
           if ($LASTEXITCODE) { exit $LASTEXITCODE }
-          cmake --build generated --config Release --parallel 3
+          cmake --build generated --parallel 4
           if ($LASTEXITCODE) { exit $LASTEXITCODE }
           cmake --install generated --config Release --prefix "$PWD/staging"
           if ($LASTEXITCODE) { exit $LASTEXITCODE }
