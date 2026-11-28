@@ -49,6 +49,10 @@ jobs:
         shell: bash
         run: |
           set -e
+          msvc_bin="$(cygpath -u "$VCToolsInstallDir")/bin/Hostx64/x64"
+          test -f "$msvc_bin/link.exe"
+          export PATH="$msvc_bin:$PATH"
+          export CARGO_TARGET_X86_64_PC_WINDOWS_MSVC_LINKER="$(cygpath -m "$msvc_bin/link.exe")"
           sh libraries/acadrust_bridge/build-experimental.sh windows-bridge
           mkdir -p staging/bin
           cp windows-bridge/release/fablecad-acadrust.exe staging/bin/
