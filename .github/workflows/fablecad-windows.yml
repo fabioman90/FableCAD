@@ -45,6 +45,14 @@ jobs:
         with:
           arch: x64
 
+      - name: Build the DWG bridge
+        shell: bash
+        run: |
+          set -e
+          sh libraries/acadrust_bridge/build-experimental.sh windows-bridge
+          mkdir -p staging/bin
+          cp windows-bridge/release/fablecad-acadrust.exe staging/bin/
+
       - name: Build and deploy the editor
         shell: pwsh
         run: |
@@ -61,13 +69,6 @@ jobs:
           if (!(Test-Path staging/bin/platforms/qwindows.dll) -or !(Test-Path staging/bin/iconengines/lc_svgiconengine.dll)) {
             throw 'The Windows package is missing a required Qt plugin.'
           }
-
-      - name: Build the DWG bridge
-        shell: bash
-        run: |
-          set -e
-          sh libraries/acadrust_bridge/build-experimental.sh windows-bridge
-          cp windows-bridge/release/fablecad-acadrust.exe staging/bin/
 
       - name: Bundle the drawing tools
         shell: pwsh

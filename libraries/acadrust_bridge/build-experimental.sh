@@ -22,7 +22,16 @@ tar -xf "$archive" -C "$scratch"
 crate="$scratch/acadrust-$version"
 (
     cd "$crate"
-    patch -p1 < "$bridge_dir/acadrust-$version.patch"
+    patch_file="$bridge_dir/acadrust-$version.patch"
+    if command -v cygpath >/dev/null 2>&1; then
+        # Git for Windows patch can translate CRLF in the input file.
+        source=src/io/dwg/dwg_stream_writers/object_writer/mod.rs
+        sed "s/$(printf '\r')$//" "$source" > "$scratch/object-writer.rs"
+        mv "$scratch/object-writer.rs" "$source"
+        sed "s/$(printf '\r')$//" "$patch_file" > "$scratch/acadrust.patch"
+        patch_file="$scratch/acadrust.patch"
+    fi
+    patch -p1 < "$patch_file"
 )
 if command -v cygpath >/dev/null 2>&1; then
     crate=$(cygpath -m "$crate")
