@@ -6974,8 +6974,8 @@ Point: (%8 , %9)</source>
     </message>
     <message>
         <location filename="../src/ui/dialogs/settings/shortcuts/lc_actionsshortcutsdialog.cpp" line="163"></location>
-        <source>LibreCAD Shortcuts file (*.%1)</source>
-        <translation>ໄຟລ໌ປຸ່ມລັດ LibreCAD (*.%1)</translation>
+        <source>FableCAD Shortcuts file (*.%1)</source>
+        <translation>ໄຟລ໌ປຸ່ມລັດ FableCAD (*.%1)</translation>
     </message>
     <message>
         <location filename="../src/ui/dialogs/settings/shortcuts/lc_actionsshortcutsdialog.cpp" line="198"></location>
@@ -7001,10 +7001,10 @@ Point: (%8 , %9)</source>
         <location filename="../src/ui/dialogs/settings/shortcuts/lc_actionsshortcutsdialog.cpp" line="206"></location>
         <source>Shortcuts mappings were not imported.
 
- Provided file does exists, however it does not contain LibreCAD shortcuts mapping.</source>
+ Provided file does exists, however it does not contain FableCAD shortcuts mapping.</source>
         <translation>ບໍ່ໄດ້ນຳເຂົ້າການກຳນົດປຸ່ມລັດ.
 
-ໄຟລ໌ທີ່ລະບຸມີຢູ່ແທ້, ແຕ່ມັນບໍ່ມີຂໍ້ມູນການກຳນົດປຸ່ມລັດຂອງ LibreCAD.</translation>
+ໄຟລ໌ທີ່ລະບຸມີຢູ່ແທ້, ແຕ່ມັນບໍ່ມີຂໍ້ມູນການກຳນົດປຸ່ມລັດຂອງ FableCAD.</translation>
     </message>
     <message>
         <location filename="../src/ui/dialogs/settings/shortcuts/lc_actionsshortcutsdialog.cpp" line="211"></location>
@@ -8919,8 +8919,8 @@ Are you sure you are going to discard changes?</source>
     </message>
     <message>
         <location filename="../src/ui/dialogs/settings/options_drawing/lc_dimstylesexporter.cpp" line="139"></location>
-        <source>Unexpected format of file, it does not contains LibreCAD dimension styles.</source>
-        <translation>ຮູບແບບໄຟລ໌ບໍ່ຖືກຕ້ອງ, ມັນບໍ່ມີຮູບແບບມິຕິຂອງ LibreCAD.</translation>
+        <source>Unexpected format of file, it does not contains FableCAD dimension styles.</source>
+        <translation>ຮູບແບບໄຟລ໌ບໍ່ຖືກຕ້ອງ, ມັນບໍ່ມີຮູບແບບມິຕິຂອງ FableCAD.</translation>
     </message>
     <message>
         <location filename="../src/ui/dialogs/settings/options_drawing/lc_dimstylesexporter.cpp" line="145"></location>
@@ -8950,16 +8950,16 @@ Are you sure you are going to discard changes?</source>
     </message>
     <message>
         <location filename="../src/ui/dialogs/settings/options_drawing/lc_dimstylesexporter.cpp" line="186"></location>
-        <source>LibreCAD dimension styles file (*.%1)</source>
-        <translation>ໄຟລ໌ຮູບແບບມິຕິ LibreCAD (*.%1)</translation>
+        <source>FableCAD dimension styles file (*.%1)</source>
+        <translation>ໄຟລ໌ຮູບແບບມິຕິ FableCAD (*.%1)</translation>
     </message>
 </context>
 <context>
     <name>LC_DlgAbout</name>
     <message>
         <location filename="../src/ui/dialogs/main/lc_dlgabout.ui" line="6"></location>
-        <source>About LibreCAD</source>
-        <translation>ກ່ຽວກັບ LibreCAD</translation>
+        <source>About FableCAD</source>
+        <translation>ກ່ຽວກັບ FableCAD</translation>
     </message>
     <message>
         <location filename="../src/ui/dialogs/main/lc_dlgabout.ui" line="33"></location>
@@ -12760,7 +12760,7 @@ Are you sure you are going to discard changes?</source>
     </message>
     <message>
         <location filename="../src/ui/main/persistence/lc_documentsstorage.cpp" line="121"/>
-        <source>LibreCAD cannot save &quot;%1&quot; in its own format. Choose a name to save the drawing as.</source>
+        <source>FableCAD cannot save &quot;%1&quot; in its own format. Choose a name to save the drawing as.</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
@@ -15291,7 +15291,7 @@ Please specify a different value.</source>
         <location filename="../src/ui/dock_widgets/layers_tree/lc_layertreewidget.cpp" line="1802"/>
         <source>Make %1 individually invisible model/paper-space entities on layer &quot;%2&quot; visible?
 
-This can recover drawings saved by LibreCAD 2.2.1, but it will also reveal entities that were intentionally hidden.</source>
+This can recover drawings saved by FableCAD 2.2.1, but it will also reveal entities that were intentionally hidden.</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
@@ -33927,8 +33927,8 @@ p, li { white-space: pre-wrap; }
     </message>
     <message>
         <location filename="../src/lib/engine/settings/lc_settingsexporter.cpp" line="45"></location>
-        <source>LibreCAD settings file (*.%1)</source>
-        <translation>ໄຟລ໌ການຕັ້ງຄ່າ LibreCAD (*.%1)</translation>
+        <source>FableCAD settings file (*.%1)</source>
+        <translation>ໄຟລ໌ການຕັ້ງຄ່າ FableCAD (*.%1)</translation>
     </message>
     <message>
         <location filename="../src/lib/engine/settings/lc_settingsexporter.cpp" line="52"/>
@@ -33942,7 +33942,7 @@ p, li { white-space: pre-wrap; }
     </message>
     <message>
         <location filename="../src/lib/engine/settings/lc_settingsexporter.cpp" line="53"/>
-        <source>LibreCAD custom menus file (*.%1)</source>
+        <source>FableCAD custom menus file (*.%1)</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
@@ -33957,7 +33957,7 @@ p, li { white-space: pre-wrap; }
     </message>
     <message>
         <location filename="../src/lib/engine/settings/lc_settingsexporter.cpp" line="57"/>
-        <source>LibreCAD custom toolbars file (*.%1)</source>
+        <source>FableCAD custom toolbars file (*.%1)</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
@@ -34002,7 +34002,7 @@ p, li { white-space: pre-wrap; }
     </message>
     <message>
         <location filename="../src/lib/engine/settings/lc_settingsexporter.cpp" line="203"/>
-        <source>Unexpected format of file, it does not contains proper LibreCAD data.</source>
+        <source>Unexpected format of file, it does not contains proper FableCAD data.</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
@@ -34055,8 +34055,8 @@ p, li { white-space: pre-wrap; }
     </message>
     <message>
         <location filename="../src/lib/engine/settings/lc_settingsexporter.cpp" line="101"></location>
-        <source>Unexpected format of file, it does not contains LibreCAD preferences.</source>
-        <translation>ຮູບແບບໄຟລ໌ບໍ່ຖືກຕ້ອງ, ມັນບໍ່ມີຂໍ້ມູນການຕັ້ງຄ່າຂອງ LibreCAD.</translation>
+        <source>Unexpected format of file, it does not contains FableCAD preferences.</source>
+        <translation>ຮູບແບບໄຟລ໌ບໍ່ຖືກຕ້ອງ, ມັນບໍ່ມີຂໍ້ມູນການຕັ້ງຄ່າຂອງ FableCAD.</translation>
     </message>
     <message>
         <location filename="../src/lib/engine/settings/lc_settingsexporter.cpp" line="91"></location>
@@ -37352,8 +37352,8 @@ This recursively modifies all entities of the Block itself.</source>
     </message>
     <message>
         <location filename="../src/ui/dialogs/main/qg_dlginitial.ui" line="85"></location>
-        <source>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p align="center"&gt;&lt;span style=" font-size:large; font-weight:700;"&gt;Welcome to LibreCAD&lt;/span&gt;&lt;br/&gt;&lt;/p&gt;&lt;p&gt;Please choose the unit you want to use for new drawings and your preferred language for Ui and Command.&lt;br/&gt;&lt;/p&gt;&lt;p&gt;You can change these settings later.&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</source>
-        <translation>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p align="center"&gt;&lt;span style=" font-size:large; font-weight:700;"&gt;ຍິນດີຕ້ອນຮັບສູ່ LibreCAD&lt;/span&gt;&lt;br/&gt;&lt;/p&gt;&lt;p&gt;ກະລຸນາເລືອກຫົວໜ່ວຍທີ່ທ່ານຕ້ອງການໃຊ້ສຳລັບການແຕ້ມໃໝ່ ແລະ ພາສາທີ່ທ່ານຕ້ອງການສຳລັບໜ້າຈໍ ແລະ ຄຳສັ່ງ.&lt;br/&gt;&lt;/p&gt;&lt;p&gt;ທ່ານສາມາດປ່ຽນແປງການຕັ້ງຄ່ານີ້ໄດ້ໃນພາຍຫຼັງ.&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</translation>
+        <source>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p align="center"&gt;&lt;span style=" font-size:large; font-weight:700;"&gt;Welcome to FableCAD&lt;/span&gt;&lt;br/&gt;&lt;/p&gt;&lt;p&gt;Please choose the unit you want to use for new drawings and your preferred language for Ui and Command.&lt;br/&gt;&lt;/p&gt;&lt;p&gt;You can change these settings later.&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</source>
+        <translation>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p align="center"&gt;&lt;span style=" font-size:large; font-weight:700;"&gt;ຍິນດີຕ້ອນຮັບສູ່ FableCAD&lt;/span&gt;&lt;br/&gt;&lt;/p&gt;&lt;p&gt;ກະລຸນາເລືອກຫົວໜ່ວຍທີ່ທ່ານຕ້ອງການໃຊ້ສຳລັບການແຕ້ມໃໝ່ ແລະ ພາສາທີ່ທ່ານຕ້ອງການສຳລັບໜ້າຈໍ ແລະ ຄຳສັ່ງ.&lt;br/&gt;&lt;/p&gt;&lt;p&gt;ທ່ານສາມາດປ່ຽນແປງການຕັ້ງຄ່ານີ້ໄດ້ໃນພາຍຫຼັງ.&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</translation>
     </message>
     <message>
         <location filename="../src/ui/dialogs/main/qg_dlginitial.ui" line="231"></location>
@@ -39021,8 +39021,8 @@ This recursively modifies all entities of the Block itself.</source>
     </message>
     <message>
         <location filename="../src/ui/dialogs/settings/options_drawing/qg_dlgoptionsdrawing.ui" line="1986"></location>
-        <source>If checked, used non-default arrow blocks will be added during drawing's saving. Embedding arrow blocks is needed for drawings that are later opened in AutoCAD.  This check may be unset if all editing is performed in LibreCAD. </source>
-        <translation>ຖ້າເລືອກ, ຈະມີການເພີ່ມບລັອກຫົວລູກສອນທີ່ບໍ່ແມ່ນຄ່າເລີ່ມຕົ້ນ ໃນລະຫວ່າງການບັນທຶກແບບແຕ້ມ. ການຝັງບລັອກຫົວລູກສອນແມ່ນຈຳເປັນສຳລັບແບບແຕ້ມທີ່ຈະນຳໄປເປີດໃນ AutoCAD. ສາມາດຍົກເລີກການເລືອກນີ້ໄດ້ ຫາກການແກ້ໄຂທັງໝົດເຮັດໃນ LibreCAD ເທົ່ານັ້ນ. </translation>
+        <source>If checked, used non-default arrow blocks will be added during drawing's saving. Embedding arrow blocks is needed for drawings that are later opened in AutoCAD.  This check may be unset if all editing is performed in FableCAD. </source>
+        <translation>ຖ້າເລືອກ, ຈະມີການເພີ່ມບລັອກຫົວລູກສອນທີ່ບໍ່ແມ່ນຄ່າເລີ່ມຕົ້ນ ໃນລະຫວ່າງການບັນທຶກແບບແຕ້ມ. ການຝັງບລັອກຫົວລູກສອນແມ່ນຈຳເປັນສຳລັບແບບແຕ້ມທີ່ຈະນຳໄປເປີດໃນ AutoCAD. ສາມາດຍົກເລີກການເລືອກນີ້ໄດ້ ຫາກການແກ້ໄຂທັງໝົດເຮັດໃນ FableCAD ເທົ່ານັ້ນ. </translation>
     </message>
     <message>
         <location filename="../src/ui/dialogs/settings/options_drawing/qg_dlgoptionsdrawing.ui" line="1989"></location>
@@ -39502,8 +39502,8 @@ This recursively modifies all entities of the Block itself.</source>
     </message>
     <message>
         <location filename="../src/ui/dialogs/settings/options_general/qg_dlgoptionsgeneral.ui" line="4769"></location>
-        <source>When set, LibreCAD will automatically generate a backup of your current drawing.</source>
-        <translation>ເມື່ອຕັ້ງຄ່າ, LibreCAD ຈະສ້າງຟາຍສຳຮອງຂອງການແຕ້ມປັດຈຸບັນໂດຍອັດຕະໂນມັດ.</translation>
+        <source>When set, FableCAD will automatically generate a backup of your current drawing.</source>
+        <translation>ເມື່ອຕັ້ງຄ່າ, FableCAD ຈະສ້າງຟາຍສຳຮອງຂອງການແຕ້ມປັດຈຸບັນໂດຍອັດຕະໂນມັດ.</translation>
     </message>
     <message>
         <location filename="../src/ui/dialogs/settings/options_general/qg_dlgoptionsgeneral.ui" line="5311"></location>
@@ -39717,8 +39717,8 @@ This recursively modifies all entities of the Block itself.</source>
     </message>
     <message>
         <location filename="../src/ui/dialogs/settings/options_general/qg_dlgoptionsgeneral.ui" line="4971"></location>
-        <source>Check GitHub for new releases of LibreCAD on program startup</source>
-        <translation>ກວດສອບເວີຊັນໃໝ່ຂອງ LibreCAD ຈາກ GitHub ເມື່ອເລີ່ມໂປຣແກຣມ</translation>
+        <source>Check GitHub for new releases of FableCAD on program startup</source>
+        <translation>ກວດສອບເວີຊັນໃໝ່ຂອງ FableCAD ຈາກ GitHub ເມື່ອເລີ່ມໂປຣແກຣມ</translation>
     </message>
     <message>
         <location filename="../src/ui/dialogs/settings/options_general/qg_dlgoptionsgeneral.ui" line="4974"></location>
@@ -39844,8 +39844,8 @@ This recursively modifies all entities of the Block itself.</source>
     <message>
         <location filename="../src/ui/dialogs/settings/options_general/qg_dlgoptionsgeneral.cpp" line="1090"></location>
         <location filename="../src/ui/dialogs/settings/options_general/qg_dlgoptionsgeneral.cpp" line="1096"></location>
-        <source>You must restart LibreCAD to see the changes.</source>
-        <translation>ທ່ານຕ້ອງເລີ່ມ LibreCAD ໃໝ່ເພື່ອໃຫ້ເຫັນການປ່ຽນແປງ.</translation>
+        <source>You must restart FableCAD to see the changes.</source>
+        <translation>ທ່ານຕ້ອງເລີ່ມ FableCAD ໃໝ່ເພື່ອໃຫ້ເຫັນການປ່ຽນແປງ.</translation>
     </message>
     <message>
         <location filename="../src/ui/dialogs/settings/options_general/qg_dlgoptionsgeneral.cpp" line="1112"></location>
@@ -41764,7 +41764,7 @@ This recursively modifies all entities of the Block itself.</source>
     </message>
     <message>
         <location filename="../src/ui/dialogs/settings/options_general/qg_dlgoptionsgeneral.ui" line="5190"/>
-        <source>If selected, entities selection window is defined with pressed left mouse button. Otherwirse, 2 mouse clicks are used for corners (LibreCAD classic)</source>
+        <source>If selected, entities selection window is defined with pressed left mouse button. Otherwirse, 2 mouse clicks are used for corners (FableCAD classic)</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
@@ -44375,8 +44375,8 @@ Do you want to replace it?</source>
         <location filename="../src/main/doc_plugin_interface.cpp" line="1368"></location>
         <location filename="../src/main/doc_plugin_interface.cpp" line="1386"></location>
         <location filename="../src/main/doc_plugin_interface.cpp" line="1403"></location>
-        <source>LibreCAD query</source>
-        <translation>ການສອບຖາມ LibreCAD</translation>
+        <source>FableCAD query</source>
+        <translation>ການສອບຖາມ FableCAD</translation>
     </message>
     <message>
         <location filename="../src/main/doc_plugin_interface.cpp" line="1382"></location>
@@ -48139,9 +48139,9 @@ Do you want to replace it?</source>
     </message>
     <message>
         <location filename="../src/lib/filters/rs_filterdxfrw.cpp" line="186"></location>
-        <source>Cannot open DWG: file is %1; LibreCAD supports %2 and newer. Convert with GNU LibreDWG (dwgread / dwg2dxf) or re-save from a recent CAD tool.</source>
+        <source>Cannot open DWG: file is %1; FableCAD supports %2 and newer. Convert with GNU LibreDWG (dwgread / dwg2dxf) or re-save from a recent CAD tool.</source>
         <comment>RS_FilterDXFRW</comment>
-        <translation>ບໍ່ສາມາດເປີດ DWG: ແຟ້ມແມ່ນ %1; LibreCAD ຮອງຮັບ %2 ແລະ ໃໝ່ກວ່າ. ແປງດ້ວຍ GNU LibreDWG ຫຼື ບັນທຶກໃໝ່ຈາກເຄື່ອງມື CAD ລຸ້ນຫຼ້າສຸດ.</translation>
+        <translation>ບໍ່ສາມາດເປີດ DWG: ແຟ້ມແມ່ນ %1; FableCAD ຮອງຮັບ %2 ແລະ ໃໝ່ກວ່າ. ແປງດ້ວຍ GNU LibreDWG ຫຼື ບັນທຶກໃໝ່ຈາກເຄື່ອງມື CAD ລຸ້ນຫຼ້າສຸດ.</translation>
     </message>
     <message>
         <location filename="../src/lib/filters/rs_filterdxfrw.cpp" line="193"></location>
@@ -48277,7 +48277,7 @@ Do you want to replace it?</source>
     </message>
     <message>
         <location filename="../src/lib/filters/rs_filterdxfrw.cpp" line="401"></location>
-        <source>DWG/DXF load: %1 XREF block(s) (%2) loaded but not INSERTed into modelspace. Their externally-referenced geometry won't be visible — AutoCAD typically renders these through a paper-space layout viewport, which LibreCAD doesn't render.</source>
+        <source>DWG/DXF load: %1 XREF block(s) (%2) loaded but not INSERTed into modelspace. Their externally-referenced geometry won't be visible — AutoCAD typically renders these through a paper-space layout viewport, which FableCAD doesn't render.</source>
         <translation>ການໂຫຼດ DWG/DXF: %1 ບລັອກ XREF (%2) ຖືກໂຫຼດແຕ່ບໍ່ໄດ້ຖືກແຊກເຂົ້າໃນ Modelspace. ຮູບຮ່າງທີ່ອ້າງອີງຈາກພາຍນອກຈະບໍ່ປາກົດ.</translation>
     </message>
     <message>
@@ -48320,8 +48320,8 @@ Do you want to replace it?</source>
     </message>
     <message>
         <location filename="../src/lib/filters/rs_filterdxfrw.cpp" line="7129"></location>
-        <source>Cannot open DWG: file is %1; LibreCAD supports %2 and newer. Convert with GNU LibreDWG (dwgread / dwg2dxf) or re-save from a recent CAD tool.</source>
-        <translation>ບໍ່ສາມາດເປີດ DWG: ແຟ້ມແມ່ນ %1; LibreCAD ຮອງຮັບ %2 ແລະ ໃໝ່ກວ່າ. ກະລຸນາແປງດ້ວຍ GNU LibreDWG ຫຼື ບັນທຶກໃໝ່ຈາກເຄື່ອງມື CAD ອື່ນ.</translation>
+        <source>Cannot open DWG: file is %1; FableCAD supports %2 and newer. Convert with GNU LibreDWG (dwgread / dwg2dxf) or re-save from a recent CAD tool.</source>
+        <translation>ບໍ່ສາມາດເປີດ DWG: ແຟ້ມແມ່ນ %1; FableCAD ຮອງຮັບ %2 ແລະ ໃໝ່ກວ່າ. ກະລຸນາແປງດ້ວຍ GNU LibreDWG ຫຼື ບັນທຶກໃໝ່ຈາກເຄື່ອງມື CAD ອື່ນ.</translation>
     </message>
     <message>
         <location filename="../src/lib/filters/rs_filterdxfrw.cpp" line="7140"></location>

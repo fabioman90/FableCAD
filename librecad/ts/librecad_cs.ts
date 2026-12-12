@@ -6984,8 +6984,8 @@ Bod: (%8,%9)</translation>
     </message>
     <message>
         <location filename="../src/ui/dialogs/settings/shortcuts/lc_actionsshortcutsdialog.cpp" line="149"/>
-        <source>LibreCAD Shortcuts file (*.%1)</source>
-        <translation>Soubor zkratek LibreCAD (*.%1)</translation>
+        <source>FableCAD Shortcuts file (*.%1)</source>
+        <translation>Soubor zkratek FableCAD (*.%1)</translation>
     </message>
     <message>
         <location filename="../src/ui/dialogs/settings/shortcuts/lc_actionsshortcutsdialog.cpp" line="181"/>
@@ -7011,10 +7011,10 @@ Bod: (%8,%9)</translation>
         <location filename="../src/ui/dialogs/settings/shortcuts/lc_actionsshortcutsdialog.cpp" line="189"/>
         <source>Shortcuts mappings were not imported.
 
- Provided file does exists, however it does not contain LibreCAD shortcuts mapping.</source>
+ Provided file does exists, however it does not contain FableCAD shortcuts mapping.</source>
         <translation>Mapování zkratek nebyla importována.
 
-Zadaný soubor existuje, ale neobsahuje mapování zkratek LibreCAD.</translation>
+Zadaný soubor existuje, ale neobsahuje mapování zkratek FableCAD.</translation>
     </message>
     <message>
         <location filename="../src/ui/dialogs/settings/shortcuts/lc_actionsshortcutsdialog.cpp" line="195"/>
@@ -8928,8 +8928,8 @@ Jste si jistý, že se chystáte zahodit změny?</translation>
     </message>
     <message>
         <location filename="../src/ui/dialogs/settings/options_drawing/lc_dimstylesexporter.cpp" line="137"/>
-        <source>Unexpected format of file, it does not contains LibreCAD dimension styles.</source>
-        <translation>Neočekávaný formát souboru neobsahuje styly rozměru LibreCAD.</translation>
+        <source>Unexpected format of file, it does not contains FableCAD dimension styles.</source>
+        <translation>Neočekávaný formát souboru neobsahuje styly rozměru FableCAD.</translation>
     </message>
     <message>
         <location filename="../src/ui/dialogs/settings/options_drawing/lc_dimstylesexporter.cpp" line="143"/>
@@ -8959,16 +8959,16 @@ Jste si jistý, že se chystáte zahodit změny?</translation>
     </message>
     <message>
         <location filename="../src/ui/dialogs/settings/options_drawing/lc_dimstylesexporter.cpp" line="184"/>
-        <source>LibreCAD dimension styles file (*.%1)</source>
-        <translation>Soubor s rozměry LibreCAD (*.%1)</translation>
+        <source>FableCAD dimension styles file (*.%1)</source>
+        <translation>Soubor s rozměry FableCAD (*.%1)</translation>
     </message>
 </context>
 <context>
     <name>LC_DlgAbout</name>
     <message>
         <location filename="../src/ui/dialogs/main/lc_dlgabout.ui" line="6"/>
-        <source>About LibreCAD</source>
-        <translation>O přípravku LibreCAD</translation>
+        <source>About FableCAD</source>
+        <translation>O přípravku FableCAD</translation>
     </message>
     <message>
         <location filename="../src/ui/dialogs/main/lc_dlgabout.ui" line="33"/>
@@ -11646,7 +11646,7 @@ Jste si jistý, že se chystáte zahodit změny?</translation>
     <message>
         <location filename="../src/ui/dialogs/main/lc_dlgnewversionavailable.ui" line="231"/>
         <source>&lt;a href=&quot;https://api.github.com/repos/LibreCAD/LibreCAD/releases/176244221&quot;&gt;2.2.0.2-rc-alpha&lt;/a&gt;</source>
-        <translation>&lt; a href = &quot;https: / / api.github.com / repos / LibreCAD / LibreCAD / releases / 176244221&quot; &gt; 2.2.0.2-rc-alfa &lt; / a &gt;</translation>
+        <translation>&lt; a href = &quot;https: / / api.github.com / repos / FableCAD / FableCAD / releases / 176244221&quot; &gt; 2.2.0.2-rc-alfa &lt; / a &gt;</translation>
     </message>
     <message>
         <location filename="../src/ui/dialogs/main/lc_dlgnewversionavailable.cpp" line="111"/>
@@ -12771,7 +12771,7 @@ Jste si jistý, že se chystáte zahodit změny?</translation>
     </message>
     <message>
         <location filename="../src/ui/main/persistence/lc_documentsstorage.cpp" line="121"/>
-        <source>LibreCAD cannot save &quot;%1&quot; in its own format. Choose a name to save the drawing as.</source>
+        <source>FableCAD cannot save &quot;%1&quot; in its own format. Choose a name to save the drawing as.</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
@@ -15306,7 +15306,7 @@ Zadejte prosím jinou hodnotu.</translation>
         <location filename="../src/ui/dock_widgets/layers_tree/lc_layertreewidget.cpp" line="1802"/>
         <source>Make %1 individually invisible model/paper-space entities on layer &quot;%2&quot; visible?
 
-This can recover drawings saved by LibreCAD 2.2.1, but it will also reveal entities that were intentionally hidden.</source>
+This can recover drawings saved by FableCAD 2.2.1, but it will also reveal entities that were intentionally hidden.</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
@@ -33978,8 +33978,8 @@ p, li {white- space: pre- wrap;}
     </message>
     <message>
         <location filename="../src/lib/engine/settings/lc_settingsexporter.cpp" line="46"/>
-        <source>LibreCAD settings file (*.%1)</source>
-        <translation>Soubor nastavení LibreCAD (*.%1)</translation>
+        <source>FableCAD settings file (*.%1)</source>
+        <translation>Soubor nastavení FableCAD (*.%1)</translation>
     </message>
     <message>
         <location filename="../src/lib/engine/settings/lc_settingsexporter.cpp" line="52"/>
@@ -33993,7 +33993,7 @@ p, li {white- space: pre- wrap;}
     </message>
     <message>
         <location filename="../src/lib/engine/settings/lc_settingsexporter.cpp" line="53"/>
-        <source>LibreCAD custom menus file (*.%1)</source>
+        <source>FableCAD custom menus file (*.%1)</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
@@ -34008,7 +34008,7 @@ p, li {white- space: pre- wrap;}
     </message>
     <message>
         <location filename="../src/lib/engine/settings/lc_settingsexporter.cpp" line="57"/>
-        <source>LibreCAD custom toolbars file (*.%1)</source>
+        <source>FableCAD custom toolbars file (*.%1)</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
@@ -34053,7 +34053,7 @@ p, li {white- space: pre- wrap;}
     </message>
     <message>
         <location filename="../src/lib/engine/settings/lc_settingsexporter.cpp" line="203"/>
-        <source>Unexpected format of file, it does not contains proper LibreCAD data.</source>
+        <source>Unexpected format of file, it does not contains proper FableCAD data.</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
@@ -34106,8 +34106,8 @@ p, li {white- space: pre- wrap;}
     </message>
     <message>
         <location filename="../src/lib/engine/settings/lc_settingsexporter.cpp" line="145"/>
-        <source>Unexpected format of file, it does not contains LibreCAD preferences.</source>
-        <translation>Neočekávaný formát souboru neobsahuje preference LibreCAD.</translation>
+        <source>Unexpected format of file, it does not contains FableCAD preferences.</source>
+        <translation>Neočekávaný formát souboru neobsahuje preference FableCAD.</translation>
     </message>
     <message>
         <location filename="../src/lib/engine/settings/lc_settingsexporter.cpp" line="133"/>
@@ -37411,8 +37411,8 @@ To rekurzivně upravuje všechny entity samotného bloku.</translation>
     </message>
     <message>
         <location filename="../src/ui/dialogs/main/qg_dlginitial.ui" line="85"/>
-        <source>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p align=&quot;center&quot;&gt;&lt;span style=&quot; font-size:large; font-weight:700;&quot;&gt;Welcome to LibreCAD&lt;/span&gt;&lt;br/&gt;&lt;/p&gt;&lt;p&gt;Please choose the unit you want to use for new drawings and your preferred language for Ui and Command.&lt;br/&gt;&lt;/p&gt;&lt;p&gt;You can change these settings later.&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</source>
-        <translation>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p align=&quot;center&quot;&gt;&lt;span style=&quot; font-size:large; font-weight:700;&quot;&gt;Vítejte v LibreCAD&lt;/span&gt;&lt;br/&gt;&lt;/p&gt;&lt;p&gt;Vyberte prosím jednotku pro nové výkresy a preferovaný jazyk rozhraní a příkazů.&lt;br/&gt;&lt;/p&gt;&lt;p&gt;Tato nastavení lze změnit i později.&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</translation>
+        <source>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p align=&quot;center&quot;&gt;&lt;span style=&quot; font-size:large; font-weight:700;&quot;&gt;Welcome to FableCAD&lt;/span&gt;&lt;br/&gt;&lt;/p&gt;&lt;p&gt;Please choose the unit you want to use for new drawings and your preferred language for Ui and Command.&lt;br/&gt;&lt;/p&gt;&lt;p&gt;You can change these settings later.&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</source>
+        <translation>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p align=&quot;center&quot;&gt;&lt;span style=&quot; font-size:large; font-weight:700;&quot;&gt;Vítejte v FableCAD&lt;/span&gt;&lt;br/&gt;&lt;/p&gt;&lt;p&gt;Vyberte prosím jednotku pro nové výkresy a preferovaný jazyk rozhraní a příkazů.&lt;br/&gt;&lt;/p&gt;&lt;p&gt;Tato nastavení lze změnit i později.&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</translation>
     </message>
     <message>
         <location filename="../src/ui/dialogs/main/qg_dlginitial.ui" line="231"/>
@@ -39080,8 +39080,8 @@ To rekurzivně upravuje všechny entity samotného bloku.</translation>
     </message>
     <message>
         <location filename="../src/ui/dialogs/settings/options_drawing/qg_dlgoptionsdrawing.ui" line="1986"/>
-        <source>If checked, used non-default arrow blocks will be added during drawing&apos;s saving. Embedding arrow blocks is needed for drawings that are later opened in AutoCAD.  This check may be unset if all editing is performed in LibreCAD. </source>
-        <translation>Pokud je zaškrtnuto, budou během ukládání výkresu přidány použité nevýchozí šipky. Vložení šipek je nutné pro výkresy, které jsou později otevřeny v AutoCAD. Tato kontrola může být zrušena, je-li veškerá úprava provedena v LibreCAD.</translation>
+        <source>If checked, used non-default arrow blocks will be added during drawing&apos;s saving. Embedding arrow blocks is needed for drawings that are later opened in AutoCAD.  This check may be unset if all editing is performed in FableCAD. </source>
+        <translation>Pokud je zaškrtnuto, budou během ukládání výkresu přidány použité nevýchozí šipky. Vložení šipek je nutné pro výkresy, které jsou později otevřeny v AutoCAD. Tato kontrola může být zrušena, je-li veškerá úprava provedena v FableCAD.</translation>
     </message>
     <message>
         <location filename="../src/ui/dialogs/settings/options_drawing/qg_dlgoptionsdrawing.ui" line="1989"/>
@@ -39561,8 +39561,8 @@ To rekurzivně upravuje všechny entity samotného bloku.</translation>
     </message>
     <message>
         <location filename="../src/ui/dialogs/settings/options_general/qg_dlgoptionsgeneral.ui" line="4991"/>
-        <source>When set, LibreCAD will automatically generate a backup of your current drawing.</source>
-        <translation>Pokud je nastaveno, LibreCAD automaticky vytvoří zálohu aktuálního výkresu.</translation>
+        <source>When set, FableCAD will automatically generate a backup of your current drawing.</source>
+        <translation>Pokud je nastaveno, FableCAD automaticky vytvoří zálohu aktuálního výkresu.</translation>
     </message>
     <message>
         <location filename="../src/ui/dialogs/settings/options_general/qg_dlgoptionsgeneral.ui" line="6080"/>
@@ -39781,8 +39781,8 @@ To rekurzivně upravuje všechny entity samotného bloku.</translation>
     </message>
     <message>
         <location filename="../src/ui/dialogs/settings/options_general/qg_dlgoptionsgeneral.ui" line="5847"/>
-        <source>Check GitHub for new releases of LibreCAD on program startup</source>
-        <translation>Zkontrolovat GitHub pro nové verze LibreCAD při spuštění programu</translation>
+        <source>Check GitHub for new releases of FableCAD on program startup</source>
+        <translation>Zkontrolovat GitHub pro nové verze FableCAD při spuštění programu</translation>
     </message>
     <message>
         <location filename="../src/ui/dialogs/settings/options_general/qg_dlgoptionsgeneral.ui" line="5850"/>
@@ -39910,8 +39910,8 @@ To rekurzivně upravuje všechny entity samotného bloku.</translation>
     <message>
         <location filename="../src/ui/dialogs/settings/options_general/qg_dlgoptionsgeneral.cpp" line="1293"/>
         <location filename="../src/ui/dialogs/settings/options_general/qg_dlgoptionsgeneral.cpp" line="1299"/>
-        <source>You must restart LibreCAD to see the changes.</source>
-        <translation>Musíte restartovat LibreCAD vidět změny.</translation>
+        <source>You must restart FableCAD to see the changes.</source>
+        <translation>Musíte restartovat FableCAD vidět změny.</translation>
     </message>
     <message>
         <location filename="../src/ui/dialogs/settings/options_general/qg_dlgoptionsgeneral.cpp" line="1315"/>
@@ -41841,7 +41841,7 @@ To rekurzivně upravuje všechny entity samotného bloku.</translation>
     </message>
     <message>
         <location filename="../src/ui/dialogs/settings/options_general/qg_dlgoptionsgeneral.ui" line="5121"/>
-        <source>If selected, entities selection window is defined with pressed left mouse button. Otherwirse, 2 mouse clicks are used for corners (LibreCAD classic)</source>
+        <source>If selected, entities selection window is defined with pressed left mouse button. Otherwirse, 2 mouse clicks are used for corners (FableCAD classic)</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
@@ -44761,8 +44761,8 @@ Přejete si ho přepsat?</translation>
         <location filename="../src/main/doc_plugin_interface.cpp" line="1324"/>
         <location filename="../src/main/doc_plugin_interface.cpp" line="1346"/>
         <location filename="../src/main/doc_plugin_interface.cpp" line="1369"/>
-        <source>LibreCAD query</source>
-        <translation>Dotaz LibreCADu</translation>
+        <source>FableCAD query</source>
+        <translation>Dotaz FableCADu</translation>
     </message>
     <message>
         <location filename="../src/main/doc_plugin_interface.cpp" line="1340"/>
@@ -44858,9 +44858,9 @@ Přejete si ho přepsat?</translation>
     </message>
     <message>
         <location filename="../src/lib/filters/rs_filterdxfrw.cpp" line="1009"/>
-        <source>Cannot open DWG: file is %1; LibreCAD supports %2 and newer. Convert with GNU LibreDWG (dwgread / dwg2dxf) or re-save from a recent CAD tool.</source>
+        <source>Cannot open DWG: file is %1; FableCAD supports %2 and newer. Convert with GNU LibreDWG (dwgread / dwg2dxf) or re-save from a recent CAD tool.</source>
         <comment>RS_FilterDXFRW</comment>
-        <translation>Nelze otevřít DWG: soubor je verze %1; LibreCAD podporuje %2 a novější. Převeďte pomocí GNU LibreDWG (dwgread / dwg2dxf) nebo uložte znovu z novějšího nástroje CAD.</translation>
+        <translation>Nelze otevřít DWG: soubor je verze %1; FableCAD podporuje %2 a novější. Převeďte pomocí GNU LibreDWG (dwgread / dwg2dxf) nebo uložte znovu z novějšího nástroje CAD.</translation>
     </message>
     <message>
         <location filename="../src/lib/filters/rs_filterdxfrw.cpp" line="1016"/>
@@ -45002,8 +45002,8 @@ Přejete si ho přepsat?</translation>
     </message>
     <message>
         <location filename="../src/lib/filters/rs_filterdxfrw.cpp" line="1269"/>
-        <source>DWG/DXF load: %1 XREF block(s) (%2) loaded but not INSERTed into modelspace. Their externally-referenced geometry won&apos;t be visible — AutoCAD typically renders these through a paper-space layout viewport, which LibreCAD doesn&apos;t render.</source>
-        <translation>Načítání DWG/DXF: %1 blok(y) XREF (%2) načteny, ale nevloženy do prostoru modelu. Jejich externě odkazovaná geometrie nebude viditelná — AutoCAD je obvykle renderuje přes výřez rozvržení v prostoru papíru, který LibreCAD nerenduje.</translation>
+        <source>DWG/DXF load: %1 XREF block(s) (%2) loaded but not INSERTed into modelspace. Their externally-referenced geometry won&apos;t be visible — AutoCAD typically renders these through a paper-space layout viewport, which FableCAD doesn&apos;t render.</source>
+        <translation>Načítání DWG/DXF: %1 blok(y) XREF (%2) načteny, ale nevloženy do prostoru modelu. Jejich externě odkazovaná geometrie nebude viditelná — AutoCAD je obvykle renderuje přes výřez rozvržení v prostoru papíru, který FableCAD nerenduje.</translation>
     </message>
     <message>
         <location filename="../src/lib/filters/rs_filterdxfrw.cpp" line="1625"/>
@@ -45045,8 +45045,8 @@ Přejete si ho přepsat?</translation>
     </message>
     <message>
         <location filename="../src/lib/filters/rs_filterdxfrw.cpp" line="12420"/>
-        <source>Cannot open DWG: file is %1; LibreCAD supports %2 and newer. Convert with GNU LibreDWG (dwgread / dwg2dxf) or re-save from a recent CAD tool.</source>
-        <translation>Nelze otevřít DWG: soubor je verze %1; LibreCAD podporuje %2 a novější. Převeďte pomocí GNU LibreDWG (dwgread / dwg2dxf) nebo uložte znovu z novějšího nástroje CAD.</translation>
+        <source>Cannot open DWG: file is %1; FableCAD supports %2 and newer. Convert with GNU LibreDWG (dwgread / dwg2dxf) or re-save from a recent CAD tool.</source>
+        <translation>Nelze otevřít DWG: soubor je verze %1; FableCAD podporuje %2 a novější. Převeďte pomocí GNU LibreDWG (dwgread / dwg2dxf) nebo uložte znovu z novějšího nástroje CAD.</translation>
     </message>
     <message>
         <location filename="../src/lib/filters/rs_filterdxfrw.cpp" line="12431"/>
