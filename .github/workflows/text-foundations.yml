@@ -60,6 +60,8 @@ jobs:
           submodules: recursive
       - name: Install build dependencies
         run: |
+          # The runner image ships a packages.microsoft.com source that can fail with 403 and break apt.
+          sudo rm -f /etc/apt/sources.list.d/microsoft-prod.list /etc/apt/sources.list.d/microsoft-prod.sources
           sudo apt-get update
           sudo apt-get install -y cmake ninja-build pkg-config libboost-dev libmuparser-dev \
             qt6-base-dev qt6-declarative-dev qt6-svg-dev qt6-tools-dev \
