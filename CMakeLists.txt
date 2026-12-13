@@ -2596,7 +2596,9 @@ set(LIBRECAD_TRANSLATION_OPTIONS)
 if(Qt6_VERSION VERSION_GREATER_EQUAL 6.7)
     list(APPEND LIBRECAD_TRANSLATION_OPTIONS IMMEDIATE_CALL)
 endif()
+# Machine-translated drafts are marked unfinished; keep them out of the app.
 qt_add_translations(librecad ${LIBRECAD_TRANSLATION_OPTIONS}
+    LRELEASE_OPTIONS -nounfinished
     TS_FILE_DIR ${TS_DIR} TS_FILES ${TS_FILES}
     QM_FILES_OUTPUT_VARIABLE QM_FILES)
 # Keep the fallback catalogs and their build dependencies when also installing files.
@@ -2641,6 +2643,7 @@ add_subdirectory (plugins)
 
 add_custom_target(librecad_plugin_translations)
 qt_add_lrelease(librecad_plugin_translations TS_FILES ${PLUGIN_TS_FILES}
+    OPTIONS -nounfinished
     QM_FILES_OUTPUT_VARIABLE PLUGIN_QM_FILES)
 qt_add_resources(librecad "librecad_plugin_translations"
     PREFIX "/i18n" BASE "${CMAKE_CURRENT_BINARY_DIR}" FILES ${PLUGIN_QM_FILES})
