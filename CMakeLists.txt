@@ -1,5 +1,5 @@
 cmake_minimum_required (VERSION 3.28)
-project (LibreCAD VERSION 2.2.11)
+project (LibreCAD VERSION 2.2.12)
 
 set (CMAKE_CXX_STANDARD 17)
 set (CMAKE_CXX_STANDARD_REQUIRED ON)

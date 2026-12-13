@@ -1,14 +1,14 @@
 [Setup]
 AppId=FableCAD.2027
 AppName=FableCAD 2027
-AppVersion=2.2.11
+AppVersion=2.2.12
 AppPublisher=FableCAD
 DefaultDirName={localappdata}\Programs\FableCAD 2027
 DefaultGroupName=FableCAD 2027
 PrivilegesRequired=lowest
 ArchitecturesAllowed=x64compatible
 ArchitecturesInstallIn64BitMode=x64compatible
-OutputBaseFilename=FableCAD-2027-2.2.11-Windows-x64
+OutputBaseFilename=FableCAD-2027-2.2.12-Windows-x64
 SetupIconFile=..\librecad\res\images\fablecad.ico
 UninstallDisplayIcon={app}\FableCAD.exe
 LicenseFile=..\licenses\gpl-2.0.txt
