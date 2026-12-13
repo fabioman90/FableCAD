@@ -6995,8 +6995,8 @@ Point: (%8 , %9)</source>
     </message>
     <message>
         <location filename="../src/ui/dialogs/settings/shortcuts/lc_actionsshortcutsdialog.cpp" line="149"/>
-        <source>LibreCAD Shortcuts file (*.%1)</source>
-        <translation>LibreCADショートカットファイル (*.%1)</translation>
+        <source>FableCAD Shortcuts file (*.%1)</source>
+        <translation>FableCADショートカットファイル (*.%1)</translation>
     </message>
     <message>
         <location filename="../src/ui/dialogs/settings/shortcuts/lc_actionsshortcutsdialog.cpp" line="181"/>
@@ -7022,10 +7022,10 @@ Point: (%8 , %9)</source>
         <location filename="../src/ui/dialogs/settings/shortcuts/lc_actionsshortcutsdialog.cpp" line="189"/>
         <source>Shortcuts mappings were not imported.
 
- Provided file does exists, however it does not contain LibreCAD shortcuts mapping.</source>
+ Provided file does exists, however it does not contain FableCAD shortcuts mapping.</source>
         <translation>ショートカットの割り当てはインポートされませんでした。
 
-指定されたファイルは存在しますが、LibreCAD のショートカット割り当てが含まれていません。</translation>
+指定されたファイルは存在しますが、FableCAD のショートカット割り当てが含まれていません。</translation>
     </message>
     <message>
         <location filename="../src/ui/dialogs/settings/shortcuts/lc_actionsshortcutsdialog.cpp" line="195"/>
@@ -8940,8 +8940,8 @@ Are you sure you are going to discard changes?</source>
     </message>
     <message>
         <location filename="../src/ui/dialogs/settings/options_drawing/lc_dimstylesexporter.cpp" line="137"/>
-        <source>Unexpected format of file, it does not contains LibreCAD dimension styles.</source>
-        <translation>予期しないファイル形式です。LibreCADの寸法スタイルが含まれていません。</translation>
+        <source>Unexpected format of file, it does not contains FableCAD dimension styles.</source>
+        <translation>予期しないファイル形式です。FableCADの寸法スタイルが含まれていません。</translation>
     </message>
     <message>
         <location filename="../src/ui/dialogs/settings/options_drawing/lc_dimstylesexporter.cpp" line="143"/>
@@ -8971,16 +8971,16 @@ Are you sure you are going to discard changes?</source>
     </message>
     <message>
         <location filename="../src/ui/dialogs/settings/options_drawing/lc_dimstylesexporter.cpp" line="184"/>
-        <source>LibreCAD dimension styles file (*.%1)</source>
-        <translation>LibreCAD 寸法スタイルファイル (*.%1)</translation>
+        <source>FableCAD dimension styles file (*.%1)</source>
+        <translation>FableCAD 寸法スタイルファイル (*.%1)</translation>
     </message>
 </context>
 <context>
     <name>LC_DlgAbout</name>
     <message>
         <location filename="../src/ui/dialogs/main/lc_dlgabout.ui" line="6"/>
-        <source>About LibreCAD</source>
-        <translation>LibreCAD について</translation>
+        <source>About FableCAD</source>
+        <translation>FableCAD について</translation>
     </message>
     <message>
         <location filename="../src/ui/dialogs/main/lc_dlgabout.ui" line="33"/>
@@ -12783,7 +12783,7 @@ Are you sure you are going to discard changes?</source>
     </message>
     <message>
         <location filename="../src/ui/main/persistence/lc_documentsstorage.cpp" line="121"/>
-        <source>LibreCAD cannot save &quot;%1&quot; in its own format. Choose a name to save the drawing as.</source>
+        <source>FableCAD cannot save &quot;%1&quot; in its own format. Choose a name to save the drawing as.</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
@@ -15314,7 +15314,7 @@ Please specify a different value.</source>
         <location filename="../src/ui/dock_widgets/layers_tree/lc_layertreewidget.cpp" line="1802"/>
         <source>Make %1 individually invisible model/paper-space entities on layer &quot;%2&quot; visible?
 
-This can recover drawings saved by LibreCAD 2.2.1, but it will also reveal entities that were intentionally hidden.</source>
+This can recover drawings saved by FableCAD 2.2.1, but it will also reveal entities that were intentionally hidden.</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
@@ -21135,7 +21135,7 @@ This can recover drawings saved by LibreCAD 2.2.1, but it will also reveal entit
     <message>
         <location filename="../src/ui/main/init/lc_menufactory_main.cpp" line="135"/>
         <source>About</source>
-        <translation>LibreCAD について</translation>
+        <translation>FableCAD について</translation>
     </message>
     <message>
         <location filename="../src/ui/main/init/lc_menufactory_main.cpp" line="142"/>
@@ -33985,8 +33985,8 @@ p, li { white-space: pre-wrap; }
     </message>
     <message>
         <location filename="../src/lib/engine/settings/lc_settingsexporter.cpp" line="46"/>
-        <source>LibreCAD settings file (*.%1)</source>
-        <translation>LibreCAD設定ファイル (*.%1)</translation>
+        <source>FableCAD settings file (*.%1)</source>
+        <translation>FableCAD設定ファイル (*.%1)</translation>
     </message>
     <message>
         <location filename="../src/lib/engine/settings/lc_settingsexporter.cpp" line="52"/>
@@ -34000,8 +34000,8 @@ p, li { white-space: pre-wrap; }
     </message>
     <message>
         <location filename="../src/lib/engine/settings/lc_settingsexporter.cpp" line="53"/>
-        <source>LibreCAD custom menus file (*.%1)</source>
-        <translation>LibreCADカスタムメニューファイル (*.%1)</translation>
+        <source>FableCAD custom menus file (*.%1)</source>
+        <translation>FableCADカスタムメニューファイル (*.%1)</translation>
     </message>
     <message>
         <location filename="../src/lib/engine/settings/lc_settingsexporter.cpp" line="56"/>
@@ -34015,8 +34015,8 @@ p, li { white-space: pre-wrap; }
     </message>
     <message>
         <location filename="../src/lib/engine/settings/lc_settingsexporter.cpp" line="57"/>
-        <source>LibreCAD custom toolbars file (*.%1)</source>
-        <translation>LibreCADカスタムツールバーファイル (*.%1)</translation>
+        <source>FableCAD custom toolbars file (*.%1)</source>
+        <translation>FableCADカスタムツールバーファイル (*.%1)</translation>
     </message>
     <message>
         <location filename="../src/lib/engine/settings/lc_settingsexporter.cpp" line="132"/>
@@ -34060,8 +34060,8 @@ p, li { white-space: pre-wrap; }
     </message>
     <message>
         <location filename="../src/lib/engine/settings/lc_settingsexporter.cpp" line="203"/>
-        <source>Unexpected format of file, it does not contains proper LibreCAD data.</source>
-        <translation>予期しないファイル形式です。正しいLibreCADデータが含まれていません。</translation>
+        <source>Unexpected format of file, it does not contains proper FableCAD data.</source>
+        <translation>予期しないファイル形式です。正しいFableCADデータが含まれていません。</translation>
     </message>
     <message>
         <location filename="../src/lib/engine/settings/lc_settingsexporter.cpp" line="208"/>
@@ -34113,8 +34113,8 @@ p, li { white-space: pre-wrap; }
     </message>
     <message>
         <location filename="../src/lib/engine/settings/lc_settingsexporter.cpp" line="145"/>
-        <source>Unexpected format of file, it does not contains LibreCAD preferences.</source>
-        <translation>予期しないファイル形式です。LibreCADの設定が含まれていません。</translation>
+        <source>Unexpected format of file, it does not contains FableCAD preferences.</source>
+        <translation>予期しないファイル形式です。FableCADの設定が含まれていません。</translation>
     </message>
     <message>
         <location filename="../src/lib/engine/settings/lc_settingsexporter.cpp" line="133"/>
@@ -37418,8 +37418,8 @@ This recursively modifies all entities of the Block itself.</source>
     </message>
     <message>
         <location filename="../src/ui/dialogs/main/qg_dlginitial.ui" line="85"/>
-        <source>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p align=&quot;center&quot;&gt;&lt;span style=&quot; font-size:large; font-weight:700;&quot;&gt;Welcome to LibreCAD&lt;/span&gt;&lt;br/&gt;&lt;/p&gt;&lt;p&gt;Please choose the unit you want to use for new drawings and your preferred language for Ui and Command.&lt;br/&gt;&lt;/p&gt;&lt;p&gt;You can change these settings later.&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</source>
-        <translation>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p align=&quot;center&quot;&gt;&lt;span style=&quot; font-size:large; font-weight:700;&quot;&gt;LibreCAD へようこそ&lt;/span&gt;&lt;br/&gt;&lt;/p&gt;&lt;p&gt;新しい図面で使用する単位と、UIおよびコマンドの言語を選択してください。&lt;br/&gt;&lt;/p&gt;&lt;p&gt;これらの設定は後で変更できます。&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</translation>
+        <source>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p align=&quot;center&quot;&gt;&lt;span style=&quot; font-size:large; font-weight:700;&quot;&gt;Welcome to FableCAD&lt;/span&gt;&lt;br/&gt;&lt;/p&gt;&lt;p&gt;Please choose the unit you want to use for new drawings and your preferred language for Ui and Command.&lt;br/&gt;&lt;/p&gt;&lt;p&gt;You can change these settings later.&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</source>
+        <translation>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p align=&quot;center&quot;&gt;&lt;span style=&quot; font-size:large; font-weight:700;&quot;&gt;FableCAD へようこそ&lt;/span&gt;&lt;br/&gt;&lt;/p&gt;&lt;p&gt;新しい図面で使用する単位と、UIおよびコマンドの言語を選択してください。&lt;br/&gt;&lt;/p&gt;&lt;p&gt;これらの設定は後で変更できます。&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</translation>
     </message>
     <message>
         <location filename="../src/ui/dialogs/main/qg_dlginitial.ui" line="231"/>
@@ -39087,8 +39087,8 @@ This recursively modifies all entities of the Block itself.</source>
     </message>
     <message>
         <location filename="../src/ui/dialogs/settings/options_drawing/qg_dlgoptionsdrawing.ui" line="1986"/>
-        <source>If checked, used non-default arrow blocks will be added during drawing&apos;s saving. Embedding arrow blocks is needed for drawings that are later opened in AutoCAD.  This check may be unset if all editing is performed in LibreCAD. </source>
-        <translation>チェックすると、図面保存時に使用されている非デフォルトの矢印ブロックが追加されます。後で AutoCAD で開く図面には矢印ブロックの埋め込みが必要です。LibreCAD のみで編集する場合は、このチェックを外しても構いません。 </translation>
+        <source>If checked, used non-default arrow blocks will be added during drawing&apos;s saving. Embedding arrow blocks is needed for drawings that are later opened in AutoCAD.  This check may be unset if all editing is performed in FableCAD. </source>
+        <translation>チェックすると、図面保存時に使用されている非デフォルトの矢印ブロックが追加されます。後で AutoCAD で開く図面には矢印ブロックの埋め込みが必要です。FableCAD のみで編集する場合は、このチェックを外しても構いません。 </translation>
     </message>
     <message>
         <location filename="../src/ui/dialogs/settings/options_drawing/qg_dlgoptionsdrawing.ui" line="1989"/>
@@ -39568,8 +39568,8 @@ This recursively modifies all entities of the Block itself.</source>
     </message>
     <message>
         <location filename="../src/ui/dialogs/settings/options_general/qg_dlgoptionsgeneral.ui" line="4991"/>
-        <source>When set, LibreCAD will automatically generate a backup of your current drawing.</source>
-        <translation>設定すると、LibreCADは現在の図面のバックアップを自動的に作成します。</translation>
+        <source>When set, FableCAD will automatically generate a backup of your current drawing.</source>
+        <translation>設定すると、FableCADは現在の図面のバックアップを自動的に作成します。</translation>
     </message>
     <message>
         <location filename="../src/ui/dialogs/settings/options_general/qg_dlgoptionsgeneral.ui" line="6080"/>
@@ -40684,8 +40684,8 @@ This recursively modifies all entities of the Block itself.</source>
     </message>
     <message>
         <location filename="../src/ui/dialogs/settings/options_general/qg_dlgoptionsgeneral.ui" line="5847"/>
-        <source>Check GitHub for new releases of LibreCAD on program startup</source>
-        <translation>プログラム起動時に GitHub で LibreCAD の新リリースを確認</translation>
+        <source>Check GitHub for new releases of FableCAD on program startup</source>
+        <translation>プログラム起動時に GitHub で FableCAD の新リリースを確認</translation>
     </message>
     <message>
         <location filename="../src/ui/dialogs/settings/options_general/qg_dlgoptionsgeneral.ui" line="5850"/>
@@ -41685,8 +41685,8 @@ This recursively modifies all entities of the Block itself.</source>
     </message>
     <message>
         <location filename="../src/ui/dialogs/settings/options_general/qg_dlgoptionsgeneral.ui" line="5121"/>
-        <source>If selected, entities selection window is defined with pressed left mouse button. Otherwirse, 2 mouse clicks are used for corners (LibreCAD classic)</source>
-        <translation>選択すると、左マウスボタンを押したままエンティティ選択ウィンドウを定義します。それ以外の場合は、2回のマウスクリックでコーナーを指定します (LibreCADクラシック)</translation>
+        <source>If selected, entities selection window is defined with pressed left mouse button. Otherwirse, 2 mouse clicks are used for corners (FableCAD classic)</source>
+        <translation>選択すると、左マウスボタンを押したままエンティティ選択ウィンドウを定義します。それ以外の場合は、2回のマウスクリックでコーナーを指定します (FableCADクラシック)</translation>
     </message>
     <message>
         <location filename="../src/ui/dialogs/settings/options_general/qg_dlgoptionsgeneral.ui" line="5124"/>
@@ -42143,8 +42143,8 @@ This recursively modifies all entities of the Block itself.</source>
     <message>
         <location filename="../src/ui/dialogs/settings/options_general/qg_dlgoptionsgeneral.cpp" line="1293"/>
         <location filename="../src/ui/dialogs/settings/options_general/qg_dlgoptionsgeneral.cpp" line="1299"/>
-        <source>You must restart LibreCAD to see the changes.</source>
-        <translation>変更を反映するにはLibreCADを再起動する必要があります。</translation>
+        <source>You must restart FableCAD to see the changes.</source>
+        <translation>変更を反映するにはFableCADを再起動する必要があります。</translation>
     </message>
     <message>
         <location filename="../src/ui/dialogs/settings/options_general/qg_dlgoptionsgeneral.cpp" line="1315"/>
@@ -44796,8 +44796,8 @@ Do you want to replace it?</source>
         <location filename="../src/main/doc_plugin_interface.cpp" line="1324"/>
         <location filename="../src/main/doc_plugin_interface.cpp" line="1346"/>
         <location filename="../src/main/doc_plugin_interface.cpp" line="1369"/>
-        <source>LibreCAD query</source>
-        <translation>LibreCAD 問い合わせ</translation>
+        <source>FableCAD query</source>
+        <translation>FableCAD 問い合わせ</translation>
     </message>
     <message>
         <location filename="../src/main/doc_plugin_interface.cpp" line="1340"/>
@@ -44905,9 +44905,9 @@ Do you want to replace it?</source>
     </message>
     <message>
         <location filename="../src/lib/filters/rs_filterdxfrw.cpp" line="1009"/>
-        <source>Cannot open DWG: file is %1; LibreCAD supports %2 and newer. Convert with GNU LibreDWG (dwgread / dwg2dxf) or re-save from a recent CAD tool.</source>
+        <source>Cannot open DWG: file is %1; FableCAD supports %2 and newer. Convert with GNU LibreDWG (dwgread / dwg2dxf) or re-save from a recent CAD tool.</source>
         <comment>RS_FilterDXFRW</comment>
-        <translation>DWG を開けません: ファイルバージョンは %1 です。LibreCADは %2 以降をサポートします。GNU LibreDWG (dwgread / dwg2dxf)で変換するか、最新の CAD ツールで再保存してください。</translation>
+        <translation>DWG を開けません: ファイルバージョンは %1 です。FableCADは %2 以降をサポートします。GNU LibreDWG (dwgread / dwg2dxf)で変換するか、最新の CAD ツールで再保存してください。</translation>
     </message>
     <message>
         <location filename="../src/lib/filters/rs_filterdxfrw.cpp" line="1016"/>
@@ -45041,8 +45041,8 @@ Do you want to replace it?</source>
     </message>
     <message>
         <location filename="../src/lib/filters/rs_filterdxfrw.cpp" line="1269"/>
-        <source>DWG/DXF load: %1 XREF block(s) (%2) loaded but not INSERTed into modelspace. Their externally-referenced geometry won&apos;t be visible — AutoCAD typically renders these through a paper-space layout viewport, which LibreCAD doesn&apos;t render.</source>
-        <translation>DWG/DXF 読み込み: %1 個の XREF ブロック (%2)が読み込まれましたが、モデル空間に挿入されていません。外部参照ジオメトリは表示されません — AutoCAD では通常、ペーパー空間レイアウトビューポートを通じて描画されますが、LibreCAD はこれをレンダリングしません。</translation>
+        <source>DWG/DXF load: %1 XREF block(s) (%2) loaded but not INSERTed into modelspace. Their externally-referenced geometry won&apos;t be visible — AutoCAD typically renders these through a paper-space layout viewport, which FableCAD doesn&apos;t render.</source>
+        <translation>DWG/DXF 読み込み: %1 個の XREF ブロック (%2)が読み込まれましたが、モデル空間に挿入されていません。外部参照ジオメトリは表示されません — AutoCAD では通常、ペーパー空間レイアウトビューポートを通じて描画されますが、FableCAD はこれをレンダリングしません。</translation>
     </message>
     <message>
         <location filename="../src/lib/filters/rs_filterdxfrw.cpp" line="1625"/>
@@ -45084,8 +45084,8 @@ Do you want to replace it?</source>
     </message>
     <message>
         <location filename="../src/lib/filters/rs_filterdxfrw.cpp" line="12420"/>
-        <source>Cannot open DWG: file is %1; LibreCAD supports %2 and newer. Convert with GNU LibreDWG (dwgread / dwg2dxf) or re-save from a recent CAD tool.</source>
-        <translation>DWG を開けません: ファイルバージョンは %1 です。LibreCADは %2 以降をサポートします。GNU LibreDWG (dwgread / dwg2dxf)で変換するか、最新の CAD ツールで再保存してください。</translation>
+        <source>Cannot open DWG: file is %1; FableCAD supports %2 and newer. Convert with GNU LibreDWG (dwgread / dwg2dxf) or re-save from a recent CAD tool.</source>
+        <translation>DWG を開けません: ファイルバージョンは %1 です。FableCADは %2 以降をサポートします。GNU LibreDWG (dwgread / dwg2dxf)で変換するか、最新の CAD ツールで再保存してください。</translation>
     </message>
     <message>
         <location filename="../src/lib/filters/rs_filterdxfrw.cpp" line="12431"/>

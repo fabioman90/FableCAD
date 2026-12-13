@@ -219,7 +219,7 @@ TEST_CASE("Native coordinate boundaries are exact and unsupported ranges never c
         unsupported.commands.front().first = point;
         const auto result = LC_TextOutline::build(unsupported, {}, options);
         REQUIRE(result.error.code == LC_TextOutline::ErrorCode::NumericRange);
-        REQUIRE(result.error.message.contains("native coordinate range"));
+        REQUIRE(result.error.message.contains("supported coordinate range"));
         REQUIRE_FALSE(result.geometry);
         REQUIRE_FALSE(result.hasInk);
         REQUIRE(result.segmentCount == 0);

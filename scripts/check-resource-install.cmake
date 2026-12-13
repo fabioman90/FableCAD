@@ -58,7 +58,7 @@ set(prefix "${check_dir}/installed resources")
 run_checked("${CMAKE_COMMAND}" --install "${build_dir}" --config Release
     --prefix "${prefix}" --component Resources)
 if(CMAKE_HOST_APPLE)
-    set(data_dir "bin/LibreCAD.app/Contents/Resources")
+    set(data_dir "bin/FableCAD.app/Contents/Resources")
 elseif(CMAKE_HOST_WIN32)
     set(data_dir "bin/resources")
 else()
