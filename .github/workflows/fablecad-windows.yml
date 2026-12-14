@@ -12,6 +12,7 @@ on:
       - 'libraries/acadrust_bridge/**'
       - 'librecad/res/images/fablecad.*'
       - 'CMakeLists.txt'
+      - 'librecad/src/ui/main/release_check/**'
 
 permissions:
   contents: read
@@ -37,6 +38,11 @@ jobs:
           Invoke-WebRequest 'https://archives.boost.io/release/1.87.0/source/boost_1_87_0.7z' -OutFile boost.7z
           7z x -y boost.7z
           if ($LASTEXITCODE) { exit $LASTEXITCODE }
+          Invoke-WebRequest 'https://github.com/vslavik/winsparkle/releases/download/v0.9.4/WinSparkle-0.9.4.zip' -OutFile winsparkle.zip
+          if ((Get-FileHash winsparkle.zip -Algorithm SHA256).Hash -ne '6037DF37FC263BD1650A1C4949681A9D40FFE991D01F35892A406CB5D103C976') {
+            throw 'Unexpected WinSparkle download.'
+          }
+          Expand-Archive winsparkle.zip -DestinationPath .
           python -m pip install ezdxf==1.4.5 pypdfium2==5.15.2 pyclipr==0.1.8 vtracer==0.6.15 cadquery-ocp-novtk==8.0.1.1.0 pyinstaller==6.22.3
           if ($LASTEXITCODE) { exit $LASTEXITCODE }
 
@@ -61,7 +67,7 @@ jobs:
         shell: pwsh
         run: |
           $ErrorActionPreference = 'Stop'
-          cmake -S . -B generated -G Ninja -DCMAKE_BUILD_TYPE=Release "-DBOOST_ROOT=$PWD/boost_1_87_0" -DBUILD_TESTS=OFF -DLIBRECAD_ENABLE_OPENTYPE=OFF -DFABLECAD_EDITION_YEAR=2027
+          cmake -S . -B generated -G Ninja -DCMAKE_BUILD_TYPE=Release "-DBOOST_ROOT=$PWD/boost_1_87_0" -DBUILD_TESTS=OFF -DLIBRECAD_ENABLE_OPENTYPE=OFF -DFABLECAD_EDITION_YEAR=2027 "-DFABLECAD_WINSPARKLE_DIR=$PWD/WinSparkle-0.9.4" -DFABLECAD_WINSPARKLE_FEED_URL=https://github.com/fabioman90/FableCAD/releases/download/2027/appcast-windows.xml -DFABLECAD_WINSPARKLE_PUBLIC_KEY=cMXgThxtsyTy+6K3y55QWTFrC1/UjMfSM2Oyyvh7P9s=
           if ($LASTEXITCODE) { exit $LASTEXITCODE }
           cmake --build generated --parallel 4
           if ($LASTEXITCODE) { exit $LASTEXITCODE }
@@ -70,7 +76,7 @@ jobs:
           windeployqt --release --compiler-runtime staging/bin/FableCAD.exe
           if ($LASTEXITCODE) { exit $LASTEXITCODE }
           ./scripts/copy-vc-runtime.ps1 -Architecture AMD64 -Destination staging/bin
-          if (!(Test-Path staging/bin/platforms/qwindows.dll) -or !(Test-Path staging/bin/iconengines/lc_svgiconengine.dll)) {
+          if (!(Test-Path staging/bin/platforms/qwindows.dll) -or !(Test-Path staging/bin/iconengines/lc_svgiconengine.dll) -or !(Test-Path staging/bin/WinSparkle.dll)) {
             throw 'The Windows package is missing a required Qt plugin.'
           }
 
