@@ -2059,6 +2059,8 @@ set (SHARED_SOURCES
      librecad/src/ui/main/support/lc_infocursorsettingsmanager.cpp
      librecad/src/ui/main/support/lc_infocursorsettingsmanager.h
      librecad/src/ui/main/support/lc_lastopenfilesopener.cpp
+     librecad/src/ui/dialogs/main/lc_startdialog.cpp
+     librecad/src/ui/dialogs/main/lc_startdialog.h
      librecad/src/ui/main/support/lc_lastopenfilesopener.h
      librecad/src/ui/main/support/qg_recentfiles.cpp
      librecad/src/ui/main/support/qg_recentfiles.h
@@ -2376,8 +2378,6 @@ set (MAIN_SOURCES
      librecad/src/main/console_dxf2png.h
      librecad/src/ui/dialogs/main/qg_dlginitial.cpp
      librecad/src/ui/dialogs/main/qg_dlginitial.h
-     librecad/src/ui/dialogs/main/lc_startdialog.cpp
-     librecad/src/ui/dialogs/main/lc_startdialog.h
      ${LIBRECAD_RES}
 )
 
