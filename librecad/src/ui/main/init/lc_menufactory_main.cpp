@@ -26,6 +26,8 @@
 #include <QDesktopServices>
 #include <QDockWidget>
 #include <QMdiArea>
+#include <QMenu>
+#include <QMenuBar>
 #include <QToolBar>
 #include <QUrl>
 
@@ -116,6 +118,17 @@ void LC_MenuFactoryMain::doCreateMenus(QMenuBar* menuBar, const bool firstCreati
     for (const auto m : std::as_const(topMenuMenus)) {
         menuBar->addMenu(m);
     }
+
+    // On macOS Qt guesses from the translated text which items belong in the
+    // FableCAD menu and moved "Device Options" there as Preferences. Only the
+    // items given a role on purpose (About, Preferences, Quit) may move.
+    for (const QMenu* menu : menuBar->findChildren<QMenu*>()) {
+        for (QAction* action : menu->actions()) {
+            if (action->menuRole() == QAction::TextHeuristicRole) {
+                action->setMenuRole(QAction::NoRole);
+            }
+        }
+    }
 }
 
 void LC_MenuFactoryMain::createHelpMenu(QMenuBar* menuBar, QList<QMenu*>& topMenuMenus) {
@@ -123,12 +136,16 @@ void LC_MenuFactoryMain::createHelpMenu(QMenuBar* menuBar, QList<QMenu*>& topMen
     m_menusHolder->m_menuHelp = menuHelp;
 
     const auto help_about = new QAction(QIcon(":/images/fablecad.svg"), tr("About"), m_appWin);
+    help_about->setMenuRole(QAction::AboutRole);
     connect(help_about, &QAction::triggered, m_appWin, &QC_ApplicationWindow::showAboutWindow);
 
     const auto license = new QAction(QObject::tr("License"), m_appWin);
     connect(license, &QAction::triggered, m_appWin, &QC_ApplicationWindow::invokeLicenseWindow);
 
-    menuHelp->QWidget::addAction(urlActionTR(tr("&Project repository"), "https://github.com/fabioman90/FableCAD"));
+    menuHelp->QWidget::addAction(urlActionTR(tr("Online Guides"), "https://www.fablecad.com/guides.html"));
+    menuHelp->QWidget::addAction(urlActionTR(tr("FableCAD Website"), "https://www.fablecad.com/"));
+    menuHelp->QWidget::addAction(urlActionTR(tr("Report a Problem"), "https://www.fablecad.com/contact"));
+    menuHelp->addSeparator();
     const auto checkUpdates = new QAction(tr("Check for Updates…"), m_appWin);
     checkUpdates->setMenuRole(QAction::NoRole);
     connect(checkUpdates, &QAction::triggered, m_appWin, &QC_ApplicationWindow::forceCheckForNewVersion);
@@ -256,8 +273,7 @@ void LC_MenuFactoryMain::createFileMenu(QMenuBar* menuBar, QList<QMenu*>& topMen
     const auto menuFile = menu(tr("&File"), "file", menuBar, {
                           "FileNew",
                           "FileNewTemplate",
-                          "FileOpen",
-                          "FileOpenLegacyLibreCadUtf8"
+                          "FileOpen"
                       });
 
     m_menusHolder->m_menuFile = menuFile;
@@ -284,6 +300,8 @@ void LC_MenuFactoryMain::createFileMenu(QMenuBar* menuBar, QList<QMenu*>& topMen
             });
 
     auto* drawingTools = menuFile->addMenu(tr("Drawing Tools"));
+    // Rarely needed: kept with the other repair tools, out of the top of the menu.
+    drawingTools->addAction(m_actionGroupManager->getActionByName("FileOpenLegacyLibreCadUtf8"));
     drawingTools->addAction(tr("DWG Diagnostics…"), m_appWin, &QC_ApplicationWindow::showDwgDiagnostics);
     drawingTools->addAction(tr("Import Vector PDF…"), m_appWin,
         [window = m_appWin] { window->runDrawingTool(QStringLiteral("pdf")); });
@@ -324,7 +342,6 @@ void LC_MenuFactoryMain::createSettingsMenu(QMenuBar* menuBar, QList<QMenu*>& to
                               "ShortcutsOptions",
                               "WidgetOptions",
                               "DeviceOptions",
-                              "ReloadStyleSheet",
                               "",
                               "OptionsDrawing",
                           });
@@ -369,11 +386,6 @@ void LC_MenuFactoryMain::createViewMenu(QMenuBar* menuBar, QList<QMenu*>& topMen
                           "ViewDraft",
                           "ViewLinesDraft",
                           "ViewAntialiasing",
-                          "",
-                          "ViewGridOrtho",
-                          "ViewGridIsoLeft",
-                          "ViewGridIsoTop",
-                          "ViewGridIsoRight",
                           "",
                           "ViewGridOrtho",
                           "ViewGridIsoLeft",

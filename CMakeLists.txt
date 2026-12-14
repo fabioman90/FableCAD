@@ -2659,6 +2659,15 @@ qt_add_resources(librecad "librecad_translations"
 install(FILES ${QM_FILES}
     DESTINATION "${LIBRECAD_DATA_INSTALL_DIR}/qm" COMPONENT Resources
 )
+# Qt's own catalog translates the standard dialogs and, on macOS, the
+# application menu (Services, Hide, Quit).
+set(FABLECAD_QT_TRANSLATIONS_DIR "${QT6_INSTALL_PREFIX}/${QT6_INSTALL_TRANSLATIONS}")
+foreach(qt_locale it de fr es pt_BR)
+    if(EXISTS "${FABLECAD_QT_TRANSLATIONS_DIR}/qtbase_${qt_locale}.qm")
+        install(FILES "${FABLECAD_QT_TRANSLATIONS_DIR}/qtbase_${qt_locale}.qm"
+            DESTINATION "${LIBRECAD_DATA_INSTALL_DIR}/qm" COMPONENT Resources)
+    endif()
+endforeach()
 
 foreach(resource_dir fonts patterns library)
     install(DIRECTORY "librecad/support/${resource_dir}/"

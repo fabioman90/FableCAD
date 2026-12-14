@@ -21547,6 +21547,18 @@ Damit lassen sich Zeichnungen wiederherstellen, die mit früheren Versionen der 
         <translation>&amp;Projekt-Repository</translation>
     </message>
     <message>
+        <source>Online Guides</source>
+        <translation>Online-Anleitungen</translation>
+    </message>
+    <message>
+        <source>FableCAD Website</source>
+        <translation>FableCAD-Website</translation>
+    </message>
+    <message>
+        <source>Report a Problem</source>
+        <translation>Problem melden</translation>
+    </message>
+    <message>
         <source>Check for Updates…</source>
         <translation>Nach Updates suchen…</translation>
     </message>

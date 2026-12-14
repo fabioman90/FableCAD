@@ -21547,6 +21547,18 @@ Isso pode recuperar desenhos salvos por versões anteriores do mecanismo de dese
         <translation>&amp;Repositório do projeto</translation>
     </message>
     <message>
+        <source>Online Guides</source>
+        <translation>Guias online</translation>
+    </message>
+    <message>
+        <source>FableCAD Website</source>
+        <translation>Site do FableCAD</translation>
+    </message>
+    <message>
+        <source>Report a Problem</source>
+        <translation>Relatar um problema</translation>
+    </message>
+    <message>
         <source>Check for Updates…</source>
         <translation>Verificar atualizações…</translation>
     </message>

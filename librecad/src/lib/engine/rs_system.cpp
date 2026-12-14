@@ -482,7 +482,8 @@ void RS_System::loadTranslation(const QString& lang, const QString& langCmd) {
     };
 
     const QStringList guiLocales = translationLocaleFallbacks(lang);
-    const QStringList prefixes{QStringLiteral("librecad"), QStringLiteral("plugins"), QStringLiteral("qt")};
+    const QStringList prefixes{QStringLiteral("librecad"), QStringLiteral("plugins"), QStringLiteral("qt"),
+                                 QStringLiteral("qtbase")};
     for (const QString& prefix : prefixes) {
         for (const QString& locale : guiLocales) {
             const QList<QTranslator*> catalogs = loadCatalogs(prefix, locale);

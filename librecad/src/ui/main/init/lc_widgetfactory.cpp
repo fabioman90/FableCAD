@@ -371,18 +371,19 @@ void LC_WidgetFactory::createRightSidebar(QG_ActionHandler* actionHandler){
     QDockWidget *dock_pen_wiz = createPenWizardWidget();
     QDockWidget *dock_property_sheet = createPropertySheetWidget();
 
-    m_appWin->addDockWidget(Qt::RightDockWidgetArea, dock_library);
-    m_appWin->tabifyDockWidget(dock_library, dock_block);
-    m_appWin->tabifyDockWidget(dock_block, dock_pen_wiz);
-    m_appWin->tabifyDockWidget(dock_pen_wiz, dock_pen_palette);
-    m_appWin->tabifyDockWidget(dock_pen_palette, dock_layer_tree);
-    m_appWin->tabifyDockWidget(dock_layer_tree, dock_layer);
-    m_appWin->tabifyDockWidget(dock_layer, dock_quick_info);
-    m_appWin->tabifyDockWidget(dock_quick_info, dock_property_sheet);
-    m_appWin->tabifyDockWidget(dock_property_sheet, dock_ucss);
-    m_appWin->tabifyDockWidget(dock_ucss, dock_views);
+    // Four panels share the right side by default, so their tab names fit.
+    // The others stay one click away in the Workspace menu and join the
+    // same group when shown.
+    m_appWin->addDockWidget(Qt::RightDockWidgetArea, dock_property_sheet);
+    m_appWin->tabifyDockWidget(dock_property_sheet, dock_layer);
+    m_appWin->tabifyDockWidget(dock_layer, dock_block);
+    m_appWin->tabifyDockWidget(dock_block, dock_library);
+    for (QDockWidget* dock : {dock_layer_tree, dock_quick_info, dock_pen_wiz, dock_pen_palette, dock_ucss, dock_views}) {
+        m_appWin->tabifyDockWidget(dock_library, dock);
+        dock->hide();
+    }
     m_appWin->addDockWidget(Qt::BottomDockWidgetArea, dock_command);
-    dock_layer->raise();
+    dock_property_sheet->raise();
 
     updateDockWidgetsTitleBarType(m_appWin, verticalTitle);
 

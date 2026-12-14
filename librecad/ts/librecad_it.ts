@@ -21578,6 +21578,18 @@ Così si possono recuperare disegni salvati da versioni precedenti del motore di
         <translation>&amp;Repository del progetto</translation>
     </message>
     <message>
+        <source>Online Guides</source>
+        <translation>Guide online</translation>
+    </message>
+    <message>
+        <source>FableCAD Website</source>
+        <translation>Sito di FableCAD</translation>
+    </message>
+    <message>
+        <source>Report a Problem</source>
+        <translation>Segnala un problema</translation>
+    </message>
+    <message>
         <source>Check for Updates…</source>
         <translation>Cerca aggiornamenti…</translation>
     </message>

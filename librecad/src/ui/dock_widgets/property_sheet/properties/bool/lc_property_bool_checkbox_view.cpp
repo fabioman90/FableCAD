@@ -24,7 +24,9 @@
 #include "lc_property_bool_checkbox_view.h"
 
 #include <QKeyEvent>
-#include <QStyleOptionButton>
+#include <QPainter>
+#include <QPolygonF>
+#include <algorithm>
 
 #include "lc_properties_sheet.h"
 #include "lc_property_paint_context.h"
@@ -43,19 +45,42 @@ bool LC_PropertyBoolCheckBoxView::doBuildPartValue(LC_PropertyPaintContext& ctx,
     part.rect.setWidth(ctx.style()->pixelMetric(QStyle::PM_IndicatorWidth));
 
     part.funPaint = [this](const LC_PropertyPaintContext& rctx, const LC_PropertyViewPart& item) {
-        QStyleOptionButton opt;
-        opt.rect = item.rect;
-        opt.state = getState(rctx.isActive, item);
+        // Paint the box here: the platform check box drawn without a QCheckBox
+        // widget is invisible on macOS with the FableCAD dark palette.
+        const QPalette& palette = rctx.getPalette();
+        const bool enabled = getState(rctx.isActive, item).testFlag(QStyle::State_Enabled);
+        const int side = std::min({item.rect.width(), item.rect.height() - 4, 14});
+        const QRectF box(item.rect.left() + 0.5, item.rect.center().y() - side / 2.0 + 0.5, side - 1, side - 1);
 
-        if (isMultiValue()) {
-            opt.state |= QStyle::State_NoChange;
-        }
-        else {
-            const bool value = propertyValue();
-            opt.state |= (value ? QStyle::State_On : QStyle::State_Off);
+        const bool mixed = isMultiValue();
+        const bool checked = !mixed && propertyValue();
+        QColor accent = palette.color(QPalette::Highlight);
+        QColor border = palette.color(QPalette::Text);
+        if (!enabled) {
+            accent.setAlphaF(0.45);
+            border.setAlphaF(0.45);
         }
 
-        rctx.painter->drawControl(QStyle::CE_CheckBox, opt);
+        QPainter* painter = rctx.painter;
+        painter->save();
+        painter->setRenderHint(QPainter::Antialiasing);
+        painter->setPen(QPen(checked ? accent : border, 1.2));
+        painter->setBrush(checked ? accent : palette.color(QPalette::Base));
+        painter->drawRoundedRect(box, 3, 3);
+        QPen mark(checked ? palette.color(QPalette::HighlightedText) : border, 1.8, Qt::SolidLine, Qt::RoundCap, Qt::RoundJoin);
+        painter->setPen(mark);
+        painter->setBrush(Qt::NoBrush);
+        if (checked) {
+            painter->drawPolyline(QPolygonF{
+                {box.left() + box.width() * 0.22, box.top() + box.height() * 0.52},
+                {box.left() + box.width() * 0.42, box.top() + box.height() * 0.72},
+                {box.left() + box.width() * 0.78, box.top() + box.height() * 0.30}});
+        }
+        else if (mixed) {
+            painter->drawLine(QPointF(box.left() + box.width() * 0.25, box.center().y()),
+                              QPointF(box.right() - box.width() * 0.25, box.center().y()));
+        }
+        painter->restore();
     };
 
     part.funHandleEvent = [this](LC_PropertyEventContext& eventCtx, const LC_PropertyViewPart&, LC_PropertyEditContext* editCtx) {
