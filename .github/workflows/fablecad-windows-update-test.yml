@@ -1,0 +1,112 @@
+name: FableCAD Windows update test
+on:
+  push:
+    branches: [fablecad/windows-update-test]
+
+permissions:
+  contents: read
+
+jobs:
+  UpdateTest:
+    runs-on: windows-2025
+    steps:
+      - name: Download the published installer and Windows appcast
+        shell: pwsh
+        run: |
+          $ErrorActionPreference = 'Stop'
+          $base = 'https://github.com/fabioman90/FableCAD/releases/download/2027'
+          Invoke-WebRequest "$base/FableCAD-2027-2.2.13-Windows-x64.exe" -OutFile setup.exe
+          Invoke-WebRequest "$base/appcast-windows.xml" -OutFile appcast.xml
+          [xml]$feed = Get-Content appcast.xml
+          $item = $feed.rss.channel.item
+          $enclosure = $item.enclosure
+          "Appcast version: $($item.version)"
+          "Enclosure: $($enclosure.url)"
+          "OS: $($enclosure.os)  arguments: $($enclosure.installerArguments)"
+          if ($item.version -ne '2.2.13') { throw 'Unexpected appcast version.' }
+          if ([int64]$enclosure.length -ne (Get-Item setup.exe).Length) { throw 'Appcast length does not match the installer.' }
+          "Installer SHA-256: $((Get-FileHash setup.exe).Hash)"
+          $enclosure.edSignature | Out-File -NoNewline -Encoding ascii signature.txt
+
+      - name: Verify the update signature with WinSparkle's own tool
+        shell: pwsh
+        run: |
+          $ErrorActionPreference = 'Stop'
+          Invoke-WebRequest 'https://github.com/vslavik/winsparkle/releases/download/v0.9.4/WinSparkle-0.9.4.zip' -OutFile winsparkle.zip
+          if ((Get-FileHash winsparkle.zip -Algorithm SHA256).Hash -ne '6037DF37FC263BD1650A1C4949681A9D40FFE991D01F35892A406CB5D103C976') {
+            throw 'Unexpected WinSparkle download.'
+          }
+          Expand-Archive winsparkle.zip -DestinationPath .
+          $tool = "$PWD/WinSparkle-0.9.4/bin/winsparkle-tool.exe"
+          & $tool --help
+          & $tool verify --help
+          $signature = Get-Content signature.txt -Raw
+          & $tool verify --public-key cMXgThxtsyTy+6K3y55QWTFrC1/UjMfSM2Oyyvh7P9s= --signature $signature setup.exe
+          if ($LASTEXITCODE) { throw 'WinSparkle rejected the update signature.' }
+          'Signature accepted by winsparkle-tool.'
+
+      - name: Install silently with the arguments WinSparkle uses
+        shell: pwsh
+        run: |
+          $ErrorActionPreference = 'Stop'
+          $setup = Start-Process ./setup.exe -ArgumentList '/SILENT','/SP-','/NOCANCEL','/SUPPRESSMSGBOXES','/CLOSEAPPLICATIONS','/LOG=install1.log' -Wait -PassThru
+          "Installer exit code: $($setup.ExitCode)"
+          if ($setup.ExitCode) { Get-Content install1.log -Tail 40; throw 'Silent install failed.' }
+          $app = "$env:LOCALAPPDATA\Programs\FableCAD 2027"
+          foreach ($file in 'FableCAD.exe', 'WinSparkle.dll', 'licenses\WinSparkle.txt', 'resources\qm\librecad_it.qm', 'resources\qm\librecad_de.qm') {
+            if (!(Test-Path "$app\$file")) { throw "Missing $file" }
+          }
+          'Installed files present.'
+
+      - name: The installer starts FableCAD after a silent install
+        shell: pwsh
+        run: |
+          $ErrorActionPreference = 'Stop'
+          $process = $null
+          for ($i = 0; $i -lt 30 -and !$process; $i++) { Start-Sleep 2; $process = Get-Process FableCAD -ErrorAction SilentlyContinue }
+          if (!$process) { throw 'FableCAD was not started again after the silent install.' }
+          "FableCAD running, PID $($process.Id), started $($process.StartTime)"
+          $process.StartTime.ToFileTimeUtc() | Out-File first-start.txt
+
+      - name: FableCAD checks the Windows appcast through WinSparkle
+        shell: pwsh
+        run: |
+          $ErrorActionPreference = 'Stop'
+          $key = 'HKCU:\Software\FableCAD\FableCAD 2027\WinSparkle'
+          $checked = $null
+          for ($i = 0; $i -lt 60 -and !$checked; $i++) {
+            Start-Sleep 2
+            if (Test-Path $key) { $checked = (Get-ItemProperty $key -ErrorAction SilentlyContinue).LastCheckTime }
+          }
+          if (Test-Path $key) { Get-ItemProperty $key | Format-List | Out-String }
+          if (!$checked) { throw 'WinSparkle did not record an update check.' }
+          "WinSparkle checked for updates (LastCheckTime $checked); 2.2.13 is current, so no update is offered."
+          $windows = Get-Process | Where-Object { $_.MainWindowTitle } | Select-Object ProcessName, MainWindowTitle
+          $windows | Format-Table | Out-String
+
+      - name: An update closes the running FableCAD, installs and starts it again
+        shell: pwsh
+        run: |
+          $ErrorActionPreference = 'Stop'
+          $before = Get-Process FableCAD -ErrorAction SilentlyContinue
+          if (!$before) { throw 'FableCAD is not running before the update.' }
+          $oldId = $before.Id
+          $setup = Start-Process ./setup.exe -ArgumentList '/SILENT','/SP-','/NOCANCEL','/SUPPRESSMSGBOXES','/CLOSEAPPLICATIONS','/LOG=install2.log' -Wait -PassThru
+          "Installer exit code: $($setup.ExitCode)"
+          Select-String -Path install2.log -Pattern 'Restart Manager|close|Closing|shut' | Select-Object -Last 15 | ForEach-Object { $_.Line }
+          if ($setup.ExitCode) { Get-Content install2.log -Tail 40; throw 'Update install failed.' }
+          $after = $null
+          for ($i = 0; $i -lt 30 -and !$after; $i++) { Start-Sleep 2; $after = Get-Process FableCAD -ErrorAction SilentlyContinue | Where-Object Id -ne $oldId }
+          if (Get-Process -Id $oldId -ErrorAction SilentlyContinue) { throw 'The old FableCAD process is still running.' }
+          if (!$after) { throw 'FableCAD was not started again after the update.' }
+          "Old process $oldId closed; FableCAD started again as PID $($after.Id)."
+          Stop-Process -Name FableCAD -Force
+
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: update-test-logs
+          path: |
+            install1.log
+            install2.log
+            appcast.xml
