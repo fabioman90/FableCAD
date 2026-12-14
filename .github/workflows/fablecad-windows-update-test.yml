@@ -76,6 +76,11 @@ jobs:
         run: |
           $ErrorActionPreference = 'Stop'
           $key = 'HKCU:\Software\FableCAD\FableCAD 2027\WinSparkle'
+          # 2.2.13 turns automatic checks on only after WinSparkle has started,
+          # so its first check comes on the second start, as for a real user.
+          Get-Process FableCAD -ErrorAction SilentlyContinue | Stop-Process -Force
+          Start-Sleep 3
+          $null = Start-Process "$env:LOCALAPPDATA\Programs\FableCAD 2027\FableCAD.exe" -PassThru
           $checked = $null
           for ($i = 0; $i -lt 60 -and !$checked; $i++) {
             Start-Sleep 2
