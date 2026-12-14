@@ -85,13 +85,19 @@ jobs:
           $startup = 'HKCU:\Software\LibreCAD\LibreCAD-2\Startup'
           New-Item -Path $startup -Force | Out-Null
           Set-ItemProperty -Path $startup -Name FirstLoad -Value 'false'
+          # 2.2.13 turns automatic checks on only after WinSparkle has started, and
+          # the first start above never got that far; a user who started it once has it.
+          New-Item -Path $key -Force | Out-Null
+          Set-ItemProperty -Path $key -Name CheckForUpdates -Value '1'
           $null = Start-Process "$env:LOCALAPPDATA\Programs\FableCAD 2027\FableCAD.exe" -PassThru
           $checked = $null
           for ($i = 0; $i -lt 60 -and !$checked; $i++) {
             Start-Sleep 2
             if (Test-Path $key) { $checked = (Get-ItemProperty $key -ErrorAction SilentlyContinue).LastCheckTime }
           }
+          Get-ChildItem 'HKCU:\Software\FableCAD' -Recurse -ErrorAction SilentlyContinue | Out-String
           if (Test-Path $key) { Get-ItemProperty $key | Format-List | Out-String }
+          Get-Process | Where-Object { $_.MainWindowTitle } | Select-Object ProcessName, MainWindowTitle | Format-Table | Out-String
           if (!$checked) { throw 'WinSparkle did not record an update check.' }
           "WinSparkle checked for updates (LastCheckTime $checked); 2.2.13 is current, so no update is offered."
           $windows = Get-Process | Where-Object { $_.MainWindowTitle } | Select-Object ProcessName, MainWindowTitle
