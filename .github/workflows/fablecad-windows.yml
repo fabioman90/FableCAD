@@ -131,8 +131,35 @@ jobs:
           }
           & $compiler "/DStagingDir=$PWD/staging/bin" "/O$PWD/dist" scripts/fablecad-windows.iss
           if ($LASTEXITCODE) { exit $LASTEXITCODE }
+
+      - name: Verify the installed program
+        shell: pwsh
+        run: |
+          $ErrorActionPreference = 'Stop'
+          $version = (Select-String -Path scripts/fablecad-windows.iss -Pattern '#define AppVersion "(.+)"').Matches[0].Groups[1].Value
+          $setup = Start-Process "dist/FableCAD-2027-$version-Windows-x64.exe" -ArgumentList '/VERYSILENT','/SP-','/SUPPRESSMSGBOXES','/LANG=it','/LOG=dist-install.log' -Wait -PassThru
+          if ($setup.ExitCode) { Get-Content dist-install.log -Tail 40; throw 'The installer failed.' }
+          Stop-Process -Name FableCAD -Force -ErrorAction SilentlyContinue
+          $app = "$env:LOCALAPPDATA\Programs\FableCAD 2027\FableCAD.exe"
+          $info = (Get-Item $app).VersionInfo
+          "Product: $($info.ProductName) $($info.ProductVersion), company: $($info.CompanyName)"
+          if ($info.ProductName -ne 'FableCAD 2027' -or $info.ProductVersion -ne $version -or $info.CompanyName -ne 'FableCAD') {
+            throw 'FableCAD.exe has no product name, version or publisher.'
+          }
+          foreach ($type in 'dwg', 'dxf') {
+            $command = (Get-ItemProperty "HKCU:\Software\Classes\FableCAD.2027.$type\shell\open\command").'(default)'
+            "$type opens with: $command"
+            if ($command -ne "`"$app`" `"%1`"") { throw "The .$type association is missing." }
+            if (!(Get-ItemProperty "HKCU:\Software\Classes\.$type\OpenWithProgids" -Name "FableCAD.2027.$type" -ErrorAction SilentlyContinue)) {
+              throw "FableCAD is not offered in Open with for .$type."
+            }
+          }
+          $shortcut = Join-Path ([Environment]::GetFolderPath('Desktop')) 'FableCAD 2027.lnk'
+          if (!(Test-Path $shortcut)) { throw 'The desktop shortcut is missing.' }
+          if (!(Select-String -Path dist-install.log -Pattern 'Italian|Italiano' -Quiet)) { Get-Content dist-install.log -Head 30 }
+          'Installed program, file types and desktop shortcut verified.'
       - uses: actions/upload-artifact@v4
         with:
           name: FableCAD-2027-Windows-x64
-          path: dist/FableCAD-2027-2.2.13-Windows-x64.exe
+          path: dist/FableCAD-2027-*-Windows-x64.exe
           if-no-files-found: error
