@@ -71,10 +71,11 @@ void QG_DlgInitial::init() const {
 
     // units:
     for (int i=RS2::None; i<RS2::LastUnit; i++) {
-        cbUnit->addItem(RS_Units::unitToString(static_cast<RS2::Unit>(i)));
+        cbUnit->addItem(RS_Units::unitToString(static_cast<RS2::Unit>(i)), i);
     }
 
-    cbUnit->setCurrentIndex( cbUnit->findText("Millimeter") );
+    // Select by unit, not by text: the names are translated.
+    cbUnit->setCurrentIndex(cbUnit->findData(int(RS2::Millimeter)));
 
     // The list holds canonical codes ("en_US" for librecad_en.qm), so select by
     // code: the GUI follows the user's preferred languages, commands stay English.
@@ -99,7 +100,9 @@ void QG_DlgInitial::ok() {
         LC_SET("LanguageCmd",cbLanguageCmd->itemData(cbLanguageCmd->currentIndex()).toString());
     }
 
-    LC_SET_ONE("Defaults", "Unit", cbUnit->currentText());
+    // Stored untranslated, like the Application Preferences do.
+    const auto unit = static_cast<RS2::Unit>(cbUnit->currentData().toInt());
+    LC_SET_ONE("Defaults", "Unit", RS_Units::unitToString(unit, false));
 
     accept();
 }

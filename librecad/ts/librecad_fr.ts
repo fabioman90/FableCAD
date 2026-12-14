@@ -21547,6 +21547,18 @@ Cela peut récupérer des dessins enregistrés par d&apos;anciennes versions du 
         <translation>Dépôt du &amp;projet</translation>
     </message>
     <message>
+        <source>Online Guides</source>
+        <translation>Guides en ligne</translation>
+    </message>
+    <message>
+        <source>FableCAD Website</source>
+        <translation>Site web de FableCAD</translation>
+    </message>
+    <message>
+        <source>Report a Problem</source>
+        <translation>Signaler un problème</translation>
+    </message>
+    <message>
         <source>Check for Updates…</source>
         <translation>Rechercher des mises à jour…</translation>
     </message>

@@ -818,7 +818,9 @@ void LC_ActionFactory::setupCreatedActions(QMap<QString, QAction *> &map) {
         map["ViewStatusBar"]->setChecked(statusBarVisible);
         map["MainMenu"]->setChecked(mainMenuVisible);
         map["Fullscreen"]->setChecked(fullScreenMode);
-        map["OptionsGeneral"]->setMenuRole(QAction::NoRole);
+        // On macOS these move to the FableCAD menu, where Mac users look for them.
+        map["OptionsGeneral"]->setMenuRole(QAction::PreferencesRole);
+        map["FileQuit"]->setMenuRole(QAction::QuitRole);
     }
     LC_GROUP_END();
     const bool additiveSelection = LC_GET_ONE_BOOL("Selection", "Additivity", true);

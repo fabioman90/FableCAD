@@ -21548,6 +21548,18 @@ Esto puede recuperar dibujos guardados con versiones anteriores del motor de dib
         <translation>&amp;Repositorio del proyecto</translation>
     </message>
     <message>
+        <source>Online Guides</source>
+        <translation>Guías en línea</translation>
+    </message>
+    <message>
+        <source>FableCAD Website</source>
+        <translation>Sitio web de FableCAD</translation>
+    </message>
+    <message>
+        <source>Report a Problem</source>
+        <translation>Informar de un problema</translation>
+    </message>
+    <message>
         <source>Check for Updates…</source>
         <translation>Buscar actualizaciones…</translation>
     </message>

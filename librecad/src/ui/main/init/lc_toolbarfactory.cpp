@@ -268,6 +268,7 @@ void LC_ToolbarFactory::createDraftingToolbar() const {
         color: #c7d8dd;
         border-bottom: 2px solid transparent;
         padding: 4px 12px;
+        font-size: 13px;
     }
     QTabWidget#draftingTabs QTabBar::tab:selected {
         background: #203943;
@@ -282,6 +283,7 @@ void LC_ToolbarFactory::createDraftingToolbar() const {
         border: 1px solid transparent;
         border-radius: 4px;
         color: #eef8fa;
+        font-size: 13px;
     }
     QWidget#draftingPage QToolButton:hover,
     QWidget#draftingPage QToolButton:checked {
