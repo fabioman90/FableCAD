@@ -23,6 +23,10 @@
 
 #include "lc_lastopenfilesopener.h"
 
+#include <QTimer>
+
+#include "lc_startdialog.h"
+
 #include <QDir>
 #include <QFileInfo>
 #include <QSplashScreen>
@@ -99,7 +103,13 @@ void LC_LastOpenFilesOpener::openLastOpenFiles(QStringList &fileList,  QSplashSc
         RS_DEBUG->print("main: loading files: OK");
 
         if (!files_loaded) {
-            m_appWindow->slotFileNewFromDefaultTemplate();
+            if (LC_StartDialog::showAtStartup()) {
+                // After the main window is on screen, so the start window sits on it.
+                QTimer::singleShot(0, m_appWindow, [window = m_appWindow] { window->showStartPage(true); });
+            }
+            else {
+                m_appWindow->slotFileNewFromDefaultTemplate();
+            }
         }
     }
 }

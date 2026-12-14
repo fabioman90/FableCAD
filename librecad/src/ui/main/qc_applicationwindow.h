@@ -156,6 +156,10 @@ class QC_ApplicationWindow : public LC_MDIApplicationWindow {
     bool dockAreaRequested(Qt::DockWidgetArea area) const;
     bool floatingDocksRequested() const;
     void requestDockVisible(QDockWidget* dock);
+public:
+    /** The folder of the drawing templates shipped with FableCAD. */
+    static QString templatesDirectory();
+    static QString builtInTemplate(const QString& name);
 public slots:
     void slotFocus();
     void slotKillAllActions();
@@ -176,6 +180,10 @@ public slots:
     void slotEnableActions(bool enable) const;
     /** generates a new document based in predefined template */
     void slotFileNewFromDefaultTemplate();
+    /** The start window: new drawing, open, recent files, example. At startup closing it opens a blank drawing. */
+    void showStartPage(bool atStartup = false);
+    /** Starts a drawing from a template shipped with FableCAD, such as "A4 portrait". */
+    void newDrawingFromBuiltInTemplate(const QString& name);
     /** generates a new document based in selected template */
     void slotFileNewFromTemplate();
     /** opens a document */

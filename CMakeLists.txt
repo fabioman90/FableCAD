@@ -2376,6 +2376,8 @@ set (MAIN_SOURCES
      librecad/src/main/console_dxf2png.h
      librecad/src/ui/dialogs/main/qg_dlginitial.cpp
      librecad/src/ui/dialogs/main/qg_dlginitial.h
+     librecad/src/ui/dialogs/main/lc_startdialog.cpp
+     librecad/src/ui/dialogs/main/lc_startdialog.h
      ${LIBRECAD_RES}
 )
 
@@ -2666,7 +2668,7 @@ foreach(qt_locale it de fr es pt_BR)
     endif()
 endforeach()
 
-foreach(resource_dir fonts patterns library)
+foreach(resource_dir fonts patterns library templates examples)
     install(DIRECTORY "librecad/support/${resource_dir}/"
         DESTINATION "${LIBRECAD_DATA_INSTALL_DIR}/${resource_dir}" COMPONENT Resources)
 endforeach()

@@ -115,10 +115,34 @@ std::shared_ptr<RS_ActionInterface> QG_ActionHandler::setCurrentAction(const RS2
 
     if (a != nullptr) {
         m_view->setCurrentAction(a);
+        if (data == nullptr && isRepeatable(id)) {
+            m_lastRepeatableAction = id;
+        }
     }
 
     RS_DEBUG->print("QG_ActionHandler::setCurrentAction(): OK");
     return a;
+}
+
+bool QG_ActionHandler::isRepeatable(const RS2::ActionType id) {
+    // Drawing, polyline, dimension and modify tools, the measuring tools and
+    // exploding: not zoom, selection, snapping, layers or file commands.
+    return (id >= RS2::ActionDrawArc && id < RS2::ActionSnapFree && id != RS2::ActionSelectPoints)
+        || (id >= RS2::ActionInfoPoint && id < RS2::ActionLayersDefreezeAll)
+        || id == RS2::ActionBlocksExplode || id == RS2::ActionModifyExplodeText;
+}
+
+bool QG_ActionHandler::isIdle() const {
+    const RS_ActionInterface* current = getCurrentAction();
+    return current == nullptr || current->rtti() == RS2::ActionDefault;
+}
+
+bool QG_ActionHandler::repeatLastAction() const {
+    if (m_lastRepeatableAction == RS2::ActionNone || m_view == nullptr) {
+        return false;
+    }
+    const RS2::ActionType id = m_lastRepeatableAction;
+    return setCurrentAction(id) != nullptr;
 }
 
 void QG_ActionHandler::setSnapManager(LC_SnapManager* snapManager) {
@@ -179,6 +203,10 @@ bool QG_ActionHandler::command(const QString& cmd) const {
     }
 
     if (cmd.isEmpty()) {
+        // Enter or Space with no tool running starts the last tool again.
+        if (isIdle() && repeatLastAction()) {
+            return true;
+        }
         if (LC_GET_BOOL("Keyboard/ToggleFreeSnapOnSpace")) {
             RS_DEBUG->print("QG_ActionHandler::command: toggle Snap Free: begin");
             const bool isSnappingFree = m_snapManager->toggleTemporarySnapFree();

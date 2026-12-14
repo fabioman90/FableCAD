@@ -168,7 +168,8 @@ const LC_CommandItem g_commandList[] = {
         {
             {{"linerec", LC_CommandText QT_TRANSLATE_NOOP3("QObject", "linerec", "draw rectangle")}},
             {{"re", LC_CommandText QT_TRANSLATE_NOOP3("QObject", "re", "draw rectangle")},
-             {"rect", LC_CommandText QT_TRANSLATE_NOOP3("QObject", "rect", "draw rectangle")}},
+             {"rect", LC_CommandText QT_TRANSLATE_NOOP3("QObject", "rect", "draw rectangle")},
+             {"rec", LC_CommandText QT_TRANSLATE_NOOP3("QObject", "rec", "draw rectangle")}},
             RS2::ActionDrawLineRectangle
         },
         // draw  rectangle 1 Point
@@ -528,7 +529,8 @@ const LC_CommandItem g_commandList[] = {
         // draw ellipse by axis - v2.2.0r2
         {
             {{"ellipsec2p", LC_CommandText QT_TRANSLATE_NOOP3("QObject", "ellipsec2p", "ellipse axis")}},
-            {{"ea", LC_CommandText QT_TRANSLATE_NOOP3("QObject", "ea", "ellipse axis")}},
+            {{"ea", LC_CommandText QT_TRANSLATE_NOOP3("QObject", "ea", "ellipse axis")},
+             {"el", LC_CommandText QT_TRANSLATE_NOOP3("QObject", "el", "draw ellipse")}},
             RS2::ActionDrawEllipseAxis
         },
         {
@@ -673,13 +675,15 @@ const LC_CommandItem g_commandList[] = {
         // dimension aligned
         {
             {{"dimaligned", LC_CommandText QT_TRANSLATE_NOOP3("QObject", "dimaligned", "dimension - aligned")}},
-            {{"ds", LC_CommandText QT_TRANSLATE_NOOP3("QObject", "ds", "dimension - aligned")}},   // - v2.2.0r2 (Change to previous version)
+            {{"ds", LC_CommandText QT_TRANSLATE_NOOP3("QObject", "ds", "dimension - aligned")},
+             {"dal", LC_CommandText QT_TRANSLATE_NOOP3("QObject", "dal", "dimension - aligned")}},   // - v2.2.0r2 (Change to previous version)
             RS2::ActionDimAligned
         },
         // dimension linear
         {
             {{"dimlinear", LC_CommandText QT_TRANSLATE_NOOP3("QObject", "dimlinear", "dimension - linear")}},
-            {{"dl", LC_CommandText QT_TRANSLATE_NOOP3("QObject", "dl", "dimension - linear")}},
+            {{"dl", LC_CommandText QT_TRANSLATE_NOOP3("QObject", "dl", "dimension - linear")},
+             {"dli", LC_CommandText QT_TRANSLATE_NOOP3("QObject", "dli", "dimension - linear")}},
             RS2::ActionDimLinear
         },
         // dimension ordinate
@@ -709,14 +713,16 @@ const LC_CommandItem g_commandList[] = {
         {
             {{"dimradius", LC_CommandText QT_TRANSLATE_NOOP3("QObject", "dimradius", "dimension - radial")},
              {"dimradial", LC_CommandText QT_TRANSLATE_NOOP3("QObject", "dimradial", "dimension - radial")}},
-            {{"dr", LC_CommandText QT_TRANSLATE_NOOP3("QObject", "dr", "dimension - radial")}},
+            {{"dr", LC_CommandText QT_TRANSLATE_NOOP3("QObject", "dr", "dimension - radial")},
+             {"dra", LC_CommandText QT_TRANSLATE_NOOP3("QObject", "dra", "dimension - radius")}},
             RS2::ActionDimRadial
         },
         // dimension diameter
         {
             {{"dimdiameter", LC_CommandText QT_TRANSLATE_NOOP3("QObject", "dimdiameter", "dimension - diametric")}},
             {{"dd", LC_CommandText QT_TRANSLATE_NOOP3("QObject", "dd", "dimension - diametric")},
-             {"dimdiametric", LC_CommandText QT_TRANSLATE_NOOP3("QObject", "dimdiametric", "dimension - diametric")}},
+             {"dimdiametric", LC_CommandText QT_TRANSLATE_NOOP3("QObject", "dimdiametric", "dimension - diametric")},
+             {"ddi", LC_CommandText QT_TRANSLATE_NOOP3("QObject", "ddi", "dimension - diameter")}},
             RS2::ActionDimDiametric
         },
         // dimension angular
@@ -743,7 +749,8 @@ const LC_CommandItem g_commandList[] = {
         // move
         {
             {{"modmove", LC_CommandText QT_TRANSLATE_NOOP3("QObject", "modmove", "modify - move (copy)")}},
-            {{"mv", LC_CommandText QT_TRANSLATE_NOOP3("QObject", "mv", "modify - move (copy)")}},
+            {{"mv", LC_CommandText QT_TRANSLATE_NOOP3("QObject", "mv", "modify - move (copy)")},
+             {"move", LC_CommandText QT_TRANSLATE_NOOP3("QObject", "move", "modify - move")}},
             RS2::ActionModifyMove
         },
         // rotate
@@ -822,14 +829,16 @@ const LC_CommandItem g_commandList[] = {
              {"chamfer", LC_CommandText QT_TRANSLATE_NOOP3("QObject", "chamfer", "modify - bevel")}},
             {{"modbevel", LC_CommandText QT_TRANSLATE_NOOP3("QObject", "modbevel", "modify - bevel")},
              {"bev", LC_CommandText QT_TRANSLATE_NOOP3("QObject", "bev", "modify - bevel")},
-             {"ch", LC_CommandText QT_TRANSLATE_NOOP3("QObject", "ch", "modify - bevel")}},
+             {"ch", LC_CommandText QT_TRANSLATE_NOOP3("QObject", "ch", "modify - bevel")},
+             {"cha", LC_CommandText QT_TRANSLATE_NOOP3("QObject", "cha", "modify - chamfer")}},
             RS2::ActionModifyBevel
         },
         // fillet
         {
             {{"fillet", LC_CommandText QT_TRANSLATE_NOOP3("QObject", "fillet", "modify - fillet")}},
             {{"modfillet", LC_CommandText QT_TRANSLATE_NOOP3("QObject", "modfillet", "modify - fillet")},
-             {"fi", LC_CommandText QT_TRANSLATE_NOOP3("QObject", "fi", "modify - fillet")}},
+             {"fi", LC_CommandText QT_TRANSLATE_NOOP3("QObject", "fi", "modify - fillet")},
+             {"f", LC_CommandText QT_TRANSLATE_NOOP3("QObject", "f", "modify - fillet")}},
             RS2::ActionModifyRound
         },
         // divide
@@ -870,14 +879,16 @@ const LC_CommandItem g_commandList[] = {
         {
             {{"explode", LC_CommandText QT_TRANSLATE_NOOP3("QObject", "explode", "explode block/polyline into entities")}},
             {{"modexplode", LC_CommandText QT_TRANSLATE_NOOP3("QObject", "modexplode", "explode block/polyline into entities")},
-             {"xp", LC_CommandText QT_TRANSLATE_NOOP3("QObject", "xp", "explode block/polyline into entities")}},
+             {"xp", LC_CommandText QT_TRANSLATE_NOOP3("QObject", "xp", "explode block/polyline into entities")},
+             {"x", LC_CommandText QT_TRANSLATE_NOOP3("QObject", "x", "modify - explode")}},
             RS2::ActionBlocksExplode
         },
         // delete
         {
             {{"moddelete", LC_CommandText QT_TRANSLATE_NOOP3("QObject", "moddelete", "modify - delete (erase)")}},
             {{"er", LC_CommandText QT_TRANSLATE_NOOP3("QObject", "er", "modify - delete (erase)")},
-             {"del", LC_CommandText QT_TRANSLATE_NOOP3("QObject", "del", "modify - delete (erase)")}},
+             {"del", LC_CommandText QT_TRANSLATE_NOOP3("QObject", "del", "modify - delete (erase)")},
+             {"erase", LC_CommandText QT_TRANSLATE_NOOP3("QObject", "erase", "modify - erase")}},
             RS2::ActionModifyDelete
         },
 
@@ -923,13 +934,16 @@ const LC_CommandItem g_commandList[] = {
         {
             {{"text", LC_CommandText QT_TRANSLATE_NOOP3("QObject", "text", "draw text")}},
             {{"tx", LC_CommandText QT_TRANSLATE_NOOP3("QObject", "tx", "draw text")},   // - v2.2.0r2
-             {"txt", LC_CommandText QT_TRANSLATE_NOOP3("QObject", "txt", "draw text")}},
+             {"txt", LC_CommandText QT_TRANSLATE_NOOP3("QObject", "txt", "draw text")},
+             {"t", LC_CommandText QT_TRANSLATE_NOOP3("QObject", "t", "draw text")},
+             {"dt", LC_CommandText QT_TRANSLATE_NOOP3("QObject", "dt", "draw text")}},
             RS2::ActionDrawText
         },
         // draw hatch
         {
             {{"hatch", LC_CommandText QT_TRANSLATE_NOOP3("QObject", "hatch", "draw hatch")}},
-            {{"ha", LC_CommandText QT_TRANSLATE_NOOP3("QObject", "ha", "draw hatch")}},
+            {{"ha", LC_CommandText QT_TRANSLATE_NOOP3("QObject", "ha", "draw hatch")},
+             {"h", LC_CommandText QT_TRANSLATE_NOOP3("QObject", "h", "draw hatch")}},
             RS2::ActionDrawHatch
         },
         // draw point
@@ -1095,7 +1109,8 @@ const LC_CommandItem g_commandList[] = {
         // zoom auto
         {
             {{"zoomauto", LC_CommandText QT_TRANSLATE_NOOP3("QObject", "zoomauto", "zoom - auto")}},
-            {{"za", LC_CommandText QT_TRANSLATE_NOOP3("QObject", "za", "zoom - auto")}},
+            {{"za", LC_CommandText QT_TRANSLATE_NOOP3("QObject", "za", "zoom - auto")},
+             {"z", LC_CommandText QT_TRANSLATE_NOOP3("QObject", "z", "zoom auto")}},
             RS2::ActionZoomAuto
         },
         // zoom previous
@@ -1113,7 +1128,8 @@ const LC_CommandItem g_commandList[] = {
         // zoom pan
         {
             {{"zoompan", LC_CommandText QT_TRANSLATE_NOOP3("QObject", "zoompan", "zoom - pan")}},
-            {{"zp", LC_CommandText QT_TRANSLATE_NOOP3("QObject", "zp", "zoom - pan")}},
+            {{"zp", LC_CommandText QT_TRANSLATE_NOOP3("QObject", "zp", "zoom - pan")},
+             {"p", LC_CommandText QT_TRANSLATE_NOOP3("QObject", "p", "zoom pan")}},
             RS2::ActionZoomPan
         }
     };

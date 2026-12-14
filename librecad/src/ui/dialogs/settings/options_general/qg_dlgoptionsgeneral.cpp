@@ -164,7 +164,7 @@ void QG_DlgOptionsGeneral::init(){
         RS_DEBUG->print("QG_DlgOptionsGeneral::init: adding %s to combobox",
                         lang.toLatin1().data());
 
-        if (QString l = RS_SYSTEM->symbolToLanguage(lang); !l.isEmpty() && cbLanguage->findData(lang) == -1) {
+        if (QString l = RS_System::languageDisplayName(lang, languageList); !l.isEmpty() && cbLanguage->findData(lang) == -1) {
             RS_DEBUG->print("QG_DlgOptionsGeneral::init: %s", l.toLatin1().data());
             cbLanguage->addItem(l, lang);
             cbLanguageCmd->addItem(l, lang);

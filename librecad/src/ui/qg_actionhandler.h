@@ -62,6 +62,13 @@ public:
     void setDocumentAndView(RS_Document* doc, RS_GraphicView* graphicView);
     void setActionContext(LC_DefaultActionContext* actionContext) {m_actionContext = actionContext;}
     void setSnapManager(LC_SnapManager* snapManager);
+    /** The last drawing, modify, dimension or info tool started, for "Repeat". */
+    RS2::ActionType lastRepeatableAction() const {return m_lastRepeatableAction;}
+    /** Starts the last tool again, like Enter in AutoCAD. Returns false without one. */
+    bool repeatLastAction() const;
+    /** Starts the last drawing or editing tool again when no tool is running. */
+    bool repeatLastActionIfIdle() const {return isIdle() && repeatLastAction();}
+    static bool isRepeatable(RS2::ActionType id);
     virtual std::shared_ptr<RS_ActionInterface> createActionInstance(RS2::ActionType id, void* data) const;
 public slots:
     void setSnaps(const RS_SnapMode&s) const;
@@ -73,6 +80,8 @@ private:
     RS_Document* m_document {nullptr};
     LC_DefaultActionContext* m_actionContext{nullptr};
     LC_SnapManager* m_snapManager {nullptr};
+    mutable RS2::ActionType m_lastRepeatableAction {RS2::ActionNone};
+    bool isIdle() const;
 };
 
 #endif
