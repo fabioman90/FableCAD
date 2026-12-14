@@ -4298,7 +4298,7 @@ End Edge Point: (%9 , %10)</source>
         <translation>Angolo: %1
 Complementare: %2
 Supplementare: %3
-Esplementare: %4
+Angolo esplementare: %4
 Punto iniziale del lato: (%5 , %6)
 Punto di intersezione: (%7, %8)
 Punto finale del lato: (%9 , %10)</translation>
