@@ -3843,7 +3843,7 @@ or [%2]</source>
     <message>
         <location filename="../src/ui/main/init/lc_actionfactory.cpp" line="685"/>
         <source>&amp;Quit</source>
-        <translation>&amp;Çık</translation>
+        <translation type="unfinished">&amp;Çık</translation>
     </message>
     <message>
         <location filename="../src/ui/main/init/lc_actionfactory.cpp" line="677"/>
@@ -4215,6 +4215,14 @@ or [%2]</source>
         <source>Save A&amp;ll...</source>
         <translation>&amp;Tümünü Kaydet...</translation>
     </message>
+    <message>
+        <source>Export Scaled PDF…</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Recover Legacy DXF (UTF-8)...</source>
+        <translation type="unfinished"></translation>
+    </message>
 </context>
 <context>
     <name>LC_ActionFileExportMakerCam</name>
@@ -4336,12 +4344,12 @@ End Edge Point: (%9, %10)</translation>
     <message>
         <location filename="../src/actions/drawing/info/lc_actioninfo3pointsangle.cpp" line="217"/>
         <source>Angle 1:</source>
-        <translation>1</translation>
+        <translation type="unfinished">1</translation>
     </message>
     <message>
         <location filename="../src/actions/drawing/info/lc_actioninfo3pointsangle.cpp" line="218"/>
         <source>Angle 2:</source>
-        <translation>2</translation>
+        <translation type="unfinished">2</translation>
     </message>
 </context>
 <context>
@@ -4623,12 +4631,12 @@ Puan: (%8, %9)</translation>
     <message>
         <location filename="../src/actions/drawing/pick/lc_actioninteractivepickangle.cpp" line="327"/>
         <source>Angle 1:</source>
-        <translation>1</translation>
+        <translation type="unfinished">1</translation>
     </message>
     <message>
         <location filename="../src/actions/drawing/pick/lc_actioninteractivepickangle.cpp" line="328"/>
         <source>Angle 2:</source>
-        <translation>2</translation>
+        <translation type="unfinished">2</translation>
     </message>
     <message>
         <location filename="../src/actions/drawing/pick/lc_actioninteractivepickangle.cpp" line="336"/>
@@ -5110,14 +5118,14 @@ Puan: (%8, %9)</translation>
         <location filename="../src/actions/drawing/modify/lc_action_modify_break_divide.cpp" line="371"/>
         <location filename="../src/actions/drawing/modify/lc_action_modify_break_divide.cpp" line="470"/>
         <source>Point 1:</source>
-        <translation>1</translation>
+        <translation type="unfinished">1</translation>
     </message>
     <message>
         <location filename="../src/actions/drawing/modify/lc_action_modify_break_divide.cpp" line="250"/>
         <location filename="../src/actions/drawing/modify/lc_action_modify_break_divide.cpp" line="373"/>
         <location filename="../src/actions/drawing/modify/lc_action_modify_break_divide.cpp" line="472"/>
         <source>Point 2:</source>
-        <translation>2</translation>
+        <translation type="unfinished">2</translation>
     </message>
     <message>
         <location filename="../src/actions/drawing/modify/lc_action_modify_break_divide.cpp" line="369"/>
@@ -5128,13 +5136,13 @@ Puan: (%8, %9)</translation>
         <location filename="../src/actions/drawing/modify/lc_action_modify_break_divide.cpp" line="370"/>
         <location filename="../src/actions/drawing/modify/lc_action_modify_break_divide.cpp" line="469"/>
         <source>Angle 1:</source>
-        <translation>1</translation>
+        <translation type="unfinished">1</translation>
     </message>
     <message>
         <location filename="../src/actions/drawing/modify/lc_action_modify_break_divide.cpp" line="372"/>
         <location filename="../src/actions/drawing/modify/lc_action_modify_break_divide.cpp" line="471"/>
         <source>Angle 2:</source>
-        <translation>2</translation>
+        <translation type="unfinished">2</translation>
     </message>
     <message>
         <location filename="../src/actions/drawing/modify/lc_action_modify_break_divide.cpp" line="468"/>
@@ -7068,6 +7076,16 @@ Are you sure you are going to discard changes?</source>
         <translation>Bazı haritalar değiştirildi.
 Kartpostalarını kıracağınızdan emin misiniz?</translation>
     </message>
+    <message>
+        <source>FableCAD shortcuts file (*.%1)</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Shortcuts mappings were not imported.
+
+ The file does not contain a FableCAD shortcut mapping.</source>
+        <translation type="unfinished"></translation>
+    </message>
 </context>
 <context>
     <name>LC_AlignOptionsFiller</name>
@@ -7800,7 +7818,7 @@ Kartpostalarını kıracağınızdan emin misiniz?</translation>
     <message>
         <location filename="../src/ui/dialogs/entity/lc_propertieseditingwidget_arc.ui" line="502"/>
         <source>End Angle:</source>
-        <translation>1</translation>
+        <translation type="unfinished">1</translation>
     </message>
     <message>
         <location filename="../src/ui/dialogs/entity/lc_propertieseditingwidget_arc.ui" line="524"/>
@@ -7909,6 +7927,16 @@ Kartpostalarını kıracağınızdan emin misiniz?</translation>
         <location filename="../src/ui/action_options/curve/lc_arc_tangential_options_widget.ui" line="128"/>
         <source>Pick angle from drawing</source>
         <translation type="unfinished">Çizim açısını çizimden alın</translation>
+    </message>
+    <message>
+        <source>Radius</source>
+        <comment>Draw Tangential Arc by the given radius</comment>
+        <translation>Yarıçap</translation>
+    </message>
+    <message>
+        <source>Angle</source>
+        <comment>Draw Tangential Arc by the given radius</comment>
+        <translation>Açı</translation>
     </message>
 </context>
 <context>
@@ -9062,6 +9090,14 @@ Kartpostalarını kıracağınızdan emin misiniz?</translation>
         <location filename="../src/ui/dialogs/main/lc_dlgabout.cpp" line="105"/>
         <source>System</source>
         <translation>Sistem Sistem Sistemi</translation>
+    </message>
+    <message>
+        <source>About %1</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>LibreCAD contributors</source>
+        <translation type="unfinished"></translation>
     </message>
 </context>
 <context>
@@ -10490,7 +10526,7 @@ Kartpostalarını kıracağınızdan emin misiniz?</translation>
     <message>
         <location filename="../src/ui/dialogs/entity/lc_dlg_dimension.ui" line="508"/>
         <source>Arrow 1</source>
-        <translation>1</translation>
+        <translation type="unfinished">1</translation>
     </message>
     <message>
         <location filename="../src/ui/dialogs/entity/lc_dlg_dimension.ui" line="515"/>
@@ -10500,7 +10536,7 @@ Kartpostalarını kıracağınızdan emin misiniz?</translation>
     <message>
         <location filename="../src/ui/dialogs/entity/lc_dlg_dimension.ui" line="518"/>
         <source>Arrow 2</source>
-        <translation>2</translation>
+        <translation type="unfinished">2</translation>
     </message>
     <message>
         <location filename="../src/ui/dialogs/entity/lc_dlg_dimension.ui" line="415"/>
@@ -11486,7 +11522,7 @@ Kartpostalarını kıracağınızdan emin misiniz?</translation>
     <message>
         <location filename="../src/ui/dialogs/settings/options_drawing/lc_dlgnewdimstyle.ui" line="54"/>
         <source>Diameter Dimensions</source>
-        <translation>1</translation>
+        <translation type="unfinished">1</translation>
     </message>
     <message>
         <location filename="../src/ui/dialogs/settings/options_drawing/lc_dlgnewdimstyle.ui" line="59"/>
@@ -12790,6 +12826,38 @@ Kartpostalarını kıracağınızdan emin misiniz?</translation>
     <message>
         <location filename="../src/ui/main/persistence/lc_documentsstorage.cpp" line="446"/>
         <source>Skipped a backup that would replace the protected original legacy DXF.</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>The experimental DWG projection could not be verified.</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Detailed editing diagnostics require the Acadrust DWG reader. You can save an editable DWG 2018 copy for review. Advanced DWG objects may be omitted.</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Choose a new file name for the DWG copy.</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>The verified DWG copy could not be saved.</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>This build does not support saving DWG files.</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Experimental DWG</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Choose a different file name to preserve the original DWG.</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>The DXF could not be verified and saved. The destination was preserved.</source>
         <translation type="unfinished"></translation>
     </message>
 </context>
@@ -14215,7 +14283,7 @@ Kartpostalarını kıracağınızdan emin misiniz?</translation>
     <message>
         <location filename="../src/ui/dialogs/entity/lc_propertieseditingwidget_image.ui" line="98"/>
         <source>Insert Point(x):</source>
-        <translation>(x):</translation>
+        <translation type="unfinished">(x):</translation>
     </message>
     <message>
         <location filename="../src/ui/dialogs/entity/lc_propertieseditingwidget_image.ui" line="121"/>
@@ -14452,7 +14520,7 @@ Kartpostalarını kıracağınızdan emin misiniz?</translation>
     <message>
         <location filename="../src/ui/dialogs/entity/lc_propertieseditingwidget_insert.ui" line="158"/>
         <source>Scale Y:</source>
-        <translation>Y:</translation>
+        <translation type="unfinished">Y:</translation>
     </message>
     <message>
         <location filename="../src/ui/dialogs/entity/lc_propertieseditingwidget_insert.ui" line="177"/>
@@ -15310,6 +15378,12 @@ This can recover drawings saved by FableCAD 2.2.1, but it will also reveal entit
     <message>
         <location filename="../src/ui/dock_widgets/layers_tree/lc_layertreewidget.cpp" line="1807"/>
         <source>Restore Entity Visibility</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Make %1 individually invisible model/paper-space entities on layer &quot;%2&quot; visible?
+
+This can recover drawings saved by earlier versions of the drawing engine, but it will also reveal entities that were intentionally hidden.</source>
         <translation type="unfinished"></translation>
     </message>
 </context>
@@ -17187,6 +17261,11 @@ This can recover drawings saved by FableCAD 2.2.1, but it will also reveal entit
         <location filename="../src/ui/action_options/line/lc_line_snake_options_widget.ui" line="331"/>
         <source>Pick angle from drawing</source>
         <translation type="unfinished">Çizim açısını çizimden alın</translation>
+    </message>
+    <message>
+        <source>If checked, angle is relative to previous segment</source>
+        <comment>Angle is relative to previous segment</comment>
+        <translation type="unfinished"></translation>
     </message>
 </context>
 <context>
@@ -21202,7 +21281,7 @@ This can recover drawings saved by FableCAD 2.2.1, but it will also reveal entit
         <location filename="../src/ui/main/init/lc_menufactory_main.cpp" line="219"/>
         <location filename="../src/ui/main/init/lc_menufactory_main.cpp" line="254"/>
         <source>Splin&amp;e</source>
-        <translation>Eğr&amp;i</translation>
+        <translation type="unfinished">Eğr&amp;i</translation>
     </message>
     <message>
         <location filename="../src/ui/main/init/lc_menufactory_main.cpp" line="198"/>
@@ -21450,6 +21529,54 @@ This can recover drawings saved by FableCAD 2.2.1, but it will also reveal entit
         <location filename="../src/ui/main/init/lc_menufactory_main.cpp" line="729"/>
         <source>CAD Toolbars</source>
         <translation>CAD Araç Çubukları</translation>
+    </message>
+    <message>
+        <source>&amp;Project repository</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Check for Updates…</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Drawing Recovery…</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Drawing Tools</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>DWG Diagnostics…</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Import Vector PDF…</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Recover DXF…</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Import STEP View…</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Trace Raster Image…</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Nest Parts on Sheet…</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Combine DXF Contours…</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Light Interface Theme</source>
+        <translation type="unfinished"></translation>
     </message>
 </context>
 <context>
@@ -22955,7 +23082,7 @@ Uyarı: Bu eylem geri alınamaz!</translation>
     <message>
         <location filename="../src/ui/dock_widgets/pen_palette/lc_peninforegistry.cpp" line="322"/>
         <source>Border</source>
-        <translation>Sınır Sınır Sınırı</translation>
+        <translation type="unfinished">Sınır Sınır Sınırı</translation>
     </message>
     <message>
         <location filename="../src/ui/dock_widgets/pen_palette/lc_peninforegistry.cpp" line="323"/>
@@ -23223,7 +23350,7 @@ Uyarı: Bu eylem geri alınamaz!</translation>
     <message>
         <location filename="../src/ui/dock_widgets/pen_palette/lc_penpaletteoptionsdialog.ui" line="257"/>
         <source>RGB</source>
-        <translation>127</translation>
+        <translation type="unfinished">127</translation>
     </message>
     <message>
         <location filename="../src/ui/dock_widgets/pen_palette/lc_penpaletteoptionsdialog.ui" line="264"/>
@@ -24407,6 +24534,18 @@ Yeniden başlatmadan düzenleyici aracılığıyla kalem kaydederseniz, palettek
         <location filename="../src/ui/action_options/print_preview/lc_print_preview_options_widget.cpp" line="432"/>
         <source>Paper scale factor smaller than min print ratio</source>
         <translation>Kağıt ölçek çarpanı en küçük baskı oranından küçük</translation>
+    </message>
+    <message>
+        <source>Center Area</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Select two corners to center the paper on a drawing area at the current scale.</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Export PDF…</source>
+        <translation type="unfinished"></translation>
     </message>
 </context>
 <context>
@@ -26081,7 +26220,7 @@ Yeniden başlatmadan düzenleyici aracılığıyla kalem kaydederseniz, palettek
         <location filename="../src/ui/dock_widgets/property_sheet/metaentity/entities/lc_propertiesprovider_dim_base.cpp" line="764"/>
         <location filename="../src/ui/dock_widgets/property_sheet/metaentity/entities/lc_propertiesprovider_dim_base.cpp" line="816"/>
         <source>Fit</source>
-        <translation>Sığdır</translation>
+        <translation type="unfinished">Sığdır</translation>
     </message>
     <message>
         <location filename="../src/ui/dock_widgets/property_sheet/metaentity/entities/lc_propertiesprovider_dim_base.cpp" line="764"/>
@@ -30161,7 +30300,7 @@ Yeniden başlatmadan düzenleyici aracılığıyla kalem kaydederseniz, palettek
     <message>
         <location filename="../src/ui/dock_widgets/property_sheet/metaentity/entities/lc_propertiesprovider_text.cpp" line="58"/>
         <source>Fit</source>
-        <translation>Sığdır</translation>
+        <translation type="unfinished">Sığdır</translation>
     </message>
     <message>
         <location filename="../src/ui/dock_widgets/property_sheet/metaentity/entities/lc_propertiesprovider_text.cpp" line="65"/>
@@ -30828,7 +30967,7 @@ Yeniden başlatmadan düzenleyici aracılığıyla kalem kaydederseniz, palettek
         <location filename="../src/ui/dock_widgets/entity_info/lc_quickinfoentitydata.cpp" line="657"/>
         <location filename="../src/ui/dock_widgets/entity_info/lc_quickinfoentitydata.cpp" line="692"/>
         <source>Diameter</source>
-        <translation>1</translation>
+        <translation type="unfinished">1</translation>
     </message>
     <message>
         <location filename="../src/ui/dock_widgets/entity_info/lc_quickinfoentitydata.cpp" line="615"/>
@@ -31000,7 +31139,7 @@ Yeniden başlatmadan düzenleyici aracılığıyla kalem kaydederseniz, palettek
         <location filename="../src/ui/dock_widgets/entity_info/lc_quickinfoentitydata.cpp" line="942"/>
         <location filename="../src/ui/dock_widgets/entity_info/lc_quickinfoentitydata.cpp" line="963"/>
         <source>Scale Y</source>
-        <translation>Y</translation>
+        <translation type="unfinished">Y</translation>
     </message>
     <message>
         <location filename="../src/ui/dock_widgets/entity_info/lc_quickinfoentitydata.cpp" line="943"/>
@@ -31078,7 +31217,7 @@ Katman: </translation>
     <message>
         <location filename="../src/ui/dock_widgets/entity_info/lc_quickinfoentitydata.cpp" line="573"/>
         <source>Angle 2</source>
-        <translation>2</translation>
+        <translation type="unfinished">2</translation>
     </message>
     <message>
         <location filename="../src/ui/dock_widgets/entity_info/lc_quickinfoentitydata.cpp" line="588"/>
@@ -31224,7 +31363,7 @@ Katman: </translation>
     <message>
         <location filename="../src/ui/dock_widgets/entity_info/lc_quickinfoentitydata.cpp" line="1111"/>
         <source>Mirrored in X</source>
-        <translation>X</translation>
+        <translation type="unfinished">X</translation>
     </message>
     <message>
         <location filename="../src/ui/dock_widgets/entity_info/lc_quickinfoentitydata.cpp" line="1113"/>
@@ -34112,6 +34251,10 @@ p, li { beyaz uzay: pre-wrap; }
         <source>Can&apos;t open provided file for reading. Preferences were not imported.</source>
         <translation>Okuma için sunulan dosyayı açamaz. Tercihler ithal edilmedi.</translation>
     </message>
+    <message>
+        <source>Unexpected format of file, it does not contains valid FableCAD data.</source>
+        <translation type="unfinished"></translation>
+    </message>
 </context>
 <context>
     <name>LC_ShortcutButton</name>
@@ -35395,7 +35538,7 @@ p, li { beyaz uzay: pre-wrap; }
     <message>
         <location filename="../src/ui/dialogs/entity/lc_textpropertieseditingwidget.cpp" line="58"/>
         <source>Fit</source>
-        <translation>Sığdır</translation>
+        <translation type="unfinished">Sığdır</translation>
     </message>
     <message>
         <location filename="../src/ui/dialogs/entity/lc_textpropertieseditingwidget.cpp" line="59"/>
@@ -36823,6 +36966,208 @@ The original opens in a separate document. Mixed encodings and raw metadata are 
         <location filename="../src/ui/main/qc_applicationwindow.cpp" line="1355"/>
         <source>Close All cancelled</source>
         <translation>Tümünü kapat iptal edildi</translation>
+    </message>
+    <message>
+        <source>DWG 2018 (*.dwg)</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Top</source>
+        <translation>Top</translation>
+    </message>
+    <message>
+        <source>Right</source>
+        <translation>Doğru</translation>
+    </message>
+    <message>
+        <source>Intersection</source>
+        <translation>Intersection</translation>
+    </message>
+    <message>
+        <source>Use this only for known older R12–R2004 DXF files that contain UTF-8 text but declare the ANSI_1252 code page. This is not automatic encoding detection.
+
+The original opens in a separate document. Mixed encodings and raw metadata are not guaranteed to recover correctly. Review the result, then use Save As to save a corrected copy instead of replacing the original.</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Legacy DXF recovery</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Recover Legacy DXF (UTF-8)</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Legacy UTF-8 recovery opens DXF files only. Use ordinary Open for DWG and other formats.</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Loaded with legacy UTF-8 recovery: %1. Use Save As to save a corrected copy. Mixed encodings and raw metadata are not guaranteed to recover correctly.</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>DWG Diagnostics</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Open a DWG drawing to inspect it.</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Review this drawing before saving a DWG copy.</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Save Verified Copy…</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Save Verified DWG Copy</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Verified DWG copy saved.</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Drawing Tools</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>The optional drawing tools are unavailable. Configure FABLECAD_DRAWING_TOOLS with the absolute path to the executable helper.</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Import Vector PDF</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Nest Parts on Sheet</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Import STEP View</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Trace Raster Image</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Recover DXF</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Combine DXF Contours</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>PDF files (*.pdf)</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Images (*.png *.jpg *.jpeg)</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>STEP models (*.step *.stp)</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>DXF drawings (*.dxf)</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>PDF page number</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Millimetres per PDF point</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Front</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Projection</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Include hidden edges on a separate layer?</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Reference length in the image (pixels)</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Actual length of the same reference (mm)</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Sheet width (drawing units)</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Sheet height (drawing units)</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Clearance between parts and edges</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Allow 90° rotation</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Union</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Difference (first minus second)</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Operation on the two closed polylines</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Save Result as DXF</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>The drawing tool failed.</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>%1 — %2</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Drawing Recovery</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>No autosaved drawings are available.</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Select an autosaved drawing to open as a separate copy.</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Open Recovered Copy</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Save Recovered Copy</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Could not create the recovered copy. Choose an unused writable file name.</source>
+        <translation type="unfinished"></translation>
     </message>
 </context>
 <context>
@@ -42243,6 +42588,14 @@ Bu, Bloğun kendisinin tüm varlıklarını yinelemeli olarak değiştirir.</tra
         <source>Automatically zoom drawing when opening</source>
         <translation>Dosyayı açarken çizimi sığdır</translation>
     </message>
+    <message>
+        <source>If selected, entities selection window is defined with pressed left mouse button. Otherwirse, 2 mouse clicks are used for corners</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Check for updates on startup</source>
+        <translation type="unfinished"></translation>
+    </message>
 </context>
 <context>
     <name>QG_DlgOptionsMakerCam</name>
@@ -43236,7 +43589,7 @@ yani pişirme için gereken varsayılan adım değeri</translation>
         <location filename="../src/ui/dialogs/entity/qg_dlg_text.ui" line="547"/>
         <location filename="../src/ui/dialogs/entity/qg_dlg_text.ui" line="550"/>
         <source>Fit</source>
-        <translation>Sığdır</translation>
+        <translation type="unfinished">Sığdır</translation>
     </message>
     <message>
         <location filename="../src/ui/dialogs/entity/qg_dlg_text.ui" line="938"/>
@@ -43628,6 +43981,10 @@ Yapı Katmanının içeriği çıktıda görünmemelidir.</translation>
         <source>Rebuild</source>
         <translation>Yeniden oluştur</translation>
     </message>
+    <message>
+        <source>Search library blocks</source>
+        <translation type="unfinished"></translation>
+    </message>
 </context>
 <context>
     <name>QG_LineTypeBox</name>
@@ -43817,6 +44174,22 @@ Yapı Katmanının içeriği çıktıda görünmemelidir.</translation>
         <source>Border (tiny)</source>
         <translation>Sınır (küçük)</translation>
     </message>
+    <message>
+        <source>As this drawing defines it: %1</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>%1 (not in this drawing)</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>This drawing has no definition for %1</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>no dashes</source>
+        <translation type="unfinished"></translation>
+    </message>
 </context>
 <context>
     <name>QG_MouseWidget</name>
@@ -43939,6 +44312,10 @@ p, li { white-space: pre-wrap; }
         <location filename="../src/ui/components/toolbars/qg_snaptoolbar.cpp" line="227"/>
         <source>World</source>
         <translation>Dünya</translation>
+    </message>
+    <message>
+        <source>Ortho</source>
+        <translation>Ortho</translation>
     </message>
 </context>
 <context>
@@ -44523,7 +44900,7 @@ Do you want to replace it?</source>
         <location filename="../src/lib/engine/rs_units.cpp" line="234"/>
         <location filename="../src/lib/engine/rs_units.cpp" line="306"/>
         <source>Lightyear</source>
-        <translation>Işık yılı</translation>
+        <translation type="unfinished">Işık yılı</translation>
     </message>
     <message>
         <location filename="../src/lib/engine/rs_units.cpp" line="236"/>
@@ -44900,7 +45277,7 @@ Do you want to replace it?</source>
         <location filename="../src/cmd/lc_commandItems.h" line="459"/>
         <source>spl</source>
         <comment>draw spline</comment>
-        <translation>eğç</translation>
+        <translation type="unfinished">eğç</translation>
     </message>
     <message>
         <location filename="../src/cmd/lc_commandItems.h" line="464"/>
@@ -44990,7 +45367,7 @@ Do you want to replace it?</source>
         <location filename="../src/cmd/lc_commandItems.h" line="406"/>
         <source>tan3</source>
         <comment>circle tangent to 3</comment>
-        <translation>tğt3</translation>
+        <translation type="unfinished">tğt3</translation>
     </message>
     <message>
         <location filename="../src/cmd/lc_commandItems.h" line="405"/>
@@ -45092,7 +45469,7 @@ Do you want to replace it?</source>
         <location filename="../src/cmd/lc_commandItems.h" line="1063"/>
         <source>zoomauto</source>
         <comment>zoom - auto</comment>
-        <translation>sığdır</translation>
+        <translation type="unfinished">sığdır</translation>
     </message>
     <message>
         <location filename="../src/cmd/lc_commandItems.h" line="1064"/>
@@ -46354,7 +46731,7 @@ Do you want to replace it?</source>
         <location filename="../src/cmd/lc_commandItems.h" line="235"/>
         <source>align1</source>
         <comment>align entities</comment>
-        <translation>1</translation>
+        <translation type="unfinished">1</translation>
     </message>
     <message>
         <location filename="../src/cmd/lc_commandItems.h" line="236"/>
@@ -46486,7 +46863,7 @@ Do you want to replace it?</source>
         <location filename="../src/cmd/lc_commandItems.h" line="294"/>
         <source>linetan2c</source>
         <comment>tangent two circles</comment>
-        <translation>tğt2ç</translation>
+        <translation type="unfinished">tğt2ç</translation>
     </message>
     <message>
         <location filename="../src/cmd/lc_commandItems.h" line="295"/>
@@ -46882,7 +47259,7 @@ Do you want to replace it?</source>
         <location filename="../src/cmd/lc_commandItems.h" line="514"/>
         <source>ellipse3p</source>
         <comment>ellipse foci</comment>
-        <translation>e3p</translation>
+        <translation type="unfinished">e3p</translation>
     </message>
     <message>
         <location filename="../src/cmd/lc_commandItems.h" line="515"/>
@@ -47787,7 +48164,7 @@ Do you want to replace it?</source>
     <message>
         <location filename="../src/cmd/lc_commandItems.h" line="1169"/>
         <source>fit</source>
-        <translation>sığ</translation>
+        <translation type="unfinished">sığ</translation>
     </message>
     <message>
         <location filename="../src/cmd/lc_commandItems.h" line="1170"/>
@@ -48831,6 +49208,104 @@ Please check the filename and permissions.</source>
         <source>Shapefile %1 contained %2 records but none were readable</source>
         <translation type="unfinished"></translation>
     </message>
+    <message>
+        <source>This DWG contains table data that FableCAD cannot preserve (%1). Save a DXF copy to keep working on the drawing.</source>
+        <comment>RS_FilterDXFRW</comment>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>A DWG entity identifier is outside the supported range.</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source> - copy.dwg</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>DWG %1 (original format) (*.dwg)</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Source format: %1</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Output format: DWG 2018 (AC1032)</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>No model-space entities with restricted DWG editing were identified.</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Model-space entities with restricted DWG editing:</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>%1: %2</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Entity type %1: %2</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>The copy is reopened and checked before it is written to the destination.</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>The experimental DWG session cannot save these layer changes.</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>The experimental DWG session cannot save these block definition changes.</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>This experimental DWG session cannot save one or more of these changes.</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Cannot export the edited annotations.</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Cannot publish the verified DWG.</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>The experimental DWG process has stopped.</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>The experimental DWG process did not return a result.</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>This DATATABLE requires the original DWG format. In Save As, select DWG %1 (original format) and choose a different file name.</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>The DWG contains a DATATABLE record that cannot be converted to DWG R2018.</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>The experimental DWG process returned an invalid result.</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Some DWG fields or field references could not be preserved.</source>
+        <comment>RS_FilterDXFRW</comment>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>DWG output version: r2000 (default), r2004, r2007, r2010, r2013, r2018 (AutoCAD 2020, alias r2020).</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Draft</source>
+        <translation type="unfinished"></translation>
+    </message>
 </context>
 <context>
     <name>RS_ActionBlocksCreate</name>
@@ -49582,12 +50057,12 @@ Intersection:@(%7,%8)</translation>
     <message>
         <location filename="../src/actions/drawing/info/rs_actioninfoangle.cpp" line="276"/>
         <source>Line Angle 1:</source>
-        <translation>1</translation>
+        <translation type="unfinished">1</translation>
     </message>
     <message>
         <location filename="../src/actions/drawing/info/rs_actioninfoangle.cpp" line="276"/>
         <source>Line Angle 2:</source>
-        <translation>2</translation>
+        <translation type="unfinished">2</translation>
     </message>
     <message>
         <location filename="../src/actions/drawing/info/rs_actioninfoangle.cpp" line="292"/>
@@ -49856,6 +50331,22 @@ End: (%8, %9)</translation>
         <location filename="../src/actions/print_preview/rs_actionprintpreview.cpp" line="235"/>
         <source>Printout in color</source>
         <translation>Renkli çıktı</translation>
+    </message>
+    <message>
+        <source>Cancel</source>
+        <translation>İptal</translation>
+    </message>
+    <message>
+        <source>The selected area exceeds one page at the current scale.</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Select the first corner of the print area</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Select the opposite corner of the print area</source>
+        <translation type="unfinished"></translation>
     </message>
 </context>
 <context>
@@ -50345,6 +50836,140 @@ End: (%8, %9)</translation>
         <location filename="../src/ui/action_options/snap/qg_snapmiddleoptions.ui" line="81"/>
         <source>Number of equidistant division points</source>
         <translation>Eşit aralıklı bölme noktaları sayısı</translation>
+    </message>
+</context>
+<context>
+    <name>DraftingTool</name>
+    <message>
+        <source>Draw</source>
+        <translation>Çiz</translation>
+    </message>
+    <message>
+        <source>Line</source>
+        <translation>Line</translation>
+    </message>
+    <message>
+        <source>Polyline</source>
+        <translation>Polyline</translation>
+    </message>
+    <message>
+        <source>Rectangle</source>
+        <translation>Dikdörtgen</translation>
+    </message>
+    <message>
+        <source>Circle</source>
+        <translation>Circle</translation>
+    </message>
+    <message>
+        <source>Arc</source>
+        <translation>Arc</translation>
+    </message>
+    <message>
+        <source>Hatch</source>
+        <translation>Yoo</translation>
+    </message>
+    <message>
+        <source>Modify</source>
+        <translation>Modifyify</translation>
+    </message>
+    <message>
+        <source>Move / Copy</source>
+        <translation>Taşı / Kopyala</translation>
+    </message>
+    <message>
+        <source>Offset</source>
+        <translation>Öteleme</translation>
+    </message>
+    <message>
+        <source>Trim</source>
+        <translation>Kırp</translation>
+    </message>
+    <message>
+        <source>Rotate</source>
+        <translation>Döndür</translation>
+    </message>
+    <message>
+        <source>Mirror</source>
+        <translation>Aynala</translation>
+    </message>
+    <message>
+        <source>Scale</source>
+        <translation>Ölçek</translation>
+    </message>
+    <message>
+        <source>Annotate</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Text</source>
+        <translation>Metin</translation>
+    </message>
+    <message>
+        <source>Linear</source>
+        <translation>Linear</translation>
+    </message>
+    <message>
+        <source>Aligned</source>
+        <translation>Hizalı</translation>
+    </message>
+    <message>
+        <source>Distance</source>
+        <translation>Mesafe</translation>
+    </message>
+    <message>
+        <source>View</source>
+        <translation>View</translation>
+    </message>
+    <message>
+        <source>Fit drawing</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Zoom area</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Pan</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Grid</source>
+        <translation>Izgara</translation>
+    </message>
+    <message>
+        <source>Command line</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Workspace</source>
+        <translation>Çalışma Alanı</translation>
+    </message>
+    <message>
+        <source>Layers</source>
+        <translation>Katmanlar</translation>
+    </message>
+    <message>
+        <source>Properties</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Shortcuts</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Save layout</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Restore layout</source>
+        <translation type="unfinished"></translation>
+    </message>
+</context>
+<context>
+    <name>Names</name>
+    <message>
+        <source>(VARIES)</source>
+        <translation type="unfinished"></translation>
     </message>
 </context>
 </TS>

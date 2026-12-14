@@ -1,5 +1,5 @@
 cmake_minimum_required (VERSION 3.28)
-project (LibreCAD VERSION 2.2.11)
+project (LibreCAD VERSION 2.2.13)
 
 set (CMAKE_CXX_STANDARD 17)
 set (CMAKE_CXX_STANDARD_REQUIRED ON)
@@ -2487,6 +2487,53 @@ if(WIN32)
         target_sources(librecad PRIVATE librecad/res/images/fablecad.rc)
         target_include_directories(librecad PRIVATE librecad/res/images)
     endif()
+    # WinSparkle updates the installed program from a signed appcast, like
+    # Sparkle on macOS. It uses the same Ed25519 key as the macOS appcast.
+    set(FABLECAD_WINSPARKLE_DIR "" CACHE PATH "Path to the extracted WinSparkle release")
+    set(FABLECAD_WINSPARKLE_FEED_URL "" CACHE STRING "HTTPS URL of the signed Windows appcast")
+    set(FABLECAD_WINSPARKLE_PUBLIC_KEY "" CACHE STRING "Public Ed25519 key for WinSparkle")
+    if(FABLECAD_WINSPARKLE_DIR OR FABLECAD_WINSPARKLE_FEED_URL OR FABLECAD_WINSPARKLE_PUBLIC_KEY)
+        string(LENGTH "${FABLECAD_WINSPARKLE_PUBLIC_KEY}" key_length)
+        if(CMAKE_SYSTEM_PROCESSOR MATCHES "ARM64|aarch64")
+            set(winsparkle_arch ARM64)
+        else()
+            set(winsparkle_arch x64)
+        endif()
+        set(winsparkle_bin "${FABLECAD_WINSPARKLE_DIR}/${winsparkle_arch}/Release")
+        if(NOT EXISTS "${FABLECAD_WINSPARKLE_DIR}/include/winsparkle.h"
+           OR NOT EXISTS "${winsparkle_bin}/WinSparkle.dll"
+           OR NOT FABLECAD_WINSPARKLE_FEED_URL MATCHES "^https://[a-zA-Z0-9._:/-]+$"
+           OR NOT key_length EQUAL 44
+           OR NOT FABLECAD_WINSPARKLE_PUBLIC_KEY MATCHES "^[a-zA-Z0-9+/]+=$")
+            message(FATAL_ERROR "WinSparkle requires the release folder, an HTTPS feed and an Ed25519 public key")
+        endif()
+        if(NOT FABLECAD_EDITION_YEAR STREQUAL "" AND
+           NOT FABLECAD_WINSPARKLE_FEED_URL MATCHES "^https://[^/]+/([^/]+/)*${FABLECAD_EDITION_YEAR}/appcast-windows[.]xml$")
+            message(FATAL_ERROR "An annual edition needs a matching HTTPS /YEAR/appcast-windows.xml")
+        endif()
+        if(FABLECAD_EDITION_YEAR STREQUAL "")
+            set(winsparkle_app_name "FableCAD")
+        else()
+            set(winsparkle_app_name "FableCAD ${FABLECAD_EDITION_YEAR}")
+        endif()
+        set(winsparkle_source librecad/src/ui/main/release_check/lc_winsparkleupdater.cpp)
+        target_sources(librecad_lib PRIVATE "${winsparkle_source}")
+        set_source_files_properties("${winsparkle_source}" PROPERTIES
+            INCLUDE_DIRECTORIES "${FABLECAD_WINSPARKLE_DIR}/include"
+            COMPILE_DEFINITIONS "FABLECAD_WINSPARKLE_FEED_URL=\"${FABLECAD_WINSPARKLE_FEED_URL}\";FABLECAD_WINSPARKLE_PUBLIC_KEY=\"${FABLECAD_WINSPARKLE_PUBLIC_KEY}\";FABLECAD_WINSPARKLE_APP_NAME=\"${winsparkle_app_name}\";FABLECAD_WINSPARKLE_VERSION=\"${PROJECT_VERSION}\"")
+        set(release_checker_definitions FABLECAD_SPARKLE)
+        if(NOT FABLECAD_EDITION_YEAR STREQUAL "")
+            list(APPEND release_checker_definitions FABLECAD_ANNUAL_EDITION)
+        endif()
+        set_source_files_properties(librecad/src/ui/main/release_check/lc_releasechecker.cpp
+            PROPERTIES COMPILE_DEFINITIONS "${release_checker_definitions}")
+        target_link_libraries(librecad_lib PRIVATE "${winsparkle_bin}/WinSparkle.lib")
+        add_custom_command(TARGET librecad POST_BUILD
+            COMMAND ${CMAKE_COMMAND} -E copy_if_different "${winsparkle_bin}/WinSparkle.dll" "$<TARGET_FILE_DIR:librecad>"
+            VERBATIM)
+        install(FILES "${winsparkle_bin}/WinSparkle.dll" DESTINATION bin)
+        install(FILES "${FABLECAD_WINSPARKLE_DIR}/COPYING" DESTINATION bin/licenses RENAME WinSparkle.txt)
+    endif()
     option(LIBRECAD_WINDOWS_CONSOLE "Build the Windows program with a console window for debug output" OFF)
     if(NOT LIBRECAD_WINDOWS_CONSOLE)
         set_target_properties(librecad PROPERTIES WIN32_EXECUTABLE ON)
@@ -2596,9 +2643,13 @@ set(LIBRECAD_TRANSLATION_OPTIONS)
 if(Qt6_VERSION VERSION_GREATER_EQUAL 6.7)
     list(APPEND LIBRECAD_TRANSLATION_OPTIONS IMMEDIATE_CALL)
 endif()
+# Machine-translated drafts are marked unfinished; keep them out of the app.
+# LRELEASE_OPTIONS stays last: older Qt does not know TS_FILE_DIR, and a
+# multi-value option placed before it would swallow it as a file name.
 qt_add_translations(librecad ${LIBRECAD_TRANSLATION_OPTIONS}
     TS_FILE_DIR ${TS_DIR} TS_FILES ${TS_FILES}
-    QM_FILES_OUTPUT_VARIABLE QM_FILES)
+    QM_FILES_OUTPUT_VARIABLE QM_FILES
+    LRELEASE_OPTIONS -nounfinished)
 # Keep the fallback catalogs and their build dependencies when also installing files.
 qt_add_resources(librecad "librecad_translations"
     PREFIX "/i18n" BASE "${CMAKE_CURRENT_BINARY_DIR}" FILES ${QM_FILES})
@@ -2641,6 +2692,7 @@ add_subdirectory (plugins)
 
 add_custom_target(librecad_plugin_translations)
 qt_add_lrelease(librecad_plugin_translations TS_FILES ${PLUGIN_TS_FILES}
+    OPTIONS -nounfinished
     QM_FILES_OUTPUT_VARIABLE PLUGIN_QM_FILES)
 qt_add_resources(librecad "librecad_plugin_translations"
     PREFIX "/i18n" BASE "${CMAKE_CURRENT_BINARY_DIR}" FILES ${PLUGIN_QM_FILES})

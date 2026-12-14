@@ -4215,6 +4215,14 @@ or [%2]</source>
         <source>Save A&amp;ll...</source>
         <translation>Сачувај &amp;Све...</translation>
     </message>
+    <message>
+        <source>Export Scaled PDF…</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Recover Legacy DXF (UTF-8)...</source>
+        <translation type="unfinished"></translation>
+    </message>
 </context>
 <context>
     <name>LC_ActionFileExportMakerCam</name>
@@ -7062,6 +7070,16 @@ Are you sure you are going to discard changes?</source>
         <translation>Неке мапе су измењене.
 Да ли сте сигурни да желите да одбаците промене?</translation>
     </message>
+    <message>
+        <source>FableCAD shortcuts file (*.%1)</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Shortcuts mappings were not imported.
+
+ The file does not contain a FableCAD shortcut mapping.</source>
+        <translation type="unfinished"></translation>
+    </message>
 </context>
 <context>
     <name>LC_AlignOptionsFiller</name>
@@ -7903,6 +7921,16 @@ Are you sure you are going to discard changes?</source>
         <location filename="../src/ui/action_options/curve/lc_arc_tangential_options_widget.ui" line="128"/>
         <source>Pick angle from drawing</source>
         <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Radius</source>
+        <comment>Draw Tangential Arc by the given radius</comment>
+        <translation>Poluprečnik</translation>
+    </message>
+    <message>
+        <source>Angle</source>
+        <comment>Draw Tangential Arc by the given radius</comment>
+        <translation>Угао</translation>
     </message>
 </context>
 <context>
@@ -9056,6 +9084,14 @@ Are you sure you are going to discard changes?</source>
         <location filename="../src/ui/dialogs/main/lc_dlgabout.cpp" line="105"/>
         <source>System</source>
         <translation>Систем</translation>
+    </message>
+    <message>
+        <source>About %1</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>LibreCAD contributors</source>
+        <translation type="unfinished"></translation>
     </message>
 </context>
 <context>
@@ -12784,6 +12820,38 @@ Are you sure you are going to discard changes?</source>
         <source>Skipped a backup that would replace the protected original legacy DXF.</source>
         <translation type="unfinished"></translation>
     </message>
+    <message>
+        <source>The experimental DWG projection could not be verified.</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Detailed editing diagnostics require the Acadrust DWG reader. You can save an editable DWG 2018 copy for review. Advanced DWG objects may be omitted.</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Choose a new file name for the DWG copy.</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>The verified DWG copy could not be saved.</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>This build does not support saving DWG files.</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Experimental DWG</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Choose a different file name to preserve the original DWG.</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>The DXF could not be verified and saved. The destination was preserved.</source>
+        <translation type="unfinished"></translation>
+    </message>
 </context>
 <context>
     <name>LC_DrawBoundingBoxOptionsFiller</name>
@@ -15308,6 +15376,12 @@ This can recover drawings saved by FableCAD 2.2.1, but it will also reveal entit
         <source>Restore Entity Visibility</source>
         <translation type="unfinished"></translation>
     </message>
+    <message>
+        <source>Make %1 individually invisible model/paper-space entities on layer &quot;%2&quot; visible?
+
+This can recover drawings saved by earlier versions of the drawing engine, but it will also reveal entities that were intentionally hidden.</source>
+        <translation type="unfinished"></translation>
+    </message>
 </context>
 <context>
     <name>LC_LineAngleOptionsFiller</name>
@@ -17182,6 +17256,11 @@ This can recover drawings saved by FableCAD 2.2.1, but it will also reveal entit
     <message>
         <location filename="../src/ui/action_options/line/lc_line_snake_options_widget.ui" line="331"/>
         <source>Pick angle from drawing</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>If checked, angle is relative to previous segment</source>
+        <comment>Angle is relative to previous segment</comment>
         <translation type="unfinished"></translation>
     </message>
 </context>
@@ -21447,6 +21526,54 @@ This can recover drawings saved by FableCAD 2.2.1, but it will also reveal entit
         <source>CAD Toolbars</source>
         <translation type="unfinished">CAD алатки</translation>
     </message>
+    <message>
+        <source>&amp;Project repository</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Check for Updates…</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Drawing Recovery…</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Drawing Tools</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>DWG Diagnostics…</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Import Vector PDF…</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Recover DXF…</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Import STEP View…</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Trace Raster Image…</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Nest Parts on Sheet…</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Combine DXF Contours…</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Light Interface Theme</source>
+        <translation type="unfinished"></translation>
+    </message>
 </context>
 <context>
     <name>LC_MirrorOptionsFiller</name>
@@ -24400,6 +24527,18 @@ Please note that if you&apos;ll save pen via editor without restart, current pen
         <location filename="../src/ui/action_options/print_preview/lc_print_preview_options_widget.cpp" line="432"/>
         <source>Paper scale factor smaller than min print ratio</source>
         <translation type="unfinished">Фактор скале папира је мањи од минималног односа штампе</translation>
+    </message>
+    <message>
+        <source>Center Area</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Select two corners to center the paper on a drawing area at the current scale.</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Export PDF…</source>
+        <translation type="unfinished"></translation>
     </message>
 </context>
 <context>
@@ -34105,6 +34244,10 @@ p, li { white-space: pre-wrap; }
         <source>Can&apos;t open provided file for reading. Preferences were not imported.</source>
         <translation>Не могу да отворим наведену датотеку за читање. Подешавања нису увезена.</translation>
     </message>
+    <message>
+        <source>Unexpected format of file, it does not contains valid FableCAD data.</source>
+        <translation type="unfinished"></translation>
+    </message>
 </context>
 <context>
     <name>LC_ShortcutButton</name>
@@ -36819,6 +36962,208 @@ The original opens in a separate document. Mixed encodings and raw metadata are 
         <location filename="../src/ui/main/qc_applicationwindow.cpp" line="1355"/>
         <source>Close All cancelled</source>
         <translation>Затвори Све отказано</translation>
+    </message>
+    <message>
+        <source>DWG 2018 (*.dwg)</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Top</source>
+        <translation>Gore</translation>
+    </message>
+    <message>
+        <source>Right</source>
+        <translation>Desno</translation>
+    </message>
+    <message>
+        <source>Intersection</source>
+        <translation>Tačka preseka</translation>
+    </message>
+    <message>
+        <source>Use this only for known older R12–R2004 DXF files that contain UTF-8 text but declare the ANSI_1252 code page. This is not automatic encoding detection.
+
+The original opens in a separate document. Mixed encodings and raw metadata are not guaranteed to recover correctly. Review the result, then use Save As to save a corrected copy instead of replacing the original.</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Legacy DXF recovery</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Recover Legacy DXF (UTF-8)</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Legacy UTF-8 recovery opens DXF files only. Use ordinary Open for DWG and other formats.</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Loaded with legacy UTF-8 recovery: %1. Use Save As to save a corrected copy. Mixed encodings and raw metadata are not guaranteed to recover correctly.</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>DWG Diagnostics</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Open a DWG drawing to inspect it.</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Review this drawing before saving a DWG copy.</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Save Verified Copy…</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Save Verified DWG Copy</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Verified DWG copy saved.</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Drawing Tools</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>The optional drawing tools are unavailable. Configure FABLECAD_DRAWING_TOOLS with the absolute path to the executable helper.</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Import Vector PDF</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Nest Parts on Sheet</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Import STEP View</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Trace Raster Image</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Recover DXF</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Combine DXF Contours</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>PDF files (*.pdf)</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Images (*.png *.jpg *.jpeg)</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>STEP models (*.step *.stp)</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>DXF drawings (*.dxf)</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>PDF page number</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Millimetres per PDF point</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Front</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Projection</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Include hidden edges on a separate layer?</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Reference length in the image (pixels)</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Actual length of the same reference (mm)</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Sheet width (drawing units)</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Sheet height (drawing units)</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Clearance between parts and edges</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Allow 90° rotation</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Union</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Difference (first minus second)</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Operation on the two closed polylines</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Save Result as DXF</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>The drawing tool failed.</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>%1 — %2</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Drawing Recovery</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>No autosaved drawings are available.</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Select an autosaved drawing to open as a separate copy.</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Open Recovered Copy</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Save Recovered Copy</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Could not create the recovered copy. Choose an unused writable file name.</source>
+        <translation type="unfinished"></translation>
     </message>
 </context>
 <context>
@@ -42239,6 +42584,14 @@ This recursively modifies all entities of the Block itself.</source>
         <source>Automatically zoom drawing when opening</source>
         <translation>Аутоматски подеси величину цртежа приликом отварања</translation>
     </message>
+    <message>
+        <source>If selected, entities selection window is defined with pressed left mouse button. Otherwirse, 2 mouse clicks are used for corners</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Check for updates on startup</source>
+        <translation type="unfinished"></translation>
+    </message>
 </context>
 <context>
     <name>QG_DlgOptionsMakerCam</name>
@@ -43624,6 +43977,10 @@ The contents of a Construction Layer should not appear in printout.</source>
         <source>Rebuild</source>
         <translation>Реизгради</translation>
     </message>
+    <message>
+        <source>Search library blocks</source>
+        <translation type="unfinished"></translation>
+    </message>
 </context>
 <context>
     <name>QG_LineTypeBox</name>
@@ -43813,6 +44170,22 @@ The contents of a Construction Layer should not appear in printout.</source>
         <source>Border (tiny)</source>
         <translation>бордура (малецка)</translation>
     </message>
+    <message>
+        <source>As this drawing defines it: %1</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>%1 (not in this drawing)</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>This drawing has no definition for %1</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>no dashes</source>
+        <translation type="unfinished"></translation>
+    </message>
 </context>
 <context>
     <name>QG_MouseWidget</name>
@@ -43935,6 +44308,10 @@ p, li { white-space: pre-wrap; }
         <location filename="../src/ui/components/toolbars/qg_snaptoolbar.cpp" line="227"/>
         <source>World</source>
         <translation>Svet</translation>
+    </message>
+    <message>
+        <source>Ortho</source>
+        <translation>Орто</translation>
     </message>
 </context>
 <context>
@@ -48833,6 +49210,104 @@ Please check the filename and permissions.</source>
         <source>Shapefile %1 contained %2 records but none were readable</source>
         <translation type="unfinished"></translation>
     </message>
+    <message>
+        <source>This DWG contains table data that FableCAD cannot preserve (%1). Save a DXF copy to keep working on the drawing.</source>
+        <comment>RS_FilterDXFRW</comment>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>A DWG entity identifier is outside the supported range.</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source> - copy.dwg</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>DWG %1 (original format) (*.dwg)</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Source format: %1</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Output format: DWG 2018 (AC1032)</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>No model-space entities with restricted DWG editing were identified.</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Model-space entities with restricted DWG editing:</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>%1: %2</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Entity type %1: %2</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>The copy is reopened and checked before it is written to the destination.</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>The experimental DWG session cannot save these layer changes.</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>The experimental DWG session cannot save these block definition changes.</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>This experimental DWG session cannot save one or more of these changes.</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Cannot export the edited annotations.</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Cannot publish the verified DWG.</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>The experimental DWG process has stopped.</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>The experimental DWG process did not return a result.</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>This DATATABLE requires the original DWG format. In Save As, select DWG %1 (original format) and choose a different file name.</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>The DWG contains a DATATABLE record that cannot be converted to DWG R2018.</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>The experimental DWG process returned an invalid result.</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Some DWG fields or field references could not be preserved.</source>
+        <comment>RS_FilterDXFRW</comment>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>DWG output version: r2000 (default), r2004, r2007, r2010, r2013, r2018 (AutoCAD 2020, alias r2020).</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Draft</source>
+        <translation type="unfinished"></translation>
+    </message>
 </context>
 <context>
     <name>RS_ActionBlocksCreate</name>
@@ -49861,6 +50336,22 @@ End: (%8 , %9)</source>
         <source>Printout in color</source>
         <translation>Штампа у боји</translation>
     </message>
+    <message>
+        <source>Cancel</source>
+        <translation>Откажи</translation>
+    </message>
+    <message>
+        <source>The selected area exceeds one page at the current scale.</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Select the first corner of the print area</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Select the opposite corner of the print area</source>
+        <translation type="unfinished"></translation>
+    </message>
 </context>
 <context>
     <name>RS_ActionSelectBase</name>
@@ -50349,6 +50840,140 @@ End: (%8 , %9)</source>
         <location filename="../src/ui/action_options/snap/qg_snapmiddleoptions.ui" line="81"/>
         <source>Number of equidistant division points</source>
         <translation>Број еквидистантних тачака дељења</translation>
+    </message>
+</context>
+<context>
+    <name>DraftingTool</name>
+    <message>
+        <source>Draw</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Line</source>
+        <translation>Линија</translation>
+    </message>
+    <message>
+        <source>Polyline</source>
+        <translation>Полилинија</translation>
+    </message>
+    <message>
+        <source>Rectangle</source>
+        <translation>Правоугаоник</translation>
+    </message>
+    <message>
+        <source>Circle</source>
+        <translation>Круг</translation>
+    </message>
+    <message>
+        <source>Arc</source>
+        <translation>Лук</translation>
+    </message>
+    <message>
+        <source>Hatch</source>
+        <translation>Шара</translation>
+    </message>
+    <message>
+        <source>Modify</source>
+        <translation>Измени</translation>
+    </message>
+    <message>
+        <source>Move / Copy</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Offset</source>
+        <translation>translation 2</translation>
+    </message>
+    <message>
+        <source>Trim</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Rotate</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Mirror</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Scale</source>
+        <translation>Skala</translation>
+    </message>
+    <message>
+        <source>Annotate</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Text</source>
+        <translation>Текст</translation>
+    </message>
+    <message>
+        <source>Linear</source>
+        <translation>Linearna</translation>
+    </message>
+    <message>
+        <source>Aligned</source>
+        <translation>Поравнато</translation>
+    </message>
+    <message>
+        <source>Distance</source>
+        <translation>Udaljenost</translation>
+    </message>
+    <message>
+        <source>View</source>
+        <translation>Прикажи</translation>
+    </message>
+    <message>
+        <source>Fit drawing</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Zoom area</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Pan</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Grid</source>
+        <translation>Мрежа.</translation>
+    </message>
+    <message>
+        <source>Command line</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Workspace</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Layers</source>
+        <translation>Слојеви</translation>
+    </message>
+    <message>
+        <source>Properties</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Shortcuts</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Save layout</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Restore layout</source>
+        <translation type="unfinished"></translation>
+    </message>
+</context>
+<context>
+    <name>Names</name>
+    <message>
+        <source>(VARIES)</source>
+        <translation type="unfinished"></translation>
     </message>
 </context>
 </TS>

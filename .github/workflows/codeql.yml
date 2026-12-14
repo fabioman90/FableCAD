@@ -85,6 +85,8 @@ jobs:
 
       - name: Install dependencies
         run: |
+          # The runner image ships a packages.microsoft.com source that can fail with 403 and break apt.
+          sudo rm -f /etc/apt/sources.list.d/microsoft-prod.list /etc/apt/sources.list.d/microsoft-prod.sources
           sudo apt-get -y update
           sudo apt-get -qq install \
           libgl-dev libmuparser-dev libboost-dev librsvg2-bin libfreetype6-dev libicu-dev pkg-config libfuse2

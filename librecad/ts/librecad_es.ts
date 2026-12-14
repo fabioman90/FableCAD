@@ -4217,6 +4217,14 @@ o [%2]</translation>
         <source>Save A&amp;ll...</source>
         <translation>Grabar to&amp;do...</translation>
     </message>
+    <message>
+        <source>Export Scaled PDF…</source>
+        <translation>Exportar PDF a escala…</translation>
+    </message>
+    <message>
+        <source>Recover Legacy DXF (UTF-8)...</source>
+        <translation>Recuperar DXF antiguo (UTF-8)...</translation>
+    </message>
 </context>
 <context>
     <name>LC_ActionFileExportMakerCam</name>
@@ -7072,6 +7080,18 @@ Are you sure you are going to discard changes?</source>
         <translation>Algunas asignaciones se modifican.
 ¿Seguro que vas a descartar cambios?</translation>
     </message>
+    <message>
+        <source>FableCAD shortcuts file (*.%1)</source>
+        <translation>Archivo de atajos de FableCAD (*.%1)</translation>
+    </message>
+    <message>
+        <source>Shortcuts mappings were not imported.
+
+ The file does not contain a FableCAD shortcut mapping.</source>
+        <translation>No se importaron los atajos de teclado.
+
+ El archivo no contiene una asignación de atajos de FableCAD.</translation>
+    </message>
 </context>
 <context>
     <name>LC_AlignOptionsFiller</name>
@@ -7914,6 +7934,16 @@ Are you sure you are going to discard changes?</source>
         <location filename="../src/ui/action_options/curve/lc_arc_tangential_options_widget.ui" line="128"/>
         <source>Pick angle from drawing</source>
         <translation>Seleccione el ángulo en el dibujo</translation>
+    </message>
+    <message>
+        <source>Radius</source>
+        <comment>Draw Tangential Arc by the given radius</comment>
+        <translation>Radio</translation>
+    </message>
+    <message>
+        <source>Angle</source>
+        <comment>Draw Tangential Arc by the given radius</comment>
+        <translation>Ángulo</translation>
     </message>
 </context>
 <context>
@@ -9067,6 +9097,14 @@ Are you sure you are going to discard changes?</source>
         <location filename="../src/ui/dialogs/main/lc_dlgabout.cpp" line="105"/>
         <source>System</source>
         <translation>Sistema</translation>
+    </message>
+    <message>
+        <source>About %1</source>
+        <translation>Acerca de %1</translation>
+    </message>
+    <message>
+        <source>LibreCAD contributors</source>
+        <translation>Colaboradores de LibreCAD</translation>
     </message>
 </context>
 <context>
@@ -12797,6 +12835,38 @@ Are you sure you are going to discard changes?</source>
         <source>Skipped a backup that would replace the protected original legacy DXF.</source>
         <translation>Se omitió una copia de seguridad que habría reemplazado el DXF antiguo original protegido.</translation>
     </message>
+    <message>
+        <source>The experimental DWG projection could not be verified.</source>
+        <translation>No se pudo verificar la proyección DWG experimental.</translation>
+    </message>
+    <message>
+        <source>Detailed editing diagnostics require the Acadrust DWG reader. You can save an editable DWG 2018 copy for review. Advanced DWG objects may be omitted.</source>
+        <translation>Los diagnósticos de edición detallados requieren el lector DWG Acadrust. Puede guardar una copia DWG 2018 editable para revisarla. Es posible que se omitan objetos DWG avanzados.</translation>
+    </message>
+    <message>
+        <source>Choose a new file name for the DWG copy.</source>
+        <translation>Elija un nuevo nombre de archivo para la copia DWG.</translation>
+    </message>
+    <message>
+        <source>The verified DWG copy could not be saved.</source>
+        <translation>No se pudo guardar la copia DWG verificada.</translation>
+    </message>
+    <message>
+        <source>This build does not support saving DWG files.</source>
+        <translation>Esta versión no permite guardar archivos DWG.</translation>
+    </message>
+    <message>
+        <source>Experimental DWG</source>
+        <translation>DWG experimental</translation>
+    </message>
+    <message>
+        <source>Choose a different file name to preserve the original DWG.</source>
+        <translation>Elija otro nombre de archivo para conservar el DWG original.</translation>
+    </message>
+    <message>
+        <source>The DXF could not be verified and saved. The destination was preserved.</source>
+        <translation>No se pudo verificar y guardar el DXF. El destino no se ha modificado.</translation>
+    </message>
 </context>
 <context>
     <name>LC_DrawBoundingBoxOptionsFiller</name>
@@ -15321,6 +15391,14 @@ Esto puede recuperar dibujos guardados por FableCAD 2.2.1, pero también mostrar
         <source>Restore Entity Visibility</source>
         <translation>Restaurar visibilidad de entidades</translation>
     </message>
+    <message>
+        <source>Make %1 individually invisible model/paper-space entities on layer &quot;%2&quot; visible?
+
+This can recover drawings saved by earlier versions of the drawing engine, but it will also reveal entities that were intentionally hidden.</source>
+        <translation>¿Hacer visibles %1 entidades del espacio modelo/papel ocultas individualmente en la capa «%2»?
+
+Esto puede recuperar dibujos guardados con versiones anteriores del motor de dibujo, pero también mostrará entidades ocultadas intencionadamente.</translation>
+    </message>
 </context>
 <context>
     <name>LC_LineAngleOptionsFiller</name>
@@ -17196,6 +17274,11 @@ Esto puede recuperar dibujos guardados por FableCAD 2.2.1, pero también mostrar
         <location filename="../src/ui/action_options/line/lc_line_snake_options_widget.ui" line="331"/>
         <source>Pick angle from drawing</source>
         <translation>Seleccione el ángulo en el dibujo</translation>
+    </message>
+    <message>
+        <source>If checked, angle is relative to previous segment</source>
+        <comment>Angle is relative to previous segment</comment>
+        <translation>Si está marcado, el ángulo es relativo al segmento anterior</translation>
     </message>
 </context>
 <context>
@@ -21460,6 +21543,54 @@ Esto puede recuperar dibujos guardados por FableCAD 2.2.1, pero también mostrar
         <source>CAD Toolbars</source>
         <translation>Barras de herramientas CAD</translation>
     </message>
+    <message>
+        <source>&amp;Project repository</source>
+        <translation>&amp;Repositorio del proyecto</translation>
+    </message>
+    <message>
+        <source>Check for Updates…</source>
+        <translation>Buscar actualizaciones…</translation>
+    </message>
+    <message>
+        <source>Drawing Recovery…</source>
+        <translation>Recuperación de dibujos…</translation>
+    </message>
+    <message>
+        <source>Drawing Tools</source>
+        <translation>Herramientas de dibujo</translation>
+    </message>
+    <message>
+        <source>DWG Diagnostics…</source>
+        <translation>Diagnóstico DWG…</translation>
+    </message>
+    <message>
+        <source>Import Vector PDF…</source>
+        <translation>Importar PDF vectorial…</translation>
+    </message>
+    <message>
+        <source>Recover DXF…</source>
+        <translation>Recuperar DXF…</translation>
+    </message>
+    <message>
+        <source>Import STEP View…</source>
+        <translation>Importar vista STEP…</translation>
+    </message>
+    <message>
+        <source>Trace Raster Image…</source>
+        <translation>Vectorizar imagen ráster…</translation>
+    </message>
+    <message>
+        <source>Nest Parts on Sheet…</source>
+        <translation>Anidar piezas en la hoja…</translation>
+    </message>
+    <message>
+        <source>Combine DXF Contours…</source>
+        <translation>Combinar contornos DXF…</translation>
+    </message>
+    <message>
+        <source>Light Interface Theme</source>
+        <translation>Tema de interfaz claro</translation>
+    </message>
 </context>
 <context>
     <name>LC_MirrorOptionsFiller</name>
@@ -24416,6 +24547,18 @@ Tenga en cuenta que si guarda una pluma mediante el editor sin reiniciar, las pl
         <location filename="../src/ui/action_options/print_preview/lc_print_preview_options_widget.cpp" line="432"/>
         <source>Paper scale factor smaller than min print ratio</source>
         <translation>El factor de escala del papel es inferior a la relación de impresión mínima</translation>
+    </message>
+    <message>
+        <source>Center Area</source>
+        <translation>Centrar área</translation>
+    </message>
+    <message>
+        <source>Select two corners to center the paper on a drawing area at the current scale.</source>
+        <translation>Seleccione dos esquinas para centrar el papel en un área del dibujo a la escala actual.</translation>
+    </message>
+    <message>
+        <source>Export PDF…</source>
+        <translation>Exportar PDF…</translation>
     </message>
 </context>
 <context>
@@ -34121,6 +34264,10 @@ p, li { white-space: pre-wrap; }
         <source>Can&apos;t open provided file for reading. Preferences were not imported.</source>
         <translation>No se puede abrir el archivo proporcionado para leer. No se importaron las preferencias.</translation>
     </message>
+    <message>
+        <source>Unexpected format of file, it does not contains valid FableCAD data.</source>
+        <translation>Formato de archivo inesperado: no contiene datos válidos de FableCAD.</translation>
+    </message>
 </context>
 <context>
     <name>LC_ShortcutButton</name>
@@ -36836,6 +36983,210 @@ El original se abre en un documento aparte. No se garantiza que las codificacion
         <location filename="../src/ui/main/qc_applicationwindow.cpp" line="1355"/>
         <source>Close All cancelled</source>
         <translation>Cerrar Todo cancelado</translation>
+    </message>
+    <message>
+        <source>DWG 2018 (*.dwg)</source>
+        <translation>DWG 2018 (*.dwg)</translation>
+    </message>
+    <message>
+        <source>Top</source>
+        <translation>Superior</translation>
+    </message>
+    <message>
+        <source>Right</source>
+        <translation>Derecha</translation>
+    </message>
+    <message>
+        <source>Intersection</source>
+        <translation>Intersección</translation>
+    </message>
+    <message>
+        <source>Use this only for known older R12–R2004 DXF files that contain UTF-8 text but declare the ANSI_1252 code page. This is not automatic encoding detection.
+
+The original opens in a separate document. Mixed encodings and raw metadata are not guaranteed to recover correctly. Review the result, then use Save As to save a corrected copy instead of replacing the original.</source>
+        <translation>Úselo solo con archivos DXF antiguos R12–R2004 conocidos que contienen texto UTF-8 pero declaran la página de códigos ANSI_1252. No es una detección automática de la codificación.
+
+El original se abre en un documento aparte. No se garantiza recuperar correctamente codificaciones mixtas ni metadatos sin procesar. Revise el resultado y use Guardar como para guardar una copia corregida en lugar de reemplazar el original.</translation>
+    </message>
+    <message>
+        <source>Legacy DXF recovery</source>
+        <translation>Recuperación de DXF antiguos</translation>
+    </message>
+    <message>
+        <source>Recover Legacy DXF (UTF-8)</source>
+        <translation>Recuperar DXF antiguo (UTF-8)</translation>
+    </message>
+    <message>
+        <source>Legacy UTF-8 recovery opens DXF files only. Use ordinary Open for DWG and other formats.</source>
+        <translation>La recuperación UTF-8 solo abre archivos DXF. Para DWG y otros formatos use la apertura normal.</translation>
+    </message>
+    <message>
+        <source>Loaded with legacy UTF-8 recovery: %1. Use Save As to save a corrected copy. Mixed encodings and raw metadata are not guaranteed to recover correctly.</source>
+        <translation>Cargado con la recuperación UTF-8: %1. Use Guardar como para guardar una copia corregida. No se garantiza recuperar correctamente codificaciones mixtas ni metadatos sin procesar.</translation>
+    </message>
+    <message>
+        <source>DWG Diagnostics</source>
+        <translation>Diagnóstico DWG</translation>
+    </message>
+    <message>
+        <source>Open a DWG drawing to inspect it.</source>
+        <translation>Abra un dibujo DWG para examinarlo.</translation>
+    </message>
+    <message>
+        <source>Review this drawing before saving a DWG copy.</source>
+        <translation>Revise este dibujo antes de guardar una copia DWG.</translation>
+    </message>
+    <message>
+        <source>Save Verified Copy…</source>
+        <translation>Guardar copia verificada…</translation>
+    </message>
+    <message>
+        <source>Save Verified DWG Copy</source>
+        <translation>Guardar copia DWG verificada</translation>
+    </message>
+    <message>
+        <source>Verified DWG copy saved.</source>
+        <translation>Copia DWG verificada guardada.</translation>
+    </message>
+    <message>
+        <source>Drawing Tools</source>
+        <translation>Herramientas de dibujo</translation>
+    </message>
+    <message>
+        <source>The optional drawing tools are unavailable. Configure FABLECAD_DRAWING_TOOLS with the absolute path to the executable helper.</source>
+        <translation>Las herramientas de dibujo opcionales no están disponibles. Configure FABLECAD_DRAWING_TOOLS con la ruta absoluta del ejecutable auxiliar.</translation>
+    </message>
+    <message>
+        <source>Import Vector PDF</source>
+        <translation>Importar PDF vectorial</translation>
+    </message>
+    <message>
+        <source>Nest Parts on Sheet</source>
+        <translation>Anidar piezas en la hoja</translation>
+    </message>
+    <message>
+        <source>Import STEP View</source>
+        <translation>Importar vista STEP</translation>
+    </message>
+    <message>
+        <source>Trace Raster Image</source>
+        <translation>Vectorizar imagen ráster</translation>
+    </message>
+    <message>
+        <source>Recover DXF</source>
+        <translation>Recuperar DXF</translation>
+    </message>
+    <message>
+        <source>Combine DXF Contours</source>
+        <translation>Combinar contornos DXF</translation>
+    </message>
+    <message>
+        <source>PDF files (*.pdf)</source>
+        <translation>Archivos PDF (*.pdf)</translation>
+    </message>
+    <message>
+        <source>Images (*.png *.jpg *.jpeg)</source>
+        <translation>Imágenes (*.png *.jpg *.jpeg)</translation>
+    </message>
+    <message>
+        <source>STEP models (*.step *.stp)</source>
+        <translation>Modelos STEP (*.step *.stp)</translation>
+    </message>
+    <message>
+        <source>DXF drawings (*.dxf)</source>
+        <translation>Dibujos DXF (*.dxf)</translation>
+    </message>
+    <message>
+        <source>PDF page number</source>
+        <translation>Número de página del PDF</translation>
+    </message>
+    <message>
+        <source>Millimetres per PDF point</source>
+        <translation>Milímetros por punto PDF</translation>
+    </message>
+    <message>
+        <source>Front</source>
+        <translation>Frontal</translation>
+    </message>
+    <message>
+        <source>Projection</source>
+        <translation>Proyección</translation>
+    </message>
+    <message>
+        <source>Include hidden edges on a separate layer?</source>
+        <translation>¿Incluir las aristas ocultas en una capa separada?</translation>
+    </message>
+    <message>
+        <source>Reference length in the image (pixels)</source>
+        <translation>Longitud de referencia en la imagen (píxeles)</translation>
+    </message>
+    <message>
+        <source>Actual length of the same reference (mm)</source>
+        <translation>Longitud real de la misma referencia (mm)</translation>
+    </message>
+    <message>
+        <source>Sheet width (drawing units)</source>
+        <translation>Ancho de la hoja (unidades de dibujo)</translation>
+    </message>
+    <message>
+        <source>Sheet height (drawing units)</source>
+        <translation>Alto de la hoja (unidades de dibujo)</translation>
+    </message>
+    <message>
+        <source>Clearance between parts and edges</source>
+        <translation>Separación entre piezas y bordes</translation>
+    </message>
+    <message>
+        <source>Allow 90° rotation</source>
+        <translation>Permitir giro de 90°</translation>
+    </message>
+    <message>
+        <source>Union</source>
+        <translation>Unión</translation>
+    </message>
+    <message>
+        <source>Difference (first minus second)</source>
+        <translation>Diferencia (primera menos segunda)</translation>
+    </message>
+    <message>
+        <source>Operation on the two closed polylines</source>
+        <translation>Operación con las dos polilíneas cerradas</translation>
+    </message>
+    <message>
+        <source>Save Result as DXF</source>
+        <translation>Guardar resultado como DXF</translation>
+    </message>
+    <message>
+        <source>The drawing tool failed.</source>
+        <translation>La herramienta de dibujo ha fallado.</translation>
+    </message>
+    <message>
+        <source>%1 — %2</source>
+        <translation>%1 — %2</translation>
+    </message>
+    <message>
+        <source>Drawing Recovery</source>
+        <translation>Recuperación de dibujos</translation>
+    </message>
+    <message>
+        <source>No autosaved drawings are available.</source>
+        <translation>No hay dibujos guardados automáticamente.</translation>
+    </message>
+    <message>
+        <source>Select an autosaved drawing to open as a separate copy.</source>
+        <translation>Seleccione un dibujo guardado automáticamente para abrirlo como copia aparte.</translation>
+    </message>
+    <message>
+        <source>Open Recovered Copy</source>
+        <translation>Abrir copia recuperada</translation>
+    </message>
+    <message>
+        <source>Save Recovered Copy</source>
+        <translation>Guardar copia recuperada</translation>
+    </message>
+    <message>
+        <source>Could not create the recovered copy. Choose an unused writable file name.</source>
+        <translation>No se pudo crear la copia recuperada. Elija un nombre de archivo libre y con permiso de escritura.</translation>
     </message>
 </context>
 <context>
@@ -42256,6 +42607,14 @@ Esto modifica recursivamente todas las entidades del propio Bloque.</translation
         <source>Automatically zoom drawing when opening</source>
         <translation>Ampliar automáticamente el dibujo al abrir</translation>
     </message>
+    <message>
+        <source>If selected, entities selection window is defined with pressed left mouse button. Otherwirse, 2 mouse clicks are used for corners</source>
+        <translation>Si está seleccionado, la ventana de selección se traza manteniendo pulsado el botón izquierdo del ratón. Si no, las esquinas se indican con 2 clics</translation>
+    </message>
+    <message>
+        <source>Check for updates on startup</source>
+        <translation>Buscar actualizaciones al iniciar</translation>
+    </message>
 </context>
 <context>
     <name>QG_DlgOptionsMakerCam</name>
@@ -43641,6 +44000,10 @@ Los contenidos de una capa de construcción no deberán aparecer en la impresió
         <source>Rebuild</source>
         <translation>Reconstruir</translation>
     </message>
+    <message>
+        <source>Search library blocks</source>
+        <translation>Buscar bloques en la biblioteca</translation>
+    </message>
 </context>
 <context>
     <name>QG_LineTypeBox</name>
@@ -43830,6 +44193,22 @@ Los contenidos de una capa de construcción no deberán aparecer en la impresió
         <source>Border (tiny)</source>
         <translation>2 rayas 1 punto (diminuto)</translation>
     </message>
+    <message>
+        <source>As this drawing defines it: %1</source>
+        <translation>Como lo define este dibujo: %1</translation>
+    </message>
+    <message>
+        <source>%1 (not in this drawing)</source>
+        <translation>%1 (no está en este dibujo)</translation>
+    </message>
+    <message>
+        <source>This drawing has no definition for %1</source>
+        <translation>Este dibujo no tiene definición para %1</translation>
+    </message>
+    <message>
+        <source>no dashes</source>
+        <translation>sin trazos</translation>
+    </message>
 </context>
 <context>
     <name>QG_MouseWidget</name>
@@ -43952,6 +44331,10 @@ p, li { white-space: pre-wrap; }
         <location filename="../src/ui/components/toolbars/qg_snaptoolbar.cpp" line="227"/>
         <source>World</source>
         <translation>Mundo</translation>
+    </message>
+    <message>
+        <source>Ortho</source>
+        <translation>Ortho</translation>
     </message>
 </context>
 <context>
@@ -46355,7 +46738,7 @@ Do you want to replace it?</source>
         <location filename="../src/cmd/lc_commandItems.h" line="224"/>
         <source>dup</source>
         <comment>duplicate entity</comment>
-        <translation>♪</translation>
+        <translation type="unfinished">♪</translation>
     </message>
     <message>
         <location filename="../src/cmd/lc_commandItems.h" line="229"/>
@@ -47721,7 +48104,7 @@ Do you want to replace it?</source>
     <message>
         <location filename="../src/cmd/lc_commandItems.h" line="1147"/>
         <source>hor</source>
-        <translation>#</translation>
+        <translation type="unfinished">#</translation>
     </message>
     <message>
         <location filename="../src/cmd/lc_commandItems.h" line="1148"/>
@@ -47856,7 +48239,7 @@ Do you want to replace it?</source>
     <message>
         <location filename="../src/cmd/lc_commandItems.h" line="1183"/>
         <source>nosym</source>
-        <translation>#</translation>
+        <translation type="unfinished">#</translation>
     </message>
     <message>
         <location filename="../src/cmd/lc_commandItems.h" line="1184"/>
@@ -48851,6 +49234,104 @@ Compruebe el nombre del archivo y los permisos.</translation>
         <location filename="../src/lib/filters/rs_filtershp.cpp" line="623"/>
         <source>Shapefile %1 contained %2 records but none were readable</source>
         <translation>El archivo shapefile %1 contenía %2 registros, pero ninguno se pudo leer</translation>
+    </message>
+    <message>
+        <source>This DWG contains table data that FableCAD cannot preserve (%1). Save a DXF copy to keep working on the drawing.</source>
+        <comment>RS_FilterDXFRW</comment>
+        <translation>Este DWG contiene datos de tabla que FableCAD no puede conservar (%1). Guarde una copia DXF para seguir trabajando en el dibujo.</translation>
+    </message>
+    <message>
+        <source>A DWG entity identifier is outside the supported range.</source>
+        <translation>Un identificador de entidad DWG está fuera del rango admitido.</translation>
+    </message>
+    <message>
+        <source> - copy.dwg</source>
+        <translation> - copia.dwg</translation>
+    </message>
+    <message>
+        <source>DWG %1 (original format) (*.dwg)</source>
+        <translation>DWG %1 (formato original) (*.dwg)</translation>
+    </message>
+    <message>
+        <source>Source format: %1</source>
+        <translation>Formato de origen: %1</translation>
+    </message>
+    <message>
+        <source>Output format: DWG 2018 (AC1032)</source>
+        <translation>Formato de salida: DWG 2018 (AC1032)</translation>
+    </message>
+    <message>
+        <source>No model-space entities with restricted DWG editing were identified.</source>
+        <translation>No se encontraron entidades del espacio modelo con edición DWG restringida.</translation>
+    </message>
+    <message>
+        <source>Model-space entities with restricted DWG editing:</source>
+        <translation>Entidades del espacio modelo con edición DWG restringida:</translation>
+    </message>
+    <message>
+        <source>%1: %2</source>
+        <translation>%1: %2</translation>
+    </message>
+    <message>
+        <source>Entity type %1: %2</source>
+        <translation>Tipo de entidad %1: %2</translation>
+    </message>
+    <message>
+        <source>The copy is reopened and checked before it is written to the destination.</source>
+        <translation>La copia se vuelve a abrir y se verifica antes de escribirla en el destino.</translation>
+    </message>
+    <message>
+        <source>The experimental DWG session cannot save these layer changes.</source>
+        <translation>La sesión DWG experimental no puede guardar estos cambios de capas.</translation>
+    </message>
+    <message>
+        <source>The experimental DWG session cannot save these block definition changes.</source>
+        <translation>La sesión DWG experimental no puede guardar estos cambios en las definiciones de bloques.</translation>
+    </message>
+    <message>
+        <source>This experimental DWG session cannot save one or more of these changes.</source>
+        <translation>Esta sesión DWG experimental no puede guardar uno o varios de estos cambios.</translation>
+    </message>
+    <message>
+        <source>Cannot export the edited annotations.</source>
+        <translation>No se pueden exportar las anotaciones editadas.</translation>
+    </message>
+    <message>
+        <source>Cannot publish the verified DWG.</source>
+        <translation>No se puede publicar el DWG verificado.</translation>
+    </message>
+    <message>
+        <source>The experimental DWG process has stopped.</source>
+        <translation>El proceso DWG experimental se ha detenido.</translation>
+    </message>
+    <message>
+        <source>The experimental DWG process did not return a result.</source>
+        <translation>El proceso DWG experimental no devolvió ningún resultado.</translation>
+    </message>
+    <message>
+        <source>This DATATABLE requires the original DWG format. In Save As, select DWG %1 (original format) and choose a different file name.</source>
+        <translation>Esta DATATABLE requiere el formato DWG original. En Guardar como, elija DWG %1 (formato original) y otro nombre de archivo.</translation>
+    </message>
+    <message>
+        <source>The DWG contains a DATATABLE record that cannot be converted to DWG R2018.</source>
+        <translation>El DWG contiene un registro DATATABLE que no se puede convertir a DWG R2018.</translation>
+    </message>
+    <message>
+        <source>The experimental DWG process returned an invalid result.</source>
+        <translation>El proceso DWG experimental devolvió un resultado no válido.</translation>
+    </message>
+    <message>
+        <source>Some DWG fields or field references could not be preserved.</source>
+        <comment>RS_FilterDXFRW</comment>
+        <translation>No se pudieron conservar algunos campos DWG o referencias a campos.</translation>
+    </message>
+    <message>
+        <source>DWG output version: r2000 (default), r2004, r2007, r2010, r2013, r2018 (AutoCAD 2020, alias r2020).</source>
+        <translation>Versión DWG de salida: r2000 (predeterminada), r2004, r2007, r2010, r2013, r2018 (AutoCAD 2020, alias r2020).</translation>
+    </message>
+    <message>
+        <source>Draft</source>
+        <translation>Borrador</translation>
     </message>
 </context>
 <context>
@@ -49880,6 +50361,22 @@ Fin: (%8 , %9)</translation>
         <source>Printout in color</source>
         <translation>Impresión en color</translation>
     </message>
+    <message>
+        <source>Cancel</source>
+        <translation>Cancelar</translation>
+    </message>
+    <message>
+        <source>The selected area exceeds one page at the current scale.</source>
+        <translation>El área seleccionada supera una página a la escala actual.</translation>
+    </message>
+    <message>
+        <source>Select the first corner of the print area</source>
+        <translation>Seleccione la primera esquina del área de impresión</translation>
+    </message>
+    <message>
+        <source>Select the opposite corner of the print area</source>
+        <translation>Seleccione la esquina opuesta del área de impresión</translation>
+    </message>
 </context>
 <context>
     <name>RS_ActionSelectBase</name>
@@ -50368,6 +50865,140 @@ Fin: (%8 , %9)</translation>
         <location filename="../src/ui/action_options/snap/qg_snapmiddleoptions.ui" line="81"/>
         <source>Number of equidistant division points</source>
         <translation>Número de puntos de división equidistantes</translation>
+    </message>
+</context>
+<context>
+    <name>DraftingTool</name>
+    <message>
+        <source>Draw</source>
+        <translation>Dibujar</translation>
+    </message>
+    <message>
+        <source>Line</source>
+        <translation>Línea</translation>
+    </message>
+    <message>
+        <source>Polyline</source>
+        <translation>Polilínea</translation>
+    </message>
+    <message>
+        <source>Rectangle</source>
+        <translation>Rectángulo</translation>
+    </message>
+    <message>
+        <source>Circle</source>
+        <translation>Círculo</translation>
+    </message>
+    <message>
+        <source>Arc</source>
+        <translation>Arco</translation>
+    </message>
+    <message>
+        <source>Hatch</source>
+        <translation>Sombreado</translation>
+    </message>
+    <message>
+        <source>Modify</source>
+        <translation>Modificar</translation>
+    </message>
+    <message>
+        <source>Move / Copy</source>
+        <translation>Mover / Copiar</translation>
+    </message>
+    <message>
+        <source>Offset</source>
+        <translation>Desplazamiento</translation>
+    </message>
+    <message>
+        <source>Trim</source>
+        <translation>Recortar</translation>
+    </message>
+    <message>
+        <source>Rotate</source>
+        <translation>Girar</translation>
+    </message>
+    <message>
+        <source>Mirror</source>
+        <translation>Simetría</translation>
+    </message>
+    <message>
+        <source>Scale</source>
+        <translation>Escala</translation>
+    </message>
+    <message>
+        <source>Annotate</source>
+        <translation>Anotar</translation>
+    </message>
+    <message>
+        <source>Text</source>
+        <translation>Texto</translation>
+    </message>
+    <message>
+        <source>Linear</source>
+        <translation>Lineal</translation>
+    </message>
+    <message>
+        <source>Aligned</source>
+        <translation>Alineado</translation>
+    </message>
+    <message>
+        <source>Distance</source>
+        <translation>Distancia</translation>
+    </message>
+    <message>
+        <source>View</source>
+        <translation>Ver</translation>
+    </message>
+    <message>
+        <source>Fit drawing</source>
+        <translation>Ajustar dibujo</translation>
+    </message>
+    <message>
+        <source>Zoom area</source>
+        <translation>Zoom ventana</translation>
+    </message>
+    <message>
+        <source>Pan</source>
+        <translation>Encuadre</translation>
+    </message>
+    <message>
+        <source>Grid</source>
+        <translation>Rejilla</translation>
+    </message>
+    <message>
+        <source>Command line</source>
+        <translation>Línea de comandos</translation>
+    </message>
+    <message>
+        <source>Workspace</source>
+        <translation>Espacio de trabajo</translation>
+    </message>
+    <message>
+        <source>Layers</source>
+        <translation>Capas</translation>
+    </message>
+    <message>
+        <source>Properties</source>
+        <translation>Propiedades</translation>
+    </message>
+    <message>
+        <source>Shortcuts</source>
+        <translation>Atajos</translation>
+    </message>
+    <message>
+        <source>Save layout</source>
+        <translation>Guardar diseño</translation>
+    </message>
+    <message>
+        <source>Restore layout</source>
+        <translation>Restaurar diseño</translation>
+    </message>
+</context>
+<context>
+    <name>Names</name>
+    <message>
+        <source>(VARIES)</source>
+        <translation>(VARÍA)</translation>
     </message>
 </context>
 </TS>
