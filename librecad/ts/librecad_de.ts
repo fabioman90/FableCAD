@@ -35,7 +35,7 @@
     <message>
         <location filename="../src/ui/components/comboboxes/comboboxoption.ui" line="41"/>
         <source>Set</source>
-        <translation>Übernehmen</translation>
+        <translation>Festlegen</translation>
     </message>
 </context>
 <context>
@@ -198,12 +198,12 @@ Dieser Block kann nicht eingefügt werden.</translation>
     <message>
         <location filename="../src/actions/drawing/draw/dimensions/lc_actioncircledimbase.cpp" line="218"/>
         <source>Specify dimension line position or enter angle:</source>
-        <translation>Geben Sie die Dimensionszeilenposition an oder geben Sie den Winkel ein:</translation>
+        <translation>Position der Maßlinie angeben oder Winkel eingeben:</translation>
     </message>
     <message>
         <location filename="../src/actions/drawing/draw/dimensions/lc_actioncircledimbase.cpp" line="221"/>
         <source>Enter dimension text:</source>
-        <translation>Dimensionstext eingeben:</translation>
+        <translation>Bemaßungstext eingeben:</translation>
     </message>
 </context>
 <context>
@@ -234,7 +234,7 @@ Dieser Block kann nicht eingefügt werden.</translation>
     <message>
         <location filename="../src/actions/drawing/draw/dimensions/lc_actiondimlinearbase.cpp" line="304"/>
         <source>Specify dimension line location</source>
-        <translation>Bestimmen der Dimensionslinie Standort</translation>
+        <translation>Position der Maßlinie angeben</translation>
     </message>
     <message>
         <location filename="../src/actions/drawing/draw/dimensions/lc_actiondimlinearbase.cpp" line="304"/>
@@ -244,12 +244,12 @@ Dieser Block kann nicht eingefügt werden.</translation>
     <message>
         <location filename="../src/actions/drawing/draw/dimensions/lc_actiondimlinearbase.cpp" line="319"/>
         <source>Enter dimension text:</source>
-        <translation>Dimensionstext eingeben:</translation>
+        <translation>Bemaßungstext eingeben:</translation>
     </message>
     <message>
         <location filename="../src/actions/drawing/draw/dimensions/lc_actiondimlinearbase.cpp" line="322"/>
         <source>Enter dimension line angle:</source>
-        <translation>Geben Sie Dimensionslinienwinkel ein:</translation>
+        <translation>Geben Sie Maßlinienwinkel ein:</translation>
     </message>
 </context>
 <context>
@@ -283,17 +283,17 @@ Dieser Block kann nicht eingefügt werden.</translation>
     <message>
         <location filename="../src/actions/drawing/draw/dimensions/lc_actiondimstyleapply.cpp" line="164"/>
         <source>Specify dimension to pick the style</source>
-        <translation>Dimension angeben, um den Stil auszuwählen</translation>
+        <translation>Bemaßung angeben, um den Stil auszuwählen</translation>
     </message>
     <message>
         <location filename="../src/actions/drawing/draw/dimensions/lc_actiondimstyleapply.cpp" line="167"/>
         <source>Specify dimension to apply style</source>
-        <translation>Dimension angeben, um Stil anzuwenden</translation>
+        <translation>Bemaßung angeben, um Stil anzuwenden</translation>
     </message>
     <message>
         <location filename="../src/actions/drawing/draw/dimensions/lc_actiondimstyleapply.cpp" line="167"/>
         <source>Do not apply style override</source>
-        <translation>Nicht bewerben Stil überride</translation>
+        <translation>Stilüberschreibung nicht anwenden</translation>
     </message>
 </context>
 <context>
@@ -814,7 +814,7 @@ Abstand zwischen den Punkten=%2 ist größer als der Durchmesser=%3</translation
     <message>
         <location filename="../src/actions/drawing/draw/dimensions/lc_actiondrawdimbaseline.cpp" line="416"/>
         <source>Select base linear/aligned dimension</source>
-        <translation>Basis linear/ausgerichtete Dimension auswählen</translation>
+        <translation>Lineare/ausgerichtete Basisbemaßung wählen</translation>
     </message>
     <message>
         <location filename="../src/actions/drawing/draw/dimensions/lc_actiondrawdimbaseline.cpp" line="416"/>
@@ -834,7 +834,7 @@ Abstand zwischen den Punkten=%2 ist größer als der Durchmesser=%3</translation
     <message>
         <location filename="../src/actions/drawing/draw/dimensions/lc_actiondrawdimbaseline.cpp" line="422"/>
         <source>Specify dimension line location</source>
-        <translation>Bestimmen der Dimensionslinie Standort</translation>
+        <translation>Position der Maßlinie angeben</translation>
     </message>
     <message>
         <location filename="../src/actions/drawing/draw/dimensions/lc_actiondrawdimbaseline.cpp" line="422"/>
@@ -844,7 +844,7 @@ Abstand zwischen den Punkten=%2 ist größer als der Durchmesser=%3</translation
     <message>
         <location filename="../src/actions/drawing/draw/dimensions/lc_actiondrawdimbaseline.cpp" line="425"/>
         <source>Enter dimension text:</source>
-        <translation>Dimensionstext eingeben:</translation>
+        <translation>Bemaßungstext eingeben:</translation>
     </message>
 </context>
 <context>
@@ -2602,7 +2602,7 @@ oder [%2]</translation>
     <message>
         <location filename="../src/ui/main/init/lc_actionfactory.cpp" line="328"/>
         <source>&amp;Trim segments</source>
-        <translation>Segmente &amp;trimmen</translation>
+        <translation>Segmente &amp;stutzen</translation>
     </message>
     <message>
         <location filename="../src/ui/main/init/lc_actionfactory.cpp" line="329"/>
@@ -2727,7 +2727,7 @@ oder [%2]</translation>
     <message>
         <location filename="../src/ui/main/init/lc_actionfactory.cpp" line="388"/>
         <source>&amp;Trim</source>
-        <translation>&amp;Trimmen</translation>
+        <translation>&amp;Stutzen</translation>
     </message>
     <message>
         <location filename="../src/ui/main/init/lc_actionfactory.cpp" line="390"/>
@@ -2902,12 +2902,12 @@ oder [%2]</translation>
     <message>
         <location filename="../src/ui/main/init/lc_actionfactory.cpp" line="358"/>
         <source>&amp;Baseline</source>
-        <translation>&amp;Basen</translation>
+        <translation>&amp;Basislinie</translation>
     </message>
     <message>
         <location filename="../src/ui/main/init/lc_actionfactory.cpp" line="359"/>
         <source>&amp;Continue</source>
-        <translation>&amp; Weitere Informationen</translation>
+        <translation>&amp;Fortsetzen</translation>
     </message>
     <message>
         <location filename="../src/ui/main/init/lc_actionfactory.cpp" line="398"/>
@@ -2957,12 +2957,12 @@ oder [%2]</translation>
     <message>
         <location filename="../src/ui/main/init/lc_actionfactory.cpp" line="417"/>
         <source>&amp;Pick Pen From Entity (Resolved)</source>
-        <translation>Stift aus Entität auswählen (aufgelöst)</translation>
+        <translation>Stift aus Objekt auswählen (aufgelöst)</translation>
     </message>
     <message>
         <location filename="../src/ui/main/init/lc_actionfactory.cpp" line="418"/>
         <source>Apply Pen to Entity</source>
-        <translation>Bewerben Pen auf Entity</translation>
+        <translation>Stift auf Objekt anwenden</translation>
     </message>
     <message>
         <location filename="../src/ui/main/init/lc_actionfactory.cpp" line="419"/>
@@ -2988,7 +2988,7 @@ oder [%2]</translation>
         <location filename="../src/ui/main/init/lc_actionfactory.cpp" line="78"/>
         <location filename="../src/ui/main/init/lc_actionfactory.cpp" line="430"/>
         <source>Snap</source>
-        <translation>Schnapper</translation>
+        <translation>Fang</translation>
     </message>
     <message>
         <location filename="../src/ui/main/init/lc_actionfactory.cpp" line="57"/>
@@ -3023,7 +3023,7 @@ oder [%2]</translation>
     <message>
         <location filename="../src/ui/main/init/lc_actionfactory.cpp" line="60"/>
         <source>Spline</source>
-        <translation>Splinte</translation>
+        <translation>Spline</translation>
     </message>
     <message>
         <location filename="../src/ui/main/init/lc_actionfactory.cpp" line="60"/>
@@ -3063,12 +3063,12 @@ oder [%2]</translation>
     <message>
         <location filename="../src/ui/main/init/lc_actionfactory.cpp" line="64"/>
         <source>Dimension</source>
-        <translation>Abmessungen</translation>
+        <translation>Bemaßung</translation>
     </message>
     <message>
         <location filename="../src/ui/main/init/lc_actionfactory.cpp" line="64"/>
         <source>Dimensions creation commands</source>
-        <translation>Dimensions-Erstellungsbefehle</translation>
+        <translation>Befehle zum Erstellen von Bemaßungen</translation>
     </message>
     <message>
         <location filename="../src/ui/main/init/lc_actionfactory.cpp" line="65"/>
@@ -3159,7 +3159,7 @@ oder [%2]</translation>
     <message>
         <location filename="../src/ui/main/init/lc_actionfactory.cpp" line="74"/>
         <source>Polyline</source>
-        <translation>Polylin</translation>
+        <translation>Polylinie</translation>
     </message>
     <message>
         <location filename="../src/ui/main/init/lc_actionfactory.cpp" line="74"/>
@@ -3199,7 +3199,7 @@ oder [%2]</translation>
     <message>
         <location filename="../src/ui/main/init/lc_actionfactory.cpp" line="78"/>
         <source>Snapping operations</source>
-        <translation>Schnapparbeiten</translation>
+        <translation>Fangoperationen</translation>
     </message>
     <message>
         <location filename="../src/ui/main/init/lc_actionfactory.cpp" line="79"/>
@@ -3220,7 +3220,7 @@ oder [%2]</translation>
     <message>
         <location filename="../src/ui/main/init/lc_actionfactory.cpp" line="81"/>
         <source>View</source>
-        <translation>Blick</translation>
+        <translation>Ansicht</translation>
     </message>
     <message>
         <location filename="../src/ui/main/init/lc_actionfactory.cpp" line="81"/>
@@ -3250,12 +3250,12 @@ oder [%2]</translation>
     <message>
         <location filename="../src/ui/main/init/lc_actionfactory.cpp" line="84"/>
         <source>UCS</source>
-        <translation>UCS</translation>
+        <translation>BKS</translation>
     </message>
     <message>
         <location filename="../src/ui/main/init/lc_actionfactory.cpp" line="84"/>
         <source>UCS operations</source>
-        <translation>UCS-Betriebe</translation>
+        <translation>BKS-Operationen</translation>
     </message>
     <message>
         <location filename="../src/ui/main/init/lc_actionfactory.cpp" line="85"/>
@@ -3335,7 +3335,7 @@ oder [%2]</translation>
     <message>
         <location filename="../src/ui/main/init/lc_actionfactory.cpp" line="225"/>
         <source>Centerline</source>
-        <translation>Zentrum</translation>
+        <translation>Mittellinie</translation>
     </message>
     <message>
         <location filename="../src/ui/main/init/lc_actionfactory.cpp" line="226"/>
@@ -3390,7 +3390,7 @@ oder [%2]</translation>
     <message>
         <location filename="../src/ui/main/init/lc_actionfactory.cpp" line="360"/>
         <source>&amp;Ordinate</source>
-        <translation>&amp;Orginat</translation>
+        <translation>&amp;Ordinate</translation>
     </message>
     <message>
         <location filename="../src/ui/main/init/lc_actionfactory.cpp" line="361"/>
@@ -3425,7 +3425,7 @@ oder [%2]</translation>
     <message>
         <location filename="../src/ui/main/init/lc_actionfactory.cpp" line="432"/>
         <source>Prompt</source>
-        <translation>Prompt</translation>
+        <translation>Eingabeaufforderung</translation>
     </message>
     <message>
         <location filename="../src/ui/main/init/lc_actionfactory.cpp" line="449"/>
@@ -3440,7 +3440,7 @@ oder [%2]</translation>
     <message>
         <location filename="../src/ui/main/init/lc_actionfactory.cpp" line="456"/>
         <source>Snap on Entity</source>
-        <translation>An Entität ausrichten</translation>
+        <translation>An Objekt ausrichten</translation>
     </message>
     <message>
         <location filename="../src/ui/main/init/lc_actionfactory.cpp" line="457"/>
@@ -3455,7 +3455,7 @@ oder [%2]</translation>
     <message>
         <location filename="../src/ui/main/init/lc_actionfactory.cpp" line="459"/>
         <source>Snap Distance</source>
-        <translation>Schnappabstand</translation>
+        <translation>Fangabstand</translation>
     </message>
     <message>
         <location filename="../src/ui/main/init/lc_actionfactory.cpp" line="460"/>
@@ -3530,17 +3530,17 @@ oder [%2]</translation>
     <message>
         <location filename="../src/ui/main/init/lc_actionfactory.cpp" line="534"/>
         <source>To WCS</source>
-        <translation>Zu WCS</translation>
+        <translation>Zu WKS</translation>
     </message>
     <message>
         <location filename="../src/ui/main/init/lc_actionfactory.cpp" line="539"/>
         <source>Create UCS</source>
-        <translation>UCS erstellen</translation>
+        <translation>BKS erstellen</translation>
     </message>
     <message>
         <location filename="../src/ui/main/init/lc_actionfactory.cpp" line="540"/>
         <source>Set UCS By Ordinate Dimension</source>
-        <translation>Set UCS Von Ordinate Dimension</translation>
+        <translation>BKS nach Ordinatenbemaßung festlegen</translation>
     </message>
     <message>
         <location filename="../src/ui/main/init/lc_actionfactory.cpp" line="546"/>
@@ -3910,7 +3910,7 @@ oder [%2]</translation>
     <message>
         <location filename="../src/ui/main/init/lc_actionfactory.cpp" line="389"/>
         <source>Tr&amp;im Two</source>
-        <translation>beide Tr&amp;immen</translation>
+        <translation>&amp;Beide stutzen</translation>
     </message>
     <message>
         <location filename="../src/ui/main/init/lc_actionfactory.cpp" line="391"/>
@@ -4085,7 +4085,7 @@ oder [%2]</translation>
     <message>
         <location filename="../src/ui/main/init/lc_actionfactory.cpp" line="762"/>
         <source>&amp;Dimension Styles</source>
-        <translation>&amp;Dimensionsstile</translation>
+        <translation>&amp;Bemaßungsstile</translation>
     </message>
     <message>
         <location filename="../src/ui/main/init/lc_actionfactory.cpp" line="772"/>
@@ -4499,7 +4499,7 @@ Punkt: (%8 , %9)</translation>
     <message>
         <location filename="../src/actions/drawing/info/lc_actioninfoproperties.cpp" line="172"/>
         <source>Select child entities</source>
-        <translation>Entitäten für Kinder</translation>
+        <translation>Unterobjekte wählen</translation>
     </message>
 </context>
 <context>
@@ -4818,7 +4818,7 @@ Punkt: (%8 , %9)</translation>
     <message>
         <location filename="../src/actions/drawing/modify/lc_action_modify_align.cpp" line="150"/>
         <source>Entity</source>
-        <translation>Eintragung</translation>
+        <translation>Objekt</translation>
     </message>
     <message>
         <location filename="../src/actions/drawing/modify/lc_action_modify_align.cpp" line="154"/>
@@ -4959,7 +4959,7 @@ Punkt: (%8 , %9)</translation>
     <message>
         <location filename="../src/actions/drawing/modify/lc_action_modify_align_single.cpp" line="204"/>
         <source>Entity</source>
-        <translation>Eintragung</translation>
+        <translation>Objekt</translation>
     </message>
     <message>
         <location filename="../src/actions/drawing/modify/lc_action_modify_align_single.cpp" line="208"/>
@@ -4989,7 +4989,7 @@ Punkt: (%8 , %9)</translation>
     <message>
         <location filename="../src/actions/drawing/modify/lc_action_modify_align_single.cpp" line="289"/>
         <source>Select entity to align</source>
-        <translation>Wählen Sie die Einheit aus</translation>
+        <translation>Objekt zum Ausrichten wählen</translation>
     </message>
     <message>
         <location filename="../src/actions/drawing/modify/lc_action_modify_align_single.cpp" line="289"/>
@@ -5110,7 +5110,7 @@ Punkt: (%8 , %9)</translation>
     <message>
         <location filename="../src/actions/drawing/modify/lc_action_modify_break_divide.cpp" line="151"/>
         <source>Invalid entity selected - no segments between intersections to break/divide.</source>
-        <translation>Ungültige Einheit ausgewählt - keine Segmente zwischen Kreuzungen zu brechen/teilen.</translation>
+        <translation>Ungültiges Objekt gewählt - keine Segmente zwischen Schnittpunkten zum Brechen/Teilen.</translation>
     </message>
     <message>
         <location filename="../src/actions/drawing/modify/lc_action_modify_break_divide.cpp" line="248"/>
@@ -5284,7 +5284,7 @@ Punkt: (%8 , %9)</translation>
     <message>
         <location filename="../src/actions/drawing/modify/lc_action_modify_duplicate.cpp" line="287"/>
         <source>Select entity to duplicate</source>
-        <translation>Wählen Sie die Einheit aus, um zu duplizieren</translation>
+        <translation>Objekt zum Duplizieren wählen</translation>
     </message>
     <message>
         <location filename="../src/actions/drawing/modify/lc_action_modify_duplicate.cpp" line="287"/>
@@ -5400,7 +5400,7 @@ Punkt: (%8 , %9)</translation>
     <message>
         <location filename="../src/actions/drawing/modify/lc_action_modify_line_join.cpp" line="842"/>
         <source>Select part of first line that should remain after trim</source>
-        <translation>Wählen Sie einen Teil der ersten Zeile, die nach dem Trimmen bleiben sollte</translation>
+        <translation>Teil der ersten Linie wählen, der nach dem Stutzen erhalten bleiben soll</translation>
     </message>
 </context>
 <context>
@@ -6244,7 +6244,7 @@ Punkt: (%8 , %9)</translation>
     <message>
         <location filename="../src/actions/drawing/pen/lc_actionpenapply.cpp" line="186"/>
         <source>Apply Resolved Pen</source>
-        <translation>Bewerben gelöster Stift</translation>
+        <translation>Aufgelösten Stift anwenden</translation>
     </message>
 </context>
 <context>
@@ -6581,7 +6581,7 @@ Punkt: (%8 , %9)</translation>
     <message>
         <location filename="../src/actions/drawing/draw/spline/lc_action_spline_remove_points.cpp" line="201"/>
         <source>Select control point of entity</source>
-        <translation>Wählen Sie Kontrollpunkt der Einheit</translation>
+        <translation>Kontrollpunkt des Objekts wählen</translation>
     </message>
 </context>
 <context>
@@ -6602,7 +6602,7 @@ Punkt: (%8 , %9)</translation>
     <message>
         <location filename="../src/actions/drawing/draw/dimensions/lc_actionselectdimordinatesameorigin.cpp" line="80"/>
         <source>Select reference ordinate dimension</source>
-        <translation>Wählen Sie Referenz-Ordinaten-Dimension</translation>
+        <translation>Referenz-Ordinatenbemaßung wählen</translation>
     </message>
 </context>
 <context>
@@ -6638,7 +6638,7 @@ Punkt: (%8 , %9)</translation>
     <message>
         <location filename="../src/actions/drawing/selection/lc_action_select_intersected.cpp" line="192"/>
         <source>Select child entities</source>
-        <translation>Untergeordnete Objekte auswählen</translation>
+        <translation>Unterobjekte wählen</translation>
     </message>
     <message>
         <location filename="../src/actions/drawing/selection/lc_action_select_intersected.cpp" line="195"/>
@@ -6851,7 +6851,7 @@ Punkt: (%8 , %9)</translation>
     <message>
         <location filename="../src/actions/dock_widgets/ucs_list/lc_actionucsbydimordinate.cpp" line="62"/>
         <source>Select ordinate dimension to set UCS</source>
-        <translation>Wählen Sie Ordinat-Dimension, um UCS einzustellen</translation>
+        <translation>Ordinatenbemaßung zum Festlegen des BKS wählen</translation>
     </message>
 </context>
 <context>
@@ -6864,7 +6864,7 @@ Punkt: (%8 , %9)</translation>
     <message>
         <location filename="../src/ui/dialogs/settings/shortcuts/lc_actionsshortcutsdialog.ui" line="24"/>
         <source>Shortcut</source>
-        <translation>Kurzbeschreibung</translation>
+        <translation>Tastenkürzel</translation>
     </message>
     <message>
         <location filename="../src/ui/dialogs/settings/shortcuts/lc_actionsshortcutsdialog.ui" line="30"/>
@@ -6879,7 +6879,7 @@ Punkt: (%8 , %9)</translation>
     <message>
         <location filename="../src/ui/dialogs/settings/shortcuts/lc_actionsshortcutsdialog.ui" line="40"/>
         <source>Reset</source>
-        <translation>Zurück zur Übersicht</translation>
+        <translation>Zurücksetzen</translation>
     </message>
     <message>
         <location filename="../src/ui/dialogs/settings/shortcuts/lc_actionsshortcutsdialog.ui" line="47"/>
@@ -6904,7 +6904,7 @@ Punkt: (%8 , %9)</translation>
     <message>
         <location filename="../src/ui/dialogs/settings/shortcuts/lc_actionsshortcutsdialog.ui" line="70"/>
         <source>Clear</source>
-        <translation>Klar</translation>
+        <translation>Leeren</translation>
     </message>
     <message>
         <location filename="../src/ui/dialogs/settings/shortcuts/lc_actionsshortcutsdialog.ui" line="79"/>
@@ -6979,12 +6979,12 @@ Punkt: (%8 , %9)</translation>
     <message>
         <location filename="../src/ui/dialogs/settings/shortcuts/lc_actionsshortcutsdialog.ui" line="220"/>
         <source>If checked, matched actions will be highlighted onlye, otherwide - non-matched actions are hidden</source>
-        <translation>Wenn überprüft, werden übereinstimmende Aktionen nur hervorgehoben, andereweit - nicht übereinstimmende Aktionen werden versteckt</translation>
+        <translation>Wenn aktiviert, werden übereinstimmende Aktionen nur hervorgehoben, andereweit - nicht übereinstimmende Aktionen werden versteckt</translation>
     </message>
     <message>
         <location filename="../src/ui/dialogs/settings/shortcuts/lc_actionsshortcutsdialog.ui" line="223"/>
         <source>Highlight</source>
-        <translation>Höhepunkt</translation>
+        <translation>Hervorheben</translation>
     </message>
     <message>
         <location filename="../src/ui/dialogs/settings/shortcuts/lc_actionsshortcutsdialog.cpp" line="148"/>
@@ -7180,7 +7180,7 @@ Sind Sie sicher, dass Sie Änderungen verwerfen werden?</translation>
     <message>
         <location filename="../src/ui/action_options/modify/lc_align_options_filler.cpp" line="84"/>
         <source>If selected, relative positions of entities within selection will be unchanged. Otherwise, each entity will be positioned individually.</source>
-        <translation>Wenn ausgewählt, bleiben die relativen Positionen der Objekte in der Auswahl unverändert. Andernfalls wird jedes Objekt einzeln positioniert.</translation>
+        <translation>Wenn aktiviert, bleiben die relativen Positionen der Objekte in der Auswahl unverändert. Andernfalls wird jedes Objekt einzeln positioniert.</translation>
     </message>
 </context>
 <context>
@@ -7523,7 +7523,7 @@ Sind Sie sicher, dass Sie Änderungen verwerfen werden?</translation>
     <message>
         <location filename="../src/ui/main/support/lc_appwindowdialogsinvoker.cpp" line="185"/>
         <source>Export as</source>
-        <translation>Ausfuhr</translation>
+        <translation>Exportieren als</translation>
     </message>
 </context>
 <context>
@@ -8771,7 +8771,7 @@ Sind Sie sicher, dass Sie Änderungen verwerfen werden?</translation>
     <message>
         <location filename="../src/lib/engine/document/dimstyles/lc_dimarrowregistry.cpp" line="201"/>
         <source>Dot</source>
-        <translation>Dose</translation>
+        <translation>Punkt</translation>
     </message>
     <message>
         <location filename="../src/lib/engine/document/dimstyles/lc_dimarrowregistry.cpp" line="202"/>
@@ -8826,7 +8826,7 @@ Sind Sie sicher, dass Sie Änderungen verwerfen werden?</translation>
     <message>
         <location filename="../src/lib/engine/document/dimstyles/lc_dimarrowregistry.cpp" line="212"/>
         <source>Oblique</source>
-        <translation>Obligatorisch</translation>
+        <translation>Schräg</translation>
     </message>
     <message>
         <location filename="../src/lib/engine/document/dimstyles/lc_dimarrowregistry.cpp" line="213"/>
@@ -8879,7 +8879,7 @@ Sind Sie sicher, dass Sie Änderungen verwerfen werden?</translation>
     <message>
         <location filename="../src/ui/dialogs/settings/dimstyles/lc_dimstyleitem.cpp" line="99"/>
         <source>Diametric</source>
-        <translation>Diagonale</translation>
+        <translation>Durchmesser</translation>
     </message>
     <message>
         <location filename="../src/ui/dialogs/settings/dimstyles/lc_dimstyleitem.cpp" line="103"/>
@@ -8889,7 +8889,7 @@ Sind Sie sicher, dass Sie Änderungen verwerfen werden?</translation>
     <message>
         <location filename="../src/ui/dialogs/settings/dimstyles/lc_dimstyleitem.cpp" line="107"/>
         <source>Ordinate</source>
-        <translation>Orinat</translation>
+        <translation>Ordinate</translation>
     </message>
     <message>
         <location filename="../src/ui/dialogs/settings/dimstyles/lc_dimstyleitem.cpp" line="111"/>
@@ -8930,7 +8930,7 @@ Sind Sie sicher, dass Sie Änderungen verwerfen werden?</translation>
     <message>
         <location filename="../src/ui/dialogs/settings/options_drawing/lc_dimstylesexporter.cpp" line="104"/>
         <source>Dimension Styles Export Error</source>
-        <translation>Dimension Styles Export Fehler</translation>
+        <translation>Fehler beim Exportieren der Bemaßungsstile</translation>
     </message>
     <message>
         <location filename="../src/ui/dialogs/settings/options_drawing/lc_dimstylesexporter.cpp" line="105"/>
@@ -8940,12 +8940,12 @@ Sind Sie sicher, dass Sie Änderungen verwerfen werden?</translation>
     <message>
         <location filename="../src/ui/dialogs/settings/options_drawing/lc_dimstylesexporter.cpp" line="114"/>
         <source>Dimension Styles Export</source>
-        <translation>Dimensionsstile exportieren</translation>
+        <translation>Bemaßungsstile exportieren</translation>
     </message>
     <message>
         <location filename="../src/ui/dialogs/settings/options_drawing/lc_dimstylesexporter.cpp" line="114"/>
         <source>Dimensions Styles were exported.</source>
-        <translation>Dimensions Styles wurden exportiert.</translation>
+        <translation>Bemaßungsstile wurden exportiert.</translation>
     </message>
     <message>
         <location filename="../src/ui/dialogs/settings/options_drawing/lc_dimstylesexporter.cpp" line="125"/>
@@ -8960,12 +8960,12 @@ Sind Sie sicher, dass Sie Änderungen verwerfen werden?</translation>
     <message>
         <location filename="../src/ui/dialogs/settings/options_drawing/lc_dimstylesexporter.cpp" line="133"/>
         <source>Unexpected error during dimension styles parsing. Message:</source>
-        <translation>Unerwartete Fehler während der Dimension Stile Parsing. Nachricht:</translation>
+        <translation>Unerwarteter Fehler beim Einlesen der Bemaßungsstile. Meldung:</translation>
     </message>
     <message>
         <location filename="../src/ui/dialogs/settings/options_drawing/lc_dimstylesexporter.cpp" line="137"/>
         <source>Unexpected format of file, it does not contains FableCAD dimension styles.</source>
-        <translation>Unerwartetes Format der Datei, es enthält nicht FableCAD Dimension Stile.</translation>
+        <translation>Unerwartetes Format der Datei, es enthält nicht FableCAD Bemaßungsstile.</translation>
     </message>
     <message>
         <location filename="../src/ui/dialogs/settings/options_drawing/lc_dimstylesexporter.cpp" line="143"/>
@@ -8976,7 +8976,7 @@ Sind Sie sicher, dass Sie Änderungen verwerfen werden?</translation>
     <message>
         <location filename="../src/ui/dialogs/settings/options_drawing/lc_dimstylesexporter.cpp" line="143"/>
         <source>No dimension styles to import.</source>
-        <translation>Keine Dimension Stile zu importieren.</translation>
+        <translation>Keine Bemaßungsstile zum Importieren.</translation>
     </message>
     <message>
         <location filename="../src/ui/dialogs/settings/options_drawing/lc_dimstylesexporter.cpp" line="175"/>
@@ -8986,17 +8986,17 @@ Sind Sie sicher, dass Sie Änderungen verwerfen werden?</translation>
     <message>
         <location filename="../src/ui/dialogs/settings/options_drawing/lc_dimstylesexporter.cpp" line="183"/>
         <source>Import Dimension Styles</source>
-        <translation>Dimensionsstile importieren</translation>
+        <translation>Bemaßungsstile importieren</translation>
     </message>
     <message>
         <location filename="../src/ui/dialogs/settings/options_drawing/lc_dimstylesexporter.cpp" line="183"/>
         <source>Export Dimension Styles</source>
-        <translation>Dimensionsstile exportieren</translation>
+        <translation>Bemaßungsstile exportieren</translation>
     </message>
     <message>
         <location filename="../src/ui/dialogs/settings/options_drawing/lc_dimstylesexporter.cpp" line="184"/>
         <source>FableCAD dimension styles file (*.%1)</source>
-        <translation>FableCAD Dimension Styles Datei (* %1)</translation>
+        <translation>FableCAD-Bemaßungsstildatei (*.%1)</translation>
     </message>
 </context>
 <context>
@@ -9080,7 +9080,7 @@ Sind Sie sicher, dass Sie Änderungen verwerfen werden?</translation>
     <message>
         <location filename="../src/ui/dialogs/main/lc_dlgabout.cpp" line="92"/>
         <source>Contributors</source>
-        <translation>Beiträge</translation>
+        <translation>Mitwirkende</translation>
     </message>
     <message>
         <location filename="../src/ui/dialogs/main/lc_dlgabout.cpp" line="93"/>
@@ -9116,7 +9116,7 @@ Sind Sie sicher, dass Sie Änderungen verwerfen werden?</translation>
     <message>
         <location filename="../src/ui/dialogs/settings/dimstyles/dimstyle_manager/lc_dlgdimstylemanager.ui" line="43"/>
         <source>Lines</source>
-        <translation>Zeilen</translation>
+        <translation>Linien</translation>
     </message>
     <message>
         <location filename="../src/ui/dialogs/settings/dimstyles/dimstyle_manager/lc_dlgdimstylemanager.ui" line="55"/>
@@ -9132,7 +9132,7 @@ Sind Sie sicher, dass Sie Änderungen verwerfen werden?</translation>
     <message>
         <location filename="../src/ui/dialogs/settings/dimstyles/dimstyle_manager/lc_dlgdimstylemanager.ui" line="124"/>
         <source>Displays and sets the color for the dimension line (DIMCLRD system variable).</source>
-        <translation>Zeigt und setzt die Farbe für die Dimensionszeile (DIMCLRD Systemvariable).</translation>
+        <translation>Zeigt und setzt die Farbe für die Maßlinie (DIMCLRD Systemvariable).</translation>
     </message>
     <message>
         <location filename="../src/ui/dialogs/settings/dimstyles/dimstyle_manager/lc_dlgdimstylemanager.ui" line="81"/>
@@ -9142,7 +9142,7 @@ Sind Sie sicher, dass Sie Änderungen verwerfen werden?</translation>
     <message>
         <location filename="../src/ui/dialogs/settings/dimstyles/dimstyle_manager/lc_dlgdimstylemanager.ui" line="67"/>
         <source>Sets the linetype of the dimension line. (DIMLTYPE system variable)</source>
-        <translation>Setzt den Linientyp der Dimensionslinie. (DIMLTYPE Systemvariable)</translation>
+        <translation>Setzt den Linientyp der Maßlinie. (DIMLTYPE Systemvariable)</translation>
     </message>
     <message>
         <location filename="../src/ui/dialogs/settings/dimstyles/dimstyle_manager/lc_dlgdimstylemanager.ui" line="88"/>
@@ -9152,7 +9152,7 @@ Sind Sie sicher, dass Sie Änderungen verwerfen werden?</translation>
     <message>
         <location filename="../src/ui/dialogs/settings/dimstyles/dimstyle_manager/lc_dlgdimstylemanager.ui" line="137"/>
         <source>Sets the lineweight of the dimension line. (DIMLWD system variable)</source>
-        <translation>Setzt das Liniengewicht der Dimensionslinie. (DIMLWD Systemvariable)</translation>
+        <translation>Setzt das Liniengewicht der Maßlinie. (DIMLWD Systemvariable)</translation>
     </message>
     <message>
         <location filename="../src/ui/dialogs/settings/dimstyles/dimstyle_manager/lc_dlgdimstylemanager.ui" line="111"/>
@@ -9162,7 +9162,7 @@ Sind Sie sicher, dass Sie Änderungen verwerfen werden?</translation>
     <message>
         <location filename="../src/ui/dialogs/settings/dimstyles/dimstyle_manager/lc_dlgdimstylemanager.ui" line="101"/>
         <source>Specifies a distance to extend the dimension line past the extension line when you use oblique, architectural, tick, integral, and no marks for arrowheads. (DIMDLE system variable)</source>
-        <translation>Gibt einen Abstand an, um die Dimensionslinie an der Verlängerungslinie vorbei zu verlängern, wenn Sie schräg, architektonisch, tick, integral und keine Markierungen für Pfeilspitzen verwenden. (DIMDLE Systemvariable)</translation>
+        <translation>Gibt einen Abstand an, um die Maßlinie an der Verlängerungslinie vorbei zu verlängern, wenn Sie schräg, architektonisch, tick, integral und keine Markierungen für Pfeilspitzen verwenden. (DIMDLE Systemvariable)</translation>
     </message>
     <message>
         <location filename="../src/ui/dialogs/settings/dimstyles/dimstyle_manager/lc_dlgdimstylemanager.ui" line="162"/>
@@ -9172,7 +9172,7 @@ Sind Sie sicher, dass Sie Änderungen verwerfen werden?</translation>
     <message>
         <location filename="../src/ui/dialogs/settings/dimstyles/dimstyle_manager/lc_dlgdimstylemanager.ui" line="191"/>
         <source>Suppresses display of first dimension line (DIMSD1 system variable)</source>
-        <translation>Anzeige der ersten Dimensionszeile (DIMSD1 Systemvariable)</translation>
+        <translation>Anzeige der ersten Maßlinie (DIMSD1 Systemvariable)</translation>
     </message>
     <message>
         <location filename="../src/ui/dialogs/settings/dimstyles/dimstyle_manager/lc_dlgdimstylemanager.ui" line="194"/>
@@ -9182,7 +9182,7 @@ Sind Sie sicher, dass Sie Änderungen verwerfen werden?</translation>
     <message>
         <location filename="../src/ui/dialogs/settings/dimstyles/dimstyle_manager/lc_dlgdimstylemanager.ui" line="175"/>
         <source>Suppresses display of second dimension line (DIMSD2 system variable)</source>
-        <translation>Anzeige der zweiten Dimensionszeile (DIMSD2-Systemvariable)</translation>
+        <translation>Anzeige der zweiten Maßlinie (DIMSD2-Systemvariable)</translation>
     </message>
     <message>
         <location filename="../src/ui/dialogs/settings/dimstyles/dimstyle_manager/lc_dlgdimstylemanager.ui" line="178"/>
@@ -9237,7 +9237,7 @@ Sind Sie sicher, dass Sie Änderungen verwerfen werden?</translation>
     <message>
         <location filename="../src/ui/dialogs/settings/dimstyles/dimstyle_manager/lc_dlgdimstylemanager.ui" line="285"/>
         <source>Specifies a distance to extend the extension lines above the dimension line. (DIMEXE system variable)</source>
-        <translation>Gibt einen Abstand an, um die Verlängerungslinien über der Dimensionslinie zu erstrecken. (DIMEXE Systemvariable)</translation>
+        <translation>Gibt einen Abstand an, um die Verlängerungslinien über der Maßlinie zu erstrecken. (DIMEXE Systemvariable)</translation>
     </message>
     <message>
         <location filename="../src/ui/dialogs/settings/dimstyles/dimstyle_manager/lc_dlgdimstylemanager.ui" line="375"/>
@@ -9247,7 +9247,7 @@ Sind Sie sicher, dass Sie Änderungen verwerfen werden?</translation>
     <message>
         <location filename="../src/ui/dialogs/settings/dimstyles/dimstyle_manager/lc_dlgdimstylemanager.ui" line="404"/>
         <source>Sets the distance to offset the extension lines from the points on the drawing that define the dimension. (DIMEXO system variable)</source>
-        <translation>Setzt den Abstand, um die Verlängerungslinien von den Punkten der Zeichnung zu versetzen, die die Dimension definieren. (DIMEXO Systemvariable)</translation>
+        <translation>Setzt den Abstand, um die Verlängerungslinien von den Punkten der Zeichnung zu versetzen, die die Bemaßung definieren. (DIMEXO Systemvariable)</translation>
     </message>
     <message>
         <location filename="../src/ui/dialogs/settings/dimstyles/dimstyle_manager/lc_dlgdimstylemanager.ui" line="223"/>
@@ -9257,7 +9257,7 @@ Sind Sie sicher, dass Sie Änderungen verwerfen werden?</translation>
     <message>
         <location filename="../src/ui/dialogs/settings/dimstyles/dimstyle_manager/lc_dlgdimstylemanager.ui" line="388"/>
         <source>Sets the total length of the extension lines starting from the dimension line toward the dimension origin. (DIMFXL system variable)</source>
-        <translation>Stellt die Gesamtlänge der Verlängerungslinien ausgehend von der Dimensionslinie in Richtung der Dimensionsursprung. (DIMFXL Systemvariable)</translation>
+        <translation>Stellt die Gesamtlänge der Verlängerungslinien ausgehend von der Maßlinie in Richtung der Bemaßungsursprung. (DIMFXL Systemvariable)</translation>
     </message>
     <message>
         <location filename="../src/ui/dialogs/settings/dimstyles/dimstyle_manager/lc_dlgdimstylemanager.ui" line="345"/>
@@ -9308,7 +9308,7 @@ Sind Sie sicher, dass Sie Änderungen verwerfen werden?</translation>
     <message>
         <location filename="../src/ui/dialogs/settings/dimstyles/dimstyle_manager/lc_dlgdimstylemanager.ui" line="443"/>
         <source>Linear jog dimension</source>
-        <translation>Lineare Joggendimension</translation>
+        <translation>Verkürzte lineare Bemaßung</translation>
     </message>
     <message>
         <location filename="../src/ui/dialogs/settings/dimstyles/dimstyle_manager/lc_dlgdimstylemanager.ui" line="449"/>
@@ -9323,7 +9323,7 @@ Sind Sie sicher, dass Sie Änderungen verwerfen werden?</translation>
     <message>
         <location filename="../src/ui/dialogs/settings/dimstyles/dimstyle_manager/lc_dlgdimstylemanager.ui" line="473"/>
         <source>Radius jog dimension</source>
-        <translation>Radius jogge Dimension</translation>
+        <translation>Verkürzte Radiusbemaßung</translation>
     </message>
     <message>
         <location filename="../src/ui/dialogs/settings/dimstyles/dimstyle_manager/lc_dlgdimstylemanager.ui" line="479"/>
@@ -9333,7 +9333,7 @@ Sind Sie sicher, dass Sie Änderungen verwerfen werden?</translation>
     <message>
         <location filename="../src/ui/dialogs/settings/dimstyles/dimstyle_manager/lc_dlgdimstylemanager.ui" line="486"/>
         <source>Determines the angle of the transverse segment of the dimension line in a jogged radius dimension. (DIMJOGANG system variable)</source>
-        <translation>Bestimmt den Winkel des Quersegments der Maßlinie in einem joggen Radiusmaß. (DIMJOGANG Systemvariable)</translation>
+        <translation>Bestimmt den Winkel des Quersegments der Maßlinie in einer verkürzten Radiusbemaßung. (DIMJOGANG Systemvariable)</translation>
     </message>
     <message>
         <location filename="../src/ui/dialogs/settings/dimstyles/dimstyle_manager/lc_dlgdimstylemanager.ui" line="505"/>
@@ -9358,17 +9358,17 @@ Sind Sie sicher, dass Sie Änderungen verwerfen werden?</translation>
     <message>
         <location filename="../src/ui/dialogs/settings/dimstyles/dimstyle_manager/lc_dlgdimstylemanager.ui" line="518"/>
         <source>Sets the arrowhead for the first dimension line. When you change the first arrowhead type, the second arrowhead automatically changes to match it. (DIMBLK1 system variable)</source>
-        <translation>Setzt den Pfeilkopf für die erste Dimensionslinie. Wenn Sie den ersten Pfeilkopftyp ändern, ändert sich der zweite Pfeilkopf automatisch, um ihn anzupassen. (DIMBLK1 Systemvariable)</translation>
+        <translation>Setzt den Pfeilkopf für die erste Maßlinie. Wenn Sie den ersten Pfeilkopftyp ändern, ändert sich der zweite Pfeilkopf automatisch, um ihn anzupassen. (DIMBLK1 Systemvariable)</translation>
     </message>
     <message>
         <location filename="../src/ui/dialogs/settings/dimstyles/dimstyle_manager/lc_dlgdimstylemanager.ui" line="588"/>
         <source>Sets the arrowhead for the second dimension line. (DIMBLK2 system variable)</source>
-        <translation>Setzt den Pfeilkopf für die zweite Dimensionslinie. (DIMBLK2-Systemvariable)</translation>
+        <translation>Setzt den Pfeilkopf für die zweite Maßlinie. (DIMBLK2-Systemvariable)</translation>
     </message>
     <message>
         <location filename="../src/ui/dialogs/settings/dimstyles/dimstyle_manager/lc_dlgdimstylemanager.ui" line="570"/>
         <source>Use the same arrowhead for dimension line</source>
-        <translation>Verwenden Sie den gleichen Pfeilkopf für die Dimensionslinie</translation>
+        <translation>Verwenden Sie den gleichen Pfeilkopf für die Maßlinie</translation>
     </message>
     <message>
         <location filename="../src/ui/dialogs/settings/dimstyles/dimstyle_manager/lc_dlgdimstylemanager.ui" line="546"/>
@@ -9420,17 +9420,17 @@ Sind Sie sicher, dass Sie Änderungen verwerfen werden?</translation>
     <message>
         <location filename="../src/ui/dialogs/settings/dimstyles/dimstyle_manager/lc_dlgdimstylemanager.ui" line="640"/>
         <source>Places arc length symbols before the dimension text. (DIMARCSYM system variable)</source>
-        <translation>Stellen Bogenlänge Symbole vor dem Dimensionstext. (DIMARCSYM Systemvariable)</translation>
+        <translation>Stellen Bogenlänge Symbole vor dem Bemaßungstext. (DIMARCSYM Systemvariable)</translation>
     </message>
     <message>
         <location filename="../src/ui/dialogs/settings/dimstyles/dimstyle_manager/lc_dlgdimstylemanager.ui" line="643"/>
         <source>Preceding dimension text</source>
-        <translation>Vorheriger Dimensionstext</translation>
+        <translation>Vorheriger Bemaßungstext</translation>
     </message>
     <message>
         <location filename="../src/ui/dialogs/settings/dimstyles/dimstyle_manager/lc_dlgdimstylemanager.ui" line="650"/>
         <source>Places arc length symbols above the dimension text. (DIMARCSYM system variable)</source>
-        <translation>Stellen Bogenlänge Symbole über dem Dimensionstext. (DIMARCSYM Systemvariable)</translation>
+        <translation>Stellen Bogenlänge Symbole über dem Bemaßungstext. (DIMARCSYM Systemvariable)</translation>
     </message>
     <message>
         <location filename="../src/ui/dialogs/settings/dimstyles/dimstyle_manager/lc_dlgdimstylemanager.ui" line="653"/>
@@ -9440,7 +9440,7 @@ Sind Sie sicher, dass Sie Änderungen verwerfen werden?</translation>
     <message>
         <location filename="../src/ui/dialogs/settings/dimstyles/dimstyle_manager/lc_dlgdimstylemanager.ui" line="663"/>
         <source>Centermarks</source>
-        <translation>Sehenswürdigkeiten</translation>
+        <translation>Mittelpunktmarkierungen</translation>
     </message>
     <message>
         <location filename="../src/ui/dialogs/settings/dimstyles/dimstyle_manager/lc_dlgdimstylemanager.ui" line="669"/>
@@ -9506,7 +9506,7 @@ Sind Sie sicher, dass Sie Änderungen verwerfen werden?</translation>
     <message>
         <location filename="../src/ui/dialogs/settings/dimstyles/dimstyle_manager/lc_dlgdimstylemanager.ui" line="788"/>
         <source>Sets the color for the text background in dimensions (DIMTFILLCLR system variable)</source>
-        <translation>Setzt die Farbe für den Text Hintergrund in Dimensionen (DIMTFILLCLR Systemvariable)</translation>
+        <translation>Setzt die Farbe für den Text Hintergrund in Bemaßungen (DIMTFILLCLR Systemvariable)</translation>
     </message>
     <message>
         <location filename="../src/ui/dialogs/settings/dimstyles/dimstyle_manager/lc_dlgdimstylemanager.ui" line="795"/>
@@ -9521,7 +9521,7 @@ Sind Sie sicher, dass Sie Änderungen verwerfen werden?</translation>
     <message>
         <location filename="../src/ui/dialogs/settings/dimstyles/dimstyle_manager/lc_dlgdimstylemanager.ui" line="809"/>
         <source>Sets the scale of fractions relative to dimension text. (DIMTFAC system variable)</source>
-        <translation>Setzt den Bruchmaßstab relativ zum Dimensionstext. (DIMTFAC Systemvariable)</translation>
+        <translation>Setzt den Bruchmaßstab relativ zum Bemaßungstext. (DIMTFAC Systemvariable)</translation>
     </message>
     <message>
         <location filename="../src/ui/dialogs/settings/dimstyles/dimstyle_manager/lc_dlgdimstylemanager.ui" line="822"/>
@@ -9531,12 +9531,12 @@ Sind Sie sicher, dass Sie Änderungen verwerfen werden?</translation>
     <message>
         <location filename="../src/ui/dialogs/settings/dimstyles/dimstyle_manager/lc_dlgdimstylemanager.ui" line="829"/>
         <source>Sets the height of the current dimension text style. (DIMTXT system variable)</source>
-        <translation>Stellt die Höhe der aktuellen Dimension Text Stil. (DIMTXT Systemvariable)</translation>
+        <translation>Stellt die Höhe der aktuellen Bemaßungstext Stil. (DIMTXT Systemvariable)</translation>
     </message>
     <message>
         <location filename="../src/ui/dialogs/settings/dimstyles/dimstyle_manager/lc_dlgdimstylemanager.ui" line="842"/>
         <source>Sets the color for the dimension text (DIMCLRT system variable)</source>
-        <translation>Setzt die Farbe für den Dimensionstext (DIMCLRT Systemvariable)</translation>
+        <translation>Setzt die Farbe für den Bemaßungstext (DIMCLRT Systemvariable)</translation>
     </message>
     <message>
         <location filename="../src/ui/dialogs/settings/dimstyles/dimstyle_manager/lc_dlgdimstylemanager.ui" line="849"/>
@@ -9551,7 +9551,7 @@ Sind Sie sicher, dass Sie Änderungen verwerfen werden?</translation>
     <message>
         <location filename="../src/ui/dialogs/settings/dimstyles/dimstyle_manager/lc_dlgdimstylemanager.ui" line="859"/>
         <source>Displays a rectangular frame around the dimension text. This option changes the value stored in the DIMGAP system variable to a negative value.</source>
-        <translation>Zeigt einen rechteckigen Rahmen um den Dimensionstext an. Diese Option ändert den in der DIMGAP-Systemgröße gespeicherten Wert auf einen negativen Wert.</translation>
+        <translation>Zeigt einen rechteckigen Rahmen um den Bemaßungstext an. Diese Option ändert den in der DIMGAP-Systemgröße gespeicherten Wert auf einen negativen Wert.</translation>
     </message>
     <message>
         <location filename="../src/ui/dialogs/settings/dimstyles/dimstyle_manager/lc_dlgdimstylemanager.ui" line="862"/>
@@ -9577,12 +9577,12 @@ Sind Sie sicher, dass Sie Änderungen verwerfen werden?</translation>
     <message>
         <location filename="../src/ui/dialogs/settings/dimstyles/dimstyle_manager/lc_dlgdimstylemanager.ui" line="901"/>
         <source>Aligns text with the dimension line (DIMTIH and DIMTOH system variables).</source>
-        <translation>Richtet Text mit der Dimensionszeile (DIMTIH und DIMTOH Systemvariablen) aus.</translation>
+        <translation>Richtet Text mit der Maßlinie (DIMTIH und DIMTOH Systemvariablen) aus.</translation>
     </message>
     <message>
         <location filename="../src/ui/dialogs/settings/dimstyles/dimstyle_manager/lc_dlgdimstylemanager.ui" line="911"/>
         <source>Aligns text with the dimension line when text is inside the extension lines, but aligns it horizontally when text is outside the extension lines (DIMTIH and DIMTOH system variables).</source>
-        <translation>Richtet Text mit der Dimensionszeile aus, wenn Text innerhalb der Erweiterungszeilen ist, aber horizontal aus, wenn Text außerhalb der Erweiterungszeilen (DIMTIH und DIMTOH Systemvariablen) liegt.</translation>
+        <translation>Richtet Text mit der Maßlinie aus, wenn Text innerhalb der Erweiterungszeilen ist, aber horizontal aus, wenn Text außerhalb der Erweiterungszeilen (DIMTIH und DIMTOH Systemvariablen) liegt.</translation>
     </message>
     <message>
         <location filename="../src/ui/dialogs/settings/dimstyles/dimstyle_manager/lc_dlgdimstylemanager.ui" line="904"/>
@@ -9619,7 +9619,7 @@ Sind Sie sicher, dass Sie Änderungen verwerfen werden?</translation>
     <message>
         <location filename="../src/ui/dialogs/settings/dimstyles/dimstyle_manager/lc_dlgdimstylemanager.ui" line="930"/>
         <source>Controls the dimension text viewing direction. (DIMTXTDIRECTION system variable)</source>
-        <translation>Kontrolliert die Dimensionstext-Betrachtungsrichtung. (DIMTXTDIRECTION Systemvariable)</translation>
+        <translation>Kontrolliert die Bemaßungstext-Betrachtungsrichtung. (DIMTXTDIRECTION Systemvariable)</translation>
     </message>
     <message>
         <location filename="../src/ui/dialogs/settings/dimstyles/dimstyle_manager/lc_dlgdimstylemanager.ui" line="934"/>
@@ -9644,13 +9644,13 @@ Sind Sie sicher, dass Sie Änderungen verwerfen werden?</translation>
     <message>
         <location filename="../src/ui/dialogs/settings/dimstyles/dimstyle_manager/lc_dlgdimstylemanager.ui" line="961"/>
         <source>Controls the horizontal placement of dimension text along the dimension line, in relation to the extension lines. (DIMJUST system variable)</source>
-        <translation>Stellt die horizontale Anordnung von Dimensionstext entlang der Dimensionslinie in Bezug auf die Erweiterungslinien. (DIMJUST Systemvariable)</translation>
+        <translation>Stellt die horizontale Anordnung von Bemaßungstext entlang der Maßlinie in Bezug auf die Erweiterungslinien. (DIMJUST Systemvariable)</translation>
     </message>
     <message>
         <location filename="../src/ui/dialogs/settings/dimstyles/dimstyle_manager/lc_dlgdimstylemanager.ui" line="965"/>
         <location filename="../src/ui/dialogs/settings/dimstyles/dimstyle_manager/lc_dlgdimstylemanager.ui" line="1011"/>
         <source>Centered</source>
-        <translation>Mitten</translation>
+        <translation>Zentriert</translation>
     </message>
     <message>
         <location filename="../src/ui/dialogs/settings/dimstyles/dimstyle_manager/lc_dlgdimstylemanager.ui" line="970"/>
@@ -9685,7 +9685,7 @@ Sind Sie sicher, dass Sie Änderungen verwerfen werden?</translation>
     <message>
         <location filename="../src/ui/dialogs/settings/dimstyles/dimstyle_manager/lc_dlgdimstylemanager.ui" line="1007"/>
         <source>Controls the vertical placement of dimension text in relation to the dimension line. (DIMTAD system variable)</source>
-        <translation>Stellt die vertikale Anordnung von Dimensionstext in Bezug auf die Dimensionslinie. (DIMTAD Systemvariable)</translation>
+        <translation>Stellt die vertikale Anordnung von Bemaßungstext in Bezug auf die Maßlinie. (DIMTAD Systemvariable)</translation>
     </message>
     <message>
         <location filename="../src/ui/dialogs/settings/dimstyles/dimstyle_manager/lc_dlgdimstylemanager.ui" line="1016"/>
@@ -9710,7 +9710,7 @@ Sind Sie sicher, dass Sie Änderungen verwerfen werden?</translation>
     <message>
         <location filename="../src/ui/dialogs/settings/dimstyles/dimstyle_manager/lc_dlgdimstylemanager.ui" line="1039"/>
         <source>Vertical position of text above or below dimension line if vertical placement (DIMTAD) is not &quot;Centered&quot; (DIMTVP variable).</source>
-        <translation>Vertikale Textposition über oder unter der Dimensionszeile, wenn die vertikale Platzierung (DIMTAD) nicht &quot;zentriert&quot; ist (DIMTVP Variable).</translation>
+        <translation>Vertikale Textposition über oder unter der Maßlinie, wenn die vertikale Platzierung (DIMTAD) nicht &quot;zentriert&quot; ist (DIMTVP Variable).</translation>
     </message>
     <message>
         <location filename="../src/ui/dialogs/settings/dimstyles/dimstyle_manager/lc_dlgdimstylemanager.ui" line="1052"/>
@@ -9720,12 +9720,12 @@ Sind Sie sicher, dass Sie Änderungen verwerfen werden?</translation>
     <message>
         <location filename="../src/ui/dialogs/settings/dimstyles/dimstyle_manager/lc_dlgdimstylemanager.ui" line="1059"/>
         <source>Sets the current text gap, which is the distance around the dimension text when the dimension line is broken to accommodate the dimension text (DIMGAP system variable).</source>
-        <translation>Setzt die aktuelle Textlücke, die der Abstand um den Dimensionstext ist, wenn die Dimensionszeile gebrochen ist, um den Dimensionstext aufzunehmen (DIMGAP Systemvariable).</translation>
+        <translation>Setzt die aktuelle Textlücke, die der Abstand um den Bemaßungstext ist, wenn die Maßlinie gebrochen ist, um den Bemaßungstext aufzunehmen (DIMGAP Systemvariable).</translation>
     </message>
     <message>
         <location filename="../src/ui/dialogs/settings/dimstyles/dimstyle_manager/lc_dlgdimstylemanager.ui" line="1086"/>
         <source>Fit</source>
-        <translation>Fit</translation>
+        <translation>Anpassen</translation>
     </message>
     <message>
         <location filename="../src/ui/dialogs/settings/dimstyles/dimstyle_manager/lc_dlgdimstylemanager.ui" line="1092"/>
@@ -9735,7 +9735,7 @@ Sind Sie sicher, dass Sie Änderungen verwerfen werden?</translation>
     <message>
         <location filename="../src/ui/dialogs/settings/dimstyles/dimstyle_manager/lc_dlgdimstylemanager.ui" line="1098"/>
         <source>Ignores any horizontal justification settings and places the text at the position you specify at the Dimension Line Location prompt. (DIMUPT system variable)</source>
-        <translation>Ignoriert alle horizontalen Rechtfertigungseinstellungen und legt den Text an die Position, die Sie an der Eingabeaufforderung der Dimension Line Location angeben. (DIMUPT Systemvariable)</translation>
+        <translation>Ignoriert alle horizontalen Rechtfertigungseinstellungen und legt den Text an die Position, die Sie an der Eingabeaufforderung der Bemaßung Line Location angeben. (DIMUPT Systemvariable)</translation>
     </message>
     <message>
         <location filename="../src/ui/dialogs/settings/dimstyles/dimstyle_manager/lc_dlgdimstylemanager.ui" line="1101"/>
@@ -9745,7 +9745,7 @@ Sind Sie sicher, dass Sie Änderungen verwerfen werden?</translation>
     <message>
         <location filename="../src/ui/dialogs/settings/dimstyles/dimstyle_manager/lc_dlgdimstylemanager.ui" line="1108"/>
         <source>Draws dimension lines between the measured points even when the arrowheads are placed outside the measured points. (DIMTOFL system variable)</source>
-        <translation>Zeichnet Dimensionslinien zwischen den gemessenen Punkten auch dann, wenn die Pfeilspitzen außerhalb der gemessenen Punkte platziert werden. (DIMTOFL Systemvariable)</translation>
+        <translation>Zeichnet Maßlinien zwischen den gemessenen Punkten auch dann, wenn die Pfeilspitzen außerhalb der gemessenen Punkte platziert werden. (DIMTOFL Systemvariable)</translation>
     </message>
     <message>
         <location filename="../src/ui/dialogs/settings/dimstyles/dimstyle_manager/lc_dlgdimstylemanager.ui" line="1111"/>
@@ -9755,13 +9755,13 @@ Sind Sie sicher, dass Sie Änderungen verwerfen werden?</translation>
     <message>
         <location filename="../src/ui/dialogs/settings/dimstyles/dimstyle_manager/lc_dlgdimstylemanager.ui" line="1121"/>
         <source>Scale</source>
-        <translation>Skala</translation>
+        <translation>Maßstab</translation>
     </message>
     <message>
         <location filename="../src/ui/dialogs/settings/dimstyles/dimstyle_manager/lc_dlgdimstylemanager.ui" line="1127"/>
         <location filename="../src/ui/dialogs/settings/dimstyles/dimstyle_manager/lc_dlgdimstylemanager.ui" line="1137"/>
         <source>Sets a scale for all dimension style settings that specify size, distance, or spacing, including text and arrowhead sizes. This scale does not change dimension measurement values. (DIMSCALE system variable)</source>
-        <translation>Setzt eine Skala für alle Dimensions-Stil-Einstellungen, die Größe, Distanz oder Abstand, einschließlich Text- und Pfeilkopfgrößen. Diese Skala ändert keine Maßmesswerte. (DIMSCALE Systemvariable)</translation>
+        <translation>Setzt eine Skala für alle Bemaßungs-Stil-Einstellungen, die Größe, Distanz oder Abstand, einschließlich Text- und Pfeilkopfgrößen. Diese Skala ändert keine Maßmesswerte. (DIMSCALE Systemvariable)</translation>
     </message>
     <message>
         <location filename="../src/ui/dialogs/settings/dimstyles/dimstyle_manager/lc_dlgdimstylemanager.ui" line="1130"/>
@@ -9781,7 +9781,7 @@ Sind Sie sicher, dass Sie Änderungen verwerfen werden?</translation>
     <message>
         <location filename="../src/ui/dialogs/settings/dimstyles/dimstyle_manager/lc_dlgdimstylemanager.ui" line="1175"/>
         <source>If selected, moves the dimension line whenever dimension text is moved. (DIMTMOVE system variable)</source>
-        <translation>Wenn ausgewählt, bewegt die Dimensionszeile, wenn der Dimensionstext bewegt wird. (DIMTMOVE Systemvariable)</translation>
+        <translation>Wenn ausgewählt, bewegt die Maßlinie, wenn der Bemaßungstext bewegt wird. (DIMTMOVE Systemvariable)</translation>
     </message>
     <message>
         <location filename="../src/ui/dialogs/settings/dimstyles/dimstyle_manager/lc_dlgdimstylemanager.ui" line="1178"/>
@@ -9791,12 +9791,12 @@ Sind Sie sicher, dass Sie Änderungen verwerfen werden?</translation>
     <message>
         <location filename="../src/ui/dialogs/settings/dimstyles/dimstyle_manager/lc_dlgdimstylemanager.ui" line="1185"/>
         <source>If selected, dimension lines are not moved when text is moved. If text is moved away from the dimension line, a leader line is created connecting the text to the dimension line. The leader line is omitted when text is too close to the dimension line. (DIMTMOVE system variable)</source>
-        <translation>Wenn ausgewählt, werden Dimensionslinien nicht bewegt, wenn Text bewegt wird. Wenn Text von der Dimensionszeile wegbewegt wird, wird eine Leaderzeile erstellt, die den Text mit der Dimensionszeile verbindet. Die Leitlinie entfällt, wenn Text zu nah an der Dimensionszeile ist. (DIMTMOVE Systemvariable)</translation>
+        <translation>Wenn ausgewählt, werden Maßlinien nicht bewegt, wenn Text bewegt wird. Wenn Text von der Maßlinie wegbewegt wird, wird eine Leaderzeile erstellt, die den Text mit der Maßlinie verbindet. Die Leitlinie entfällt, wenn Text zu nah an der Maßlinie ist. (DIMTMOVE Systemvariable)</translation>
     </message>
     <message>
         <location filename="../src/ui/dialogs/settings/dimstyles/dimstyle_manager/lc_dlgdimstylemanager.ui" line="1188"/>
         <source>Over dimension line, with leader</source>
-        <translation>Über Dimensionslinie, mit Anführer</translation>
+        <translation>Über der Maßlinie, mit Führungslinie</translation>
     </message>
     <message>
         <location filename="../src/ui/dialogs/settings/dimstyles/dimstyle_manager/lc_dlgdimstylemanager.ui" line="1195"/>
@@ -9806,12 +9806,12 @@ Sind Sie sicher, dass Sie Änderungen verwerfen werden?</translation>
     <message>
         <location filename="../src/ui/dialogs/settings/dimstyles/dimstyle_manager/lc_dlgdimstylemanager.ui" line="1202"/>
         <source>If selected, dimension lines are not moved when text is moved. Text that is moved away from the dimension line is not connected to the dimension line with a leader. (DIMTMOVE system variable)</source>
-        <translation>Wenn ausgewählt, werden Dimensionslinien nicht bewegt, wenn Text bewegt wird. Text, der von der Dimensionslinie wegbewegt wird, ist nicht mit einem Anführer an die Dimensionslinie angeschlossen. (DIMTMOVE Systemvariable)</translation>
+        <translation>Wenn ausgewählt, werden Maßlinien nicht bewegt, wenn Text bewegt wird. Text, der von der Maßlinie wegbewegt wird, ist nicht mit einer Führungslinie an die Maßlinie angeschlossen. (DIMTMOVE Systemvariable)</translation>
     </message>
     <message>
         <location filename="../src/ui/dialogs/settings/dimstyles/dimstyle_manager/lc_dlgdimstylemanager.ui" line="1205"/>
         <source>Over dimension line, without leader</source>
-        <translation>Über Dimensionslinie, ohne Anführer</translation>
+        <translation>Über der Maßlinie, ohne Führungslinie</translation>
     </message>
     <message>
         <location filename="../src/ui/dialogs/settings/dimstyles/dimstyle_manager/lc_dlgdimstylemanager.ui" line="1234"/>
@@ -9918,7 +9918,7 @@ Sind Sie sicher, dass Sie Änderungen verwerfen werden?</translation>
         <location filename="../src/ui/dialogs/settings/dimstyles/dimstyle_manager/lc_dlgdimstylemanager.ui" line="2019"/>
         <location filename="../src/ui/dialogs/settings/dimstyles/dimstyle_manager/lc_dlgdimstylemanager.ui" line="2243"/>
         <source>Leading</source>
-        <translation>Blei</translation>
+        <translation>Führende Nullen</translation>
     </message>
     <message>
         <location filename="../src/ui/dialogs/settings/dimstyles/dimstyle_manager/lc_dlgdimstylemanager.ui" line="1362"/>
@@ -9932,7 +9932,7 @@ Sind Sie sicher, dass Sie Änderungen verwerfen werden?</translation>
         <location filename="../src/ui/dialogs/settings/dimstyles/dimstyle_manager/lc_dlgdimstylemanager.ui" line="2029"/>
         <location filename="../src/ui/dialogs/settings/dimstyles/dimstyle_manager/lc_dlgdimstylemanager.ui" line="2253"/>
         <source>Trailing</source>
-        <translation>Trailing</translation>
+        <translation>Nachgestellte Nullen</translation>
     </message>
     <message>
         <location filename="../src/ui/dialogs/settings/dimstyles/dimstyle_manager/lc_dlgdimstylemanager.ui" line="1375"/>
@@ -9970,12 +9970,12 @@ Sind Sie sicher, dass Sie Änderungen verwerfen werden?</translation>
     <message>
         <location filename="../src/ui/dialogs/settings/dimstyles/dimstyle_manager/lc_dlgdimstylemanager.ui" line="1450"/>
         <source>Sets a scale factor for linear dimension measurements. It is recommended that you do not change this value from the default value of 1.00. (DIMLFAC system variable)</source>
-        <translation>Setzt einen Skalenfaktor für lineare Dimensionsmessungen. Es wird empfohlen, diesen Wert nicht aus dem Standardwert von 1,00 zu ändern. (DIMLFAC Systemvariable)</translation>
+        <translation>Setzt einen Skalenfaktor für lineare Bemaßungsmessungen. Es wird empfohlen, diesen Wert nicht aus dem Standardwert von 1,00 zu ändern. (DIMLFAC Systemvariable)</translation>
     </message>
     <message>
         <location filename="../src/ui/dialogs/settings/dimstyles/dimstyle_manager/lc_dlgdimstylemanager.ui" line="1460"/>
         <source>Applies the measurement scale factor only to dimensions created in layout viewports. </source>
-        <translation>Gilt nur für Dimensionen, die in Layout-Viewports erstellt wurden.</translation>
+        <translation>Gilt nur für Bemaßungen, die in Layout-Viewports erstellt wurden.</translation>
     </message>
     <message>
         <location filename="../src/ui/dialogs/settings/dimstyles/dimstyle_manager/lc_dlgdimstylemanager.ui" line="1463"/>
@@ -10000,12 +10000,12 @@ Sind Sie sicher, dass Sie Änderungen verwerfen werden?</translation>
     <message>
         <location filename="../src/ui/dialogs/settings/dimstyles/dimstyle_manager/lc_dlgdimstylemanager.ui" line="1500"/>
         <source>Includes a suffix that you specify in the dimension text. (DIMPOST system variable)</source>
-        <translation>Enthält einen Suffix, den Sie im Dimensionstext angeben. (DIMPOST Systemvariable)</translation>
+        <translation>Enthält einen Suffix, den Sie im Bemaßungstext angeben. (DIMPOST Systemvariable)</translation>
     </message>
     <message>
         <location filename="../src/ui/dialogs/settings/dimstyles/dimstyle_manager/lc_dlgdimstylemanager.ui" line="1507"/>
         <source>Sets the current units format for all dimension types except Angular. (DIMLUNIT system variable)</source>
-        <translation>Setzt das aktuelle Einheitenformat für alle Dimensionstypen außer Angular. (DIMLUNIT Systemvariable)</translation>
+        <translation>Setzt das aktuelle Einheitenformat für alle Bemaßungstypen außer Angular. (DIMLUNIT Systemvariable)</translation>
     </message>
     <message>
         <location filename="../src/ui/dialogs/settings/dimstyles/dimstyle_manager/lc_dlgdimstylemanager.ui" line="1514"/>
@@ -10031,17 +10031,17 @@ Sind Sie sicher, dass Sie Änderungen verwerfen werden?</translation>
     <message>
         <location filename="../src/ui/dialogs/settings/dimstyles/dimstyle_manager/lc_dlgdimstylemanager.ui" line="1538"/>
         <source>Sets nearest rounding value for dimension measurements for all dimension types except Angular. (DIMRND system variable)</source>
-        <translation>Setzt den nächsten Rundungswert für Maßmessungen für alle Dimensionstypen außer Angular. (DIMRND Systemvariable)</translation>
+        <translation>Setzt den nächsten Rundungswert für Maßmessungen für alle Bemaßungstypen außer Angular. (DIMRND Systemvariable)</translation>
     </message>
     <message>
         <location filename="../src/ui/dialogs/settings/dimstyles/dimstyle_manager/lc_dlgdimstylemanager.ui" line="1548"/>
         <source>Displays and sets the number of decimal places in the dimension text. (DIMDEC system variable)</source>
-        <translation>Zeigt und legt die Anzahl der Dezimalstellen im Dimensionstext an. (DIMDEC Systemvariable)</translation>
+        <translation>Zeigt und legt die Anzahl der Dezimalstellen im Bemaßungstext an. (DIMDEC Systemvariable)</translation>
     </message>
     <message>
         <location filename="../src/ui/dialogs/settings/dimstyles/dimstyle_manager/lc_dlgdimstylemanager.ui" line="1561"/>
         <source>Includes a prefix that you specify in the dimension text. (DIMPOST system variable)</source>
-        <translation>Enthält ein Präfix, das Sie im Dimensionstext festlegen. (DIMPOST Systemvariable)</translation>
+        <translation>Enthält ein Präfix, das Sie im Bemaßungstext festlegen. (DIMPOST Systemvariable)</translation>
     </message>
     <message>
         <location filename="../src/ui/dialogs/settings/dimstyles/dimstyle_manager/lc_dlgdimstylemanager.ui" line="1575"/>
@@ -10091,7 +10091,7 @@ Sind Sie sicher, dass Sie Änderungen verwerfen werden?</translation>
     <message>
         <location filename="../src/ui/dialogs/settings/dimstyles/dimstyle_manager/lc_dlgdimstylemanager.ui" line="1637"/>
         <source>Suppresses the feet portion of a feet-and-inches dimension when the distance is less than one foot.  (DIMZIN system variable)</source>
-        <translation>Unterdrückt den Fußabschnitt einer Fuss-und-Zoll-Dimension, wenn der Abstand kleiner als ein Fuß ist. (DIMZIN Systemvariable)</translation>
+        <translation>Unterdrückt den Fußabschnitt einer Fuss-und-Zoll-Bemaßung, wenn der Abstand kleiner als ein Fuß ist. (DIMZIN Systemvariable)</translation>
     </message>
     <message>
         <location filename="../src/ui/dialogs/settings/dimstyles/dimstyle_manager/lc_dlgdimstylemanager.ui" line="1640"/>
@@ -10115,37 +10115,37 @@ Sind Sie sicher, dass Sie Änderungen verwerfen werden?</translation>
     <message>
         <location filename="../src/ui/dialogs/settings/dimstyles/dimstyle_manager/lc_dlgdimstylemanager.ui" line="1664"/>
         <source>Sets the number of sub units to a unit. It is used to calculate the dimension distance in a sub unit when the distance is less than one unit. </source>
-        <translation>Stellt die Anzahl der Teileinheiten auf eine Einheit. Es wird verwendet, um den Dimensionsabstand in einer Teileinheit zu berechnen, wenn der Abstand kleiner als eine Einheit ist.</translation>
+        <translation>Stellt die Anzahl der Teileinheiten auf eine Einheit. Es wird verwendet, um den Bemaßungsabstand in einer Teileinheit zu berechnen, wenn der Abstand kleiner als eine Einheit ist.</translation>
     </message>
     <message>
         <location filename="../src/ui/dialogs/settings/dimstyles/dimstyle_manager/lc_dlgdimstylemanager.ui" line="1680"/>
         <source>Includes a suffix to the dimension value sub unit. You can enter text or use control codes to display special symbols.</source>
-        <translation>Enthält einen Suffix zur Dimensionswert-Teileinheit. Sie können Text eingeben oder Steuercodes verwenden, um spezielle Symbole anzuzeigen.</translation>
+        <translation>Enthält einen Suffix zur Bemaßungswert-Teileinheit. Sie können Text eingeben oder Steuercodes verwenden, um spezielle Symbole anzuzeigen.</translation>
     </message>
     <message>
         <location filename="../src/ui/dialogs/settings/dimstyles/dimstyle_manager/lc_dlgdimstylemanager.ui" line="1707"/>
         <source>Alternate Units</source>
-        <translation>Wechseleinheiten</translation>
+        <translation>Alternativeinheiten</translation>
     </message>
     <message>
         <location filename="../src/ui/dialogs/settings/dimstyles/dimstyle_manager/lc_dlgdimstylemanager.ui" line="1726"/>
         <source>Adds alternate measurement units to dimension text. Sets the DIMALT system variable to 1.</source>
-        <translation>Fügt alternative Messeinheiten zu Dimension Text hinzu. Stellt die DIMALT Systemvariable auf 1.</translation>
+        <translation>Fügt alternative Messeinheiten zu Bemaßungstext hinzu. Stellt die DIMALT Systemvariable auf 1.</translation>
     </message>
     <message>
         <location filename="../src/ui/dialogs/settings/dimstyles/dimstyle_manager/lc_dlgdimstylemanager.ui" line="1729"/>
         <source>Display alternate units</source>
-        <translation>Wechseleinheiten anzeigen</translation>
+        <translation>Alternativeinheiten anzeigen</translation>
     </message>
     <message>
         <location filename="../src/ui/dialogs/settings/dimstyles/dimstyle_manager/lc_dlgdimstylemanager.ui" line="1742"/>
         <source>Alternate units</source>
-        <translation>Wechseleinheiten</translation>
+        <translation>Alternativeinheiten</translation>
     </message>
     <message>
         <location filename="../src/ui/dialogs/settings/dimstyles/dimstyle_manager/lc_dlgdimstylemanager.ui" line="1762"/>
         <source>Specifies the multiplier used as the conversion factor between primary and alternate units.For example, to convert inches to millimeters, enter 25.4. The value has no effect on angular dimensions, and it is not applied to the rounding value or the plus or minus tolerance values. (DIMALTF system variable)</source>
-        <translation>Gibt den Multiplizierer an, der als Umrechnungsfaktor zwischen Primär- und Wechseleinheiten verwendet wird. Zum Beispiel, um Inches in Millimeter umzuwandeln, geben Sie 25.4. Der Wert wirkt sich nicht auf Winkelabmessungen aus und wird nicht auf den Rundungswert oder die Plus- oder Minus-Toleranzwerte angewendet. (DIMALTF Systemvariable)</translation>
+        <translation>Gibt den Multiplizierer an, der als Umrechnungsfaktor zwischen Primär- und Alternativeinheiten verwendet wird. Zum Beispiel, um Inches in Millimeter umzuwandeln, geben Sie 25.4. Der Wert wirkt sich nicht auf Winkelabmessungen aus und wird nicht auf den Rundungswert oder die Plus- oder Minus-Toleranzwerte angewendet. (DIMALTF Systemvariable)</translation>
     </message>
     <message>
         <location filename="../src/ui/dialogs/settings/dimstyles/dimstyle_manager/lc_dlgdimstylemanager.ui" line="1772"/>
@@ -10155,12 +10155,12 @@ Sind Sie sicher, dass Sie Änderungen verwerfen werden?</translation>
     <message>
         <location filename="../src/ui/dialogs/settings/dimstyles/dimstyle_manager/lc_dlgdimstylemanager.ui" line="1779"/>
         <source>Sets rounding rules for alternate units for all dimension types except Angular. If you enter a value of 0.25, all alternate measurements are rounded to the nearest 0.25 unit. If you enter a value of 1.0, all dimension measurements are rounded to the nearest integer. The number of digits displayed after the decimal point depends on the Precision setting. (DIMALTRND system variable)</source>
-        <translation>Setzt Rundungsregeln für Wechseleinheiten für alle Dimensionstypen außer Angular. Wenn Sie einen Wert von 0,25 eingeben, werden alle alternativen Messungen auf die nächste 0,25 Einheit gerundet. Wenn Sie einen Wert von 1,0 eingeben, werden alle Dimensionsmessungen auf die nächste ganze Zahl gerundet. Die Anzahl der nach dem Dezimalpunkt angezeigten Ziffern hängt von der Präzisionseinstellung ab. (DIMALTRND Systemvariable)</translation>
+        <translation>Setzt Rundungsregeln für Alternativeinheiten für alle Bemaßungstypen außer Angular. Wenn Sie einen Wert von 0,25 eingeben, werden alle alternativen Messungen auf die nächste 0,25 Einheit gerundet. Wenn Sie einen Wert von 1,0 eingeben, werden alle Bemaßungsmessungen auf die nächste ganze Zahl gerundet. Die Anzahl der nach dem Dezimalpunkt angezeigten Ziffern hängt von der Präzisionseinstellung ab. (DIMALTRND Systemvariable)</translation>
     </message>
     <message>
         <location filename="../src/ui/dialogs/settings/dimstyles/dimstyle_manager/lc_dlgdimstylemanager.ui" line="1789"/>
         <source>Sets the unit format for alternate units. (DIMALTU system variable)</source>
-        <translation>Stellt das Einheitsformat für Wechseleinheiten fest. (DIMALTU Systemvariable)</translation>
+        <translation>Stellt das Einheitsformat für Alternativeinheiten fest. (DIMALTU Systemvariable)</translation>
     </message>
     <message>
         <location filename="../src/ui/dialogs/settings/dimstyles/dimstyle_manager/lc_dlgdimstylemanager.ui" line="1796"/>
@@ -10170,7 +10170,7 @@ Sind Sie sicher, dass Sie Änderungen verwerfen werden?</translation>
     <message>
         <location filename="../src/ui/dialogs/settings/dimstyles/dimstyle_manager/lc_dlgdimstylemanager.ui" line="1802"/>
         <source>Places alternate units after the primary units in dimension text.</source>
-        <translation>Stellt alternative Einheiten nach den Primäreinheiten in Dimension Text.</translation>
+        <translation>Stellt alternative Einheiten nach den Primäreinheiten in Bemaßungstext.</translation>
     </message>
     <message>
         <location filename="../src/ui/dialogs/settings/dimstyles/dimstyle_manager/lc_dlgdimstylemanager.ui" line="1805"/>
@@ -10180,7 +10180,7 @@ Sind Sie sicher, dass Sie Änderungen verwerfen werden?</translation>
     <message>
         <location filename="../src/ui/dialogs/settings/dimstyles/dimstyle_manager/lc_dlgdimstylemanager.ui" line="1812"/>
         <source>Places alternate units below the primary units in dimension text.</source>
-        <translation>Stellt abwechselnd Einheiten unterhalb der Primäreinheiten in Dimension Text.</translation>
+        <translation>Stellt abwechselnd Einheiten unterhalb der Primäreinheiten in Bemaßungstext.</translation>
     </message>
     <message>
         <location filename="../src/ui/dialogs/settings/dimstyles/dimstyle_manager/lc_dlgdimstylemanager.ui" line="1815"/>
@@ -10190,7 +10190,7 @@ Sind Sie sicher, dass Sie Änderungen verwerfen werden?</translation>
     <message>
         <location filename="../src/ui/dialogs/settings/dimstyles/dimstyle_manager/lc_dlgdimstylemanager.ui" line="1831"/>
         <source>Includes a prefix in the alternate dimension text. You can enter text or use control codes to display special symbols. For example, entering the control code %%c displays the diameter symbol. (DIMAPOST system variable)</source>
-        <translation>Enthält ein Präfix im alternativen Dimensionstext. Sie können Text eingeben oder Steuercodes verwenden, um spezielle Symbole anzuzeigen. Beispielsweise zeigt die Eingabe des Steuercodes %%c das Durchmessersymbol an. (DIMAPOST Systemvariable)</translation>
+        <translation>Enthält ein Präfix im alternativen Bemaßungstext. Sie können Text eingeben oder Steuercodes verwenden, um spezielle Symbole anzuzeigen. Beispielsweise zeigt die Eingabe des Steuercodes %%c das Durchmessersymbol an. (DIMAPOST Systemvariable)</translation>
     </message>
     <message>
         <location filename="../src/ui/dialogs/settings/dimstyles/dimstyle_manager/lc_dlgdimstylemanager.ui" line="1845"/>
@@ -10210,22 +10210,22 @@ Sind Sie sicher, dass Sie Änderungen verwerfen werden?</translation>
     <message>
         <location filename="../src/ui/dialogs/settings/dimstyles/dimstyle_manager/lc_dlgdimstylemanager.ui" line="1915"/>
         <source>Suppresses the feet portion of a feet-and-inches dimension when the distance is less than 1 foot. For example, 0&apos;-6 1/2&quot; becomes 6 1/2&quot; (DIMALTZ system variable)</source>
-        <translation>Überdrückt den Fußabschnitt einer Fuss-und-Zoll-Dimension, wenn der Abstand kleiner als 1 Fuß ist. Zum Beispiel wird 0&apos;-6 1/2&quot; 6 1/2&quot; (DIMALTZ Systemvariable)</translation>
+        <translation>Überdrückt den Fußabschnitt einer Fuss-und-Zoll-Bemaßung, wenn der Abstand kleiner als 1 Fuß ist. Zum Beispiel wird 0&apos;-6 1/2&quot; 6 1/2&quot; (DIMALTZ Systemvariable)</translation>
     </message>
     <message>
         <location filename="../src/ui/dialogs/settings/dimstyles/dimstyle_manager/lc_dlgdimstylemanager.ui" line="1925"/>
         <source>Suppresses the inches portion of a feet-and-inches dimension when the distance is an integral number of feet. For example, 1&apos;-0&quot; becomes 1&apos;. (DIMALTZ system variable)</source>
-        <translation>Überdrückt den Zollabschnitt einer Fuss-und-Zoll-Dimension, wenn der Abstand eine integrale Anzahl von Füßen ist. Zum Beispiel wird 1&apos;-0&quot; 1&apos;. (DIMALTZ Systemvariable)</translation>
+        <translation>Überdrückt den Zollabschnitt einer Fuss-und-Zoll-Bemaßung, wenn der Abstand eine integrale Anzahl von Füßen ist. Zum Beispiel wird 1&apos;-0&quot; 1&apos;. (DIMALTZ Systemvariable)</translation>
     </message>
     <message>
         <location filename="../src/ui/dialogs/settings/dimstyles/dimstyle_manager/lc_dlgdimstylemanager.ui" line="1938"/>
         <source>Sets the number of decimal places for alternate units. (DIMALTD system variable)</source>
-        <translation>Stellt die Anzahl der Dezimalstellen für Wechseleinheiten fest. (DIMALTD Systemvariable)</translation>
+        <translation>Stellt die Anzahl der Dezimalstellen für Alternativeinheiten fest. (DIMALTD Systemvariable)</translation>
     </message>
     <message>
         <location filename="../src/ui/dialogs/settings/dimstyles/dimstyle_manager/lc_dlgdimstylemanager.ui" line="1958"/>
         <source>Includes a suffix in the alternate dimension text. You can enter text or use control codes to display special symbols. For example, entering the text cm results in dimension text similar to that shown in the illustration. When you enter a suffix, it overrides any default suffixes. (DIMAPOST system variable)</source>
-        <translation>Enthält einen Suffix im alternativen Dimensionstext. Sie können Text eingeben oder Steuercodes verwenden, um spezielle Symbole anzuzeigen. So ergibt beispielsweise die Eingabe der Text cm einen Dimensionstext ähnlich dem in der Abbildung dargestellten. Wenn Sie einen Suffix eingeben, überträgt es alle Standard-Suffixes. (DIMAPOST Systemvariable)</translation>
+        <translation>Enthält einen Suffix im alternativen Bemaßungstext. Sie können Text eingeben oder Steuercodes verwenden, um spezielle Symbole anzuzeigen. So ergibt beispielsweise die Eingabe der Text cm einen Bemaßungstext ähnlich dem in der Abbildung dargestellten. Wenn Sie einen Suffix eingeben, überträgt es alle Standard-Suffixes. (DIMAPOST Systemvariable)</translation>
     </message>
     <message>
         <location filename="../src/ui/dialogs/settings/dimstyles/dimstyle_manager/lc_dlgdimstylemanager.ui" line="1982"/>
@@ -10280,7 +10280,7 @@ Sind Sie sicher, dass Sie Änderungen verwerfen werden?</translation>
     <message>
         <location filename="../src/ui/dialogs/settings/dimstyles/dimstyle_manager/lc_dlgdimstylemanager.ui" line="2083"/>
         <source>Basic</source>
-        <translation>Grund</translation>
+        <translation>Basis</translation>
     </message>
     <message>
         <location filename="../src/ui/dialogs/settings/dimstyles/dimstyle_manager/lc_dlgdimstylemanager.ui" line="2091"/>
@@ -10300,7 +10300,7 @@ Sind Sie sicher, dass Sie Änderungen verwerfen werden?</translation>
     <message>
         <location filename="../src/ui/dialogs/settings/dimstyles/dimstyle_manager/lc_dlgdimstylemanager.ui" line="2105"/>
         <source>Bottom</source>
-        <translation>Boden</translation>
+        <translation>Unten</translation>
     </message>
     <message>
         <location filename="../src/ui/dialogs/settings/dimstyles/dimstyle_manager/lc_dlgdimstylemanager.ui" line="2113"/>
@@ -10370,7 +10370,7 @@ Sind Sie sicher, dass Sie Änderungen verwerfen werden?</translation>
     <message>
         <location filename="../src/ui/dialogs/settings/dimstyles/dimstyle_manager/lc_dlgdimstylemanager.ui" line="2214"/>
         <source>Alternate Unit Tolerance</source>
-        <translation>Wechseln der Einheit Toleranz</translation>
+        <translation>Toleranz der Alternativeinheiten</translation>
     </message>
     <message>
         <location filename="../src/ui/dialogs/settings/dimstyles/dimstyle_manager/lc_dlgdimstylemanager.ui" line="2227"/>
@@ -10415,7 +10415,7 @@ Sind Sie sicher, dass Sie Änderungen verwerfen werden?</translation>
     <message>
         <location filename="../src/ui/dialogs/entity/lc_dlg_dimension.ui" line="14"/>
         <source>Dimension</source>
-        <translation>Abmessungen</translation>
+        <translation>Bemaßung</translation>
     </message>
     <message>
         <location filename="../src/ui/dialogs/entity/lc_dlg_dimension.ui" line="175"/>
@@ -10445,17 +10445,17 @@ Sind Sie sicher, dass Sie Änderungen verwerfen werden?</translation>
     <message>
         <location filename="../src/ui/dialogs/entity/lc_dlg_dimension.ui" line="260"/>
         <source>Apply style to dimension</source>
-        <translation>Bewerben Stil zu Dimension</translation>
+        <translation>Stil auf Bemaßung anwenden</translation>
     </message>
     <message>
         <location filename="../src/ui/dialogs/entity/lc_dlg_dimension.ui" line="274"/>
         <source>Select dimension style</source>
-        <translation>Dimensionsstil auswählen</translation>
+        <translation>Bemaßungsstil auswählen</translation>
     </message>
     <message>
         <location filename="../src/ui/dialogs/entity/lc_dlg_dimension.ui" line="301"/>
         <source>Override entity&apos;s style</source>
-        <translation>Stil der übergeordneten Einheit</translation>
+        <translation>Stil des Objekts überschreiben</translation>
     </message>
     <message>
         <location filename="../src/ui/dialogs/entity/lc_dlg_dimension.ui" line="318"/>
@@ -10475,17 +10475,17 @@ Sind Sie sicher, dass Sie Änderungen verwerfen werden?</translation>
     <message>
         <location filename="../src/ui/dialogs/entity/lc_dlg_dimension.ui" line="360"/>
         <source>Set style as active one. Active style is applied to newly created dimensions.</source>
-        <translation>Setzen Sie Stil als aktiv. Aktiver Stil wird auf neu erstellte Dimensionen angewendet.</translation>
+        <translation>Setzen Sie Stil als aktiv. Aktiver Stil wird auf neu erstellte Bemaßungen angewendet.</translation>
     </message>
     <message>
         <location filename="../src/ui/dialogs/entity/lc_dlg_dimension.ui" line="374"/>
         <source>Export</source>
-        <translation>Ausfuhr</translation>
+        <translation>Exportieren</translation>
     </message>
     <message>
         <location filename="../src/ui/dialogs/entity/lc_dlg_dimension.ui" line="388"/>
         <source>Import</source>
-        <translation>Einfuhr</translation>
+        <translation>Importieren</translation>
     </message>
     <message>
         <location filename="../src/ui/dialogs/entity/lc_dlg_dimension.ui" line="404"/>
@@ -10507,7 +10507,7 @@ Sind Sie sicher, dass Sie Änderungen verwerfen werden?</translation>
     <message>
         <location filename="../src/ui/dialogs/entity/lc_dlg_dimension.ui" line="432"/>
         <source>Active style that is applied when new dimension is created.</source>
-        <translation>Aktiver Stil, der angewendet wird, wenn neue Dimension erstellt wird.</translation>
+        <translation>Aktiver Stil, der angewendet wird, wenn neue Bemaßung erstellt wird.</translation>
     </message>
     <message>
         <location filename="../src/ui/dialogs/entity/lc_dlg_dimension.ui" line="445"/>
@@ -10517,7 +10517,7 @@ Sind Sie sicher, dass Sie Änderungen verwerfen werden?</translation>
     <message>
         <location filename="../src/ui/dialogs/entity/lc_dlg_dimension.ui" line="457"/>
         <source>Indicates whether style is overriden for specific entity (and so is unique for it).</source>
-        <translation>Gibt an, ob Stil für bestimmte Einheit übergeordnet ist (und so ist einzigartig für sie).</translation>
+        <translation>Gibt an, ob der Stil für dieses Objekt überschrieben ist (und damit nur für dieses gilt).</translation>
     </message>
     <message>
         <location filename="../src/ui/dialogs/entity/lc_dlg_dimension.ui" line="499"/>
@@ -10547,7 +10547,7 @@ Sind Sie sicher, dass Sie Änderungen verwerfen werden?</translation>
     <message>
         <location filename="../src/ui/dialogs/entity/lc_dlg_dimension.ui" line="415"/>
         <source>Name of style for this dimension entity</source>
-        <translation>Stilbezeichnung für diese Dimension</translation>
+        <translation>Stilbezeichnung für diese Bemaßung</translation>
     </message>
     <message>
         <location filename="../src/ui/dialogs/entity/lc_dlg_dimension.ui" line="470"/>
@@ -10573,12 +10573,12 @@ Sind Sie sicher, dass Sie Änderungen verwerfen werden?</translation>
     <message>
         <location filename="../src/ui/dialogs/entity/lc_dlg_dimension.ui" line="145"/>
         <source>Rotation angle of dimension</source>
-        <translation>Drehwinkel der Dimension</translation>
+        <translation>Drehwinkel der Bemaßung</translation>
     </message>
     <message>
         <location filename="../src/ui/dialogs/entity/lc_dlg_dimension.ui" line="66"/>
         <source>Ordinate</source>
-        <translation>Orinat</translation>
+        <translation>Ordinate</translation>
     </message>
     <message>
         <location filename="../src/ui/dialogs/entity/lc_dlg_dimension.ui" line="76"/>
@@ -10593,17 +10593,17 @@ Sind Sie sicher, dass Sie Änderungen verwerfen werden?</translation>
     <message>
         <location filename="../src/ui/dialogs/entity/lc_dlg_dimension.cpp" line="139"/>
         <source>Ordinate Dimension</source>
-        <translation>Orginat Dimension</translation>
+        <translation>Ordinatenbemaßung</translation>
     </message>
     <message>
         <location filename="../src/ui/dialogs/entity/lc_dlg_dimension.cpp" line="152"/>
         <source>Linear Dimension</source>
-        <translation>Lineare Dimension</translation>
+        <translation>Lineare Bemaßung</translation>
     </message>
     <message>
         <location filename="../src/ui/dialogs/entity/lc_dlg_dimension.cpp" line="163"/>
         <source>Aligned Dimension</source>
-        <translation>Ausgeglichene Dimension</translation>
+        <translation>Ausgerichtete Bemaßung</translation>
     </message>
     <message>
         <location filename="../src/ui/dialogs/entity/lc_dlg_dimension.cpp" line="169"/>
@@ -10623,12 +10623,12 @@ Sind Sie sicher, dass Sie Änderungen verwerfen werden?</translation>
     <message>
         <location filename="../src/ui/dialogs/entity/lc_dlg_dimension.cpp" line="187"/>
         <source>Radial Dimension</source>
-        <translation>Radiale Dimension</translation>
+        <translation>Radiale Bemaßung</translation>
     </message>
     <message>
         <location filename="../src/ui/dialogs/entity/lc_dlg_dimension.cpp" line="210"/>
         <source>Pen</source>
-        <translation>Bleistift</translation>
+        <translation>Stift</translation>
     </message>
     <message>
         <location filename="../src/ui/dialogs/entity/lc_dlg_dimension.cpp" line="411"/>
@@ -10649,17 +10649,17 @@ Sind Sie sicher, dass Sie Änderungen verwerfen werden?</translation>
     <message>
         <location filename="../src/ui/dialogs/entity/lc_dlg_dimension.cpp" line="465"/>
         <source>New Dimension Style Override - </source>
-        <translation>Neue Dimension Style Override -</translation>
+        <translation>Neue Bemaßungsstil-Überschreibung - </translation>
     </message>
     <message>
         <location filename="../src/ui/dialogs/entity/lc_dlg_dimension.cpp" line="515"/>
         <source>Edit Dimension Style Override - </source>
-        <translation>Dimension Style Override bearbeiten -</translation>
+        <translation>Bemaßungsstil-Überschreibung bearbeiten - </translation>
     </message>
     <message>
         <location filename="../src/ui/dialogs/entity/lc_dlg_dimension.cpp" line="527"/>
         <source>View Dimension Style - </source>
-        <translation>Dimension Style ansehen -</translation>
+        <translation>Bemaßungsstil anzeigen - </translation>
     </message>
     <message>
         <location filename="../src/ui/dialogs/entity/lc_dlg_dimension.cpp" line="580"/>
@@ -10754,7 +10754,7 @@ Sind Sie sicher, dass Sie Änderungen verwerfen werden?</translation>
     <message>
         <location filename="../src/ui/dialogs/entity/lc_dlg_entityproperties.cpp" line="148"/>
         <source>Pen</source>
-        <translation>Bleistift</translation>
+        <translation>Stift</translation>
     </message>
     <message>
         <location filename="../src/ui/dialogs/entity/lc_dlg_entityproperties.cpp" line="175"/>
@@ -11071,7 +11071,7 @@ Sind Sie sicher, dass Sie Änderungen verwerfen werden?</translation>
     <message>
         <location filename="../src/ui/dialogs/creators/lc_dlg_menu_assigner.ui" line="189"/>
         <source>Event</source>
-        <translation>Veranstaltung</translation>
+        <translation>Ereignis</translation>
     </message>
     <message>
         <location filename="../src/ui/dialogs/creators/lc_dlg_menu_assigner.ui" line="195"/>
@@ -11131,7 +11131,7 @@ Sind Sie sicher, dass Sie Änderungen verwerfen werden?</translation>
     <message>
         <location filename="../src/ui/dialogs/creators/lc_dlg_menu_assigner.ui" line="99"/>
         <source>Right</source>
-        <translation>Richtig</translation>
+        <translation>Rechts</translation>
     </message>
     <message>
         <location filename="../src/ui/dialogs/creators/lc_dlg_menu_assigner.ui" line="106"/>
@@ -11146,7 +11146,7 @@ Sind Sie sicher, dass Sie Änderungen verwerfen werden?</translation>
     <message>
         <location filename="../src/ui/dialogs/creators/lc_dlg_menu_assigner.ui" line="120"/>
         <source>Task</source>
-        <translation>Aufgaben</translation>
+        <translation>Aufgabe</translation>
     </message>
     <message>
         <location filename="../src/ui/dialogs/creators/lc_dlg_menu_assigner.cpp" line="103"/>
@@ -11156,7 +11156,7 @@ Sind Sie sicher, dass Sie Änderungen verwerfen werden?</translation>
     <message>
         <location filename="../src/ui/dialogs/creators/lc_dlg_menu_assigner.cpp" line="107"/>
         <source>Either Absent or Any Entity</source>
-        <translation>Entweder Abwesenheit oder irgendeine Entität</translation>
+        <translation>Entweder kein oder ein beliebiges Objekt</translation>
     </message>
     <message>
         <location filename="../src/ui/dialogs/creators/lc_dlg_menu_assigner.cpp" line="108"/>
@@ -11186,12 +11186,12 @@ Sind Sie sicher, dass Sie Änderungen verwerfen werden?</translation>
     <message>
         <location filename="../src/ui/dialogs/creators/lc_dlg_menu_assigner.cpp" line="113"/>
         <source>Polyline</source>
-        <translation>Polylin</translation>
+        <translation>Polylinie</translation>
     </message>
     <message>
         <location filename="../src/ui/dialogs/creators/lc_dlg_menu_assigner.cpp" line="114"/>
         <source>Spline</source>
-        <translation>Splinte</translation>
+        <translation>Spline</translation>
     </message>
     <message>
         <location filename="../src/ui/dialogs/creators/lc_dlg_menu_assigner.cpp" line="115"/>
@@ -11221,12 +11221,12 @@ Sind Sie sicher, dass Sie Änderungen verwerfen werden?</translation>
     <message>
         <location filename="../src/ui/dialogs/creators/lc_dlg_menu_assigner.cpp" line="120"/>
         <source>Hatch</source>
-        <translation>Hass</translation>
+        <translation>Schraffur</translation>
     </message>
     <message>
         <location filename="../src/ui/dialogs/creators/lc_dlg_menu_assigner.cpp" line="121"/>
         <source>Insert</source>
-        <translation>Einsatz</translation>
+        <translation>Einfügen</translation>
     </message>
     <message>
         <location filename="../src/ui/dialogs/creators/lc_dlg_menu_assigner.cpp" line="122"/>
@@ -11349,7 +11349,7 @@ Sind Sie sicher, dass Sie Änderungen verwerfen werden?</translation>
     <message>
         <location filename="../src/ui/dock_widgets/views_list/lc_dlgnamedviewslistoptions.ui" line="78"/>
         <source>UCS Details column</source>
-        <translation>UCS Details Spalte</translation>
+        <translation>BKS Details Spalte</translation>
     </message>
     <message>
         <location filename="../src/ui/dock_widgets/views_list/lc_dlgnamedviewslistoptions.ui" line="88"/>
@@ -11374,7 +11374,7 @@ Sind Sie sicher, dass Sie Änderungen verwerfen werden?</translation>
     <message>
         <location filename="../src/ui/dock_widgets/views_list/lc_dlgnamedviewslistoptions.ui" line="55"/>
         <source>If checked, the column with view type icon will be shown.</source>
-        <translation>Wenn überprüft, wird die Spalte mit Ansichtstyp-Symbol angezeigt.</translation>
+        <translation>Wenn aktiviert, wird die Spalte mit Ansichtstyp-Symbol angezeigt.</translation>
     </message>
     <message>
         <location filename="../src/ui/dock_widgets/views_list/lc_dlgnamedviewslistoptions.ui" line="105"/>
@@ -11389,12 +11389,12 @@ Sind Sie sicher, dass Sie Änderungen verwerfen werden?</translation>
     <message>
         <location filename="../src/ui/dock_widgets/views_list/lc_dlgnamedviewslistoptions.ui" line="115"/>
         <source>If checked, the column with icon for type of coordinate system for the view will be shown.</source>
-        <translation>Wenn überprüft, wird die Spalte mit Symbol für die Art des Koordinatensystems für die Ansicht angezeigt.</translation>
+        <translation>Wenn aktiviert, wird die Spalte mit Symbol für die Art des Koordinatensystems für die Ansicht angezeigt.</translation>
     </message>
     <message>
         <location filename="../src/ui/dock_widgets/views_list/lc_dlgnamedviewslistoptions.ui" line="118"/>
         <source>UCS Type icon column</source>
-        <translation>UCS Typ Icon Spalte</translation>
+        <translation>BKS Typ Icon Spalte</translation>
     </message>
     <message>
         <location filename="../src/ui/dock_widgets/views_list/lc_dlgnamedviewslistoptions.ui" line="65"/>
@@ -11454,7 +11454,7 @@ Sind Sie sicher, dass Sie Änderungen verwerfen werden?</translation>
     <message>
         <location filename="../src/ui/dock_widgets/views_list/lc_dlgnamedviewslistoptions.ui" line="36"/>
         <source>If checked and during creation the view with entered name already exists, it will be updated by new position. Otherwise, unique name of new view will be required.</source>
-        <translation>Wenn es überprüft wird und während der Erstellung die Ansicht mit eingetragenem Namen bereits existiert, wird diese durch neue Position aktualisiert. Andernfalls wird ein einzigartiger Name der neuen Ansicht benötigt.</translation>
+        <translation>Wenn aktiviert und während der Erstellung die Ansicht mit eingetragenem Namen bereits existiert, wird diese durch neue Position aktualisiert. Andernfalls wird ein einzigartiger Name der neuen Ansicht benötigt.</translation>
     </message>
     <message>
         <location filename="../src/ui/dock_widgets/views_list/lc_dlgnamedviewslistoptions.ui" line="29"/>
@@ -11493,7 +11493,7 @@ Sind Sie sicher, dass Sie Änderungen verwerfen werden?</translation>
         <location filename="../src/ui/dialogs/settings/options_drawing/lc_dlgnewdimstyle.cpp" line="142"/>
         <location filename="../src/ui/dialogs/settings/options_drawing/lc_dlgnewdimstyle.cpp" line="146"/>
         <source>New Dimension Style</source>
-        <translation>Neue Dimension Stil</translation>
+        <translation>Neuer Bemaßungsstil</translation>
     </message>
     <message>
         <location filename="../src/ui/dialogs/settings/options_drawing/lc_dlgnewdimstyle.ui" line="20"/>
@@ -11548,7 +11548,7 @@ Sind Sie sicher, dass Sie Änderungen verwerfen werden?</translation>
     <message>
         <location filename="../src/ui/dialogs/settings/options_drawing/lc_dlgnewdimstyle.ui" line="105"/>
         <source>Existing dimension style which new style is based on</source>
-        <translation>Vorhandene Dimension Stil, der neue Stil basiert auf</translation>
+        <translation>Vorhandener Bemaßungsstil, auf dem der neue Stil basiert</translation>
     </message>
     <message>
         <location filename="../src/ui/dialogs/settings/options_drawing/lc_dlgnewdimstyle.ui" line="112"/>
@@ -11558,7 +11558,7 @@ Sind Sie sicher, dass Sie Änderungen verwerfen werden?</translation>
     <message>
         <location filename="../src/ui/dialogs/settings/options_drawing/lc_dlgnewdimstyle.ui" line="128"/>
         <source>Name of new dimension style</source>
-        <translation>Name des neuen Dimensions</translation>
+        <translation>Name des neuen Bemaßungsstils</translation>
     </message>
     <message>
         <location filename="../src/ui/dialogs/settings/options_drawing/lc_dlgnewdimstyle.cpp" line="142"/>
@@ -11568,7 +11568,7 @@ Sind Sie sicher, dass Sie Änderungen verwerfen werden?</translation>
     <message>
         <location filename="../src/ui/dialogs/settings/options_drawing/lc_dlgnewdimstyle.cpp" line="146"/>
         <source>Provided name of dimension style (%1) is not unique! Please enter another one.</source>
-        <translation>Vorgesehener Name des Dimensionsstils (%1) ist nicht einzigartig! Bitte geben Sie einen anderen ein.</translation>
+        <translation>Vorgesehener Name des Bemaßungsstils (%1) ist nicht einzigartig! Bitte geben Sie einen anderen ein.</translation>
     </message>
 </context>
 <context>
@@ -12194,7 +12194,7 @@ Sind Sie sicher, dass Sie Änderungen verwerfen werden?</translation>
     <message>
         <location filename="../src/ui/dialogs/entity/lc_dlg_tolerance.ui" line="117"/>
         <source>Composite</source>
-        <translation>Verbundwerkstoffe</translation>
+        <translation>Zusammengesetzt</translation>
     </message>
     <message>
         <location filename="../src/ui/dialogs/entity/lc_dlg_tolerance.ui" line="127"/>
@@ -12225,7 +12225,7 @@ Sind Sie sicher, dass Sie Änderungen verwerfen werden?</translation>
     <message>
         <location filename="../src/ui/dialogs/entity/lc_dlg_tolerance.cpp" line="76"/>
         <source>Pen</source>
-        <translation>Bleistift</translation>
+        <translation>Stift</translation>
     </message>
 </context>
 <context>
@@ -12233,7 +12233,7 @@ Sind Sie sicher, dass Sie Änderungen verwerfen werden?</translation>
     <message>
         <location filename="../src/ui/dock_widgets/ucs_list/lc_dlgucslistoptions.ui" line="14"/>
         <source>UCS List Options</source>
-        <translation>UCS Listenoptionen</translation>
+        <translation>BKS Listenoptionen</translation>
     </message>
     <message>
         <location filename="../src/ui/dock_widgets/ucs_list/lc_dlgucslistoptions.ui" line="20"/>
@@ -12243,7 +12243,7 @@ Sind Sie sicher, dass Sie Änderungen verwerfen werden?</translation>
     <message>
         <location filename="../src/ui/dock_widgets/ucs_list/lc_dlgucslistoptions.ui" line="26"/>
         <source>If сhecked, the tooltip with additional information about UCS will be shown for table item.</source>
-        <translation>Wenn сhecked, wird der Tooltip mit zusätzlichen Informationen über UCS für Tischartikel angezeigt.</translation>
+        <translation>Wenn сhecked, wird der Tooltip mit zusätzlichen Informationen über BKS für Tischartikel angezeigt.</translation>
     </message>
     <message>
         <location filename="../src/ui/dock_widgets/ucs_list/lc_dlgucslistoptions.ui" line="39"/>
@@ -12253,7 +12253,7 @@ Sind Sie sicher, dass Sie Änderungen verwerfen werden?</translation>
     <message>
         <location filename="../src/ui/dock_widgets/ucs_list/lc_dlgucslistoptions.ui" line="49"/>
         <source>UCS Details column</source>
-        <translation>UCS Details Spalte</translation>
+        <translation>BKS Details Spalte</translation>
     </message>
     <message>
         <location filename="../src/ui/dock_widgets/ucs_list/lc_dlgucslistoptions.ui" line="59"/>
@@ -12268,37 +12268,37 @@ Sind Sie sicher, dass Sie Änderungen verwerfen werden?</translation>
     <message>
         <location filename="../src/ui/dock_widgets/ucs_list/lc_dlgucslistoptions.ui" line="29"/>
         <source>Tooltip with UCS details for table items</source>
-        <translation>Tooltip mit UCS-Details für Tabellenelemente</translation>
+        <translation>Tooltip mit BKS-Details für Tabellenelemente</translation>
     </message>
     <message>
         <location filename="../src/ui/dock_widgets/ucs_list/lc_dlgucslistoptions.ui" line="36"/>
         <source>If checked, the column with icon for type of UCS will be shown in the table.</source>
-        <translation>Wenn aktiviert, wird die Spalte mit dem Symbol für den UCS-Typ in der Tabelle angezeigt.</translation>
+        <translation>Wenn aktiviert, wird die Spalte mit dem Symbol für den BKS-Typ in der Tabelle angezeigt.</translation>
     </message>
     <message>
         <location filename="../src/ui/dock_widgets/ucs_list/lc_dlgucslistoptions.ui" line="46"/>
         <source>If checked, column with details of UCS origin and angle will be shown in the table.</source>
-        <translation>Wenn aktiviert, wird die Spalte mit den Details zum Ursprung und Winkel des UCS in der Tabelle angezeigt.</translation>
+        <translation>Wenn aktiviert, wird die Spalte mit den Details zum Ursprung und Winkel des BKS in der Tabelle angezeigt.</translation>
     </message>
     <message>
         <location filename="../src/ui/dock_widgets/ucs_list/lc_dlgucslistoptions.ui" line="56"/>
         <source>If checked, the column with type of grid for UCS will be shown.</source>
-        <translation>Wenn aktiviert, wird die Spalte mit dem Typ des Rasters für den UCS angezeigt.</translation>
+        <translation>Wenn aktiviert, wird die Spalte mit dem Typ des Rasters für den BKS angezeigt.</translation>
     </message>
     <message>
         <location filename="../src/ui/dock_widgets/ucs_list/lc_dlgucslistoptions.ui" line="98"/>
         <source>Ask for confirmation before UCS removal</source>
-        <translation>Bitte um Bestätigung vor der Entfernung von UCS</translation>
+        <translation>Bitte um Bestätigung vor der Entfernung von BKS</translation>
     </message>
     <message>
         <location filename="../src/ui/dock_widgets/ucs_list/lc_dlgucslistoptions.ui" line="105"/>
         <source>If checked and during creation the view with entered name already exists, it will be updated by new position. Otherwise, unique name of new view will be required.</source>
-        <translation>Wenn es überprüft wird und während der Erstellung die Ansicht mit eingetragenem Namen bereits existiert, wird diese durch neue Position aktualisiert. Andernfalls wird ein einzigartiger Name der neuen Ansicht benötigt.</translation>
+        <translation>Wenn aktiviert und während der Erstellung die Ansicht mit eingetragenem Namen bereits existiert, wird diese durch neue Position aktualisiert. Andernfalls wird ein einzigartiger Name der neuen Ansicht benötigt.</translation>
     </message>
     <message>
         <location filename="../src/ui/dock_widgets/ucs_list/lc_dlgucslistoptions.ui" line="108"/>
         <source>Silently update existing UCS if the same exists</source>
-        <translation>Stille Aktualisierung bestehender UCS, wenn dies vorhanden ist</translation>
+        <translation>Stille Aktualisierung bestehender BKS, wenn dies vorhanden ist</translation>
     </message>
     <message>
         <location filename="../src/ui/dock_widgets/ucs_list/lc_dlgucslistoptions.ui" line="118"/>
@@ -12308,7 +12308,7 @@ Sind Sie sicher, dass Sie Änderungen verwerfen werden?</translation>
     <message>
         <location filename="../src/ui/dock_widgets/ucs_list/lc_dlgucslistoptions.ui" line="131"/>
         <source>Defines how drawing&apos;s view window should be adjusted after UCS is applied.</source>
-        <translation>Definiert, wie das Anzeigefenster der Zeichnung nach der Anwendung des UCS angepasst werden soll.</translation>
+        <translation>Definiert, wie das Anzeigefenster der Zeichnung nach der Anwendung des BKS angepasst werden soll.</translation>
     </message>
     <message>
         <location filename="../src/ui/dock_widgets/ucs_list/lc_dlgucslistoptions.ui" line="135"/>
@@ -12318,12 +12318,12 @@ Sind Sie sicher, dass Sie Änderungen verwerfen werden?</translation>
     <message>
         <location filename="../src/ui/dock_widgets/ucs_list/lc_dlgucslistoptions.ui" line="140"/>
         <source>Pan, UCS Origin in Center</source>
-        <translation>Pan, UCS Herkunft im Zentrum</translation>
+        <translation>Pan, BKS Herkunft im Zentrum</translation>
     </message>
     <message>
         <location filename="../src/ui/dock_widgets/ucs_list/lc_dlgucslistoptions.ui" line="145"/>
         <source>Pan, UCS Origin in Left-Bottom</source>
-        <translation>Pan, UCS Ursprung in Left-Bottom</translation>
+        <translation>Pan, BKS Ursprung in Left-Bottom</translation>
     </message>
     <message>
         <location filename="../src/ui/dock_widgets/ucs_list/lc_dlgucslistoptions.ui" line="153"/>
@@ -12343,12 +12343,12 @@ Sind Sie sicher, dass Sie Änderungen verwerfen werden?</translation>
     <message>
         <location filename="../src/ui/dock_widgets/ucs_list/lc_dlgucslistoptions.ui" line="213"/>
         <source>Defines delay between UCS marker blinks.</source>
-        <translation>Definiert die Verzögerung zwischen den Blinkintervallen des UCS-Markers.</translation>
+        <translation>Definiert die Verzögerung zwischen den Blinkintervallen des BKS-Markers.</translation>
     </message>
     <message>
         <location filename="../src/ui/dock_widgets/ucs_list/lc_dlgucslistoptions.ui" line="249"/>
         <source>Defines amount of blinks of UCS marker for UCS highlighting.</source>
-        <translation>Definiert die Anzahl der Blinks des UCS-Markers für die UCS-Hervorhebung.</translation>
+        <translation>Definiert die Anzahl der Blinks des BKS-Markers für die BKS-Hervorhebung.</translation>
     </message>
     <message>
         <location filename="../src/ui/dock_widgets/ucs_list/lc_dlgucslistoptions.ui" line="197"/>
@@ -12383,27 +12383,27 @@ Sind Sie sicher, dass Sie Änderungen verwerfen werden?</translation>
     <message>
         <location filename="../src/ui/dock_widgets/ucs_list/lc_dlgucslistoptions.ui" line="179"/>
         <source>Edit UCS</source>
-        <translation>UCS bearbeiten</translation>
+        <translation>BKS bearbeiten</translation>
     </message>
     <message>
         <location filename="../src/ui/dock_widgets/ucs_list/lc_dlgucslistoptions.ui" line="184"/>
         <source>Apply UCS</source>
-        <translation>UCS anwenden</translation>
+        <translation>BKS anwenden</translation>
     </message>
     <message>
         <location filename="../src/ui/dock_widgets/ucs_list/lc_dlgucslistoptions.ui" line="189"/>
         <source>Highlight UCS</source>
-        <translation>UCS hervorheben</translation>
+        <translation>BKS hervorheben</translation>
     </message>
     <message>
         <location filename="../src/ui/dock_widgets/ucs_list/lc_dlgucslistoptions.ui" line="124"/>
         <source>As UCS is applied, perform</source>
-        <translation>Da UCS angewendet wird, ausführen</translation>
+        <translation>Da BKS angewendet wird, ausführen</translation>
     </message>
     <message>
         <location filename="../src/ui/dock_widgets/ucs_list/lc_dlgucslistoptions.ui" line="207"/>
         <source>UCS Highlight</source>
-        <translation>UCS-Hervorhebung</translation>
+        <translation>BKS-Hervorhebung</translation>
     </message>
     <message>
         <location filename="../src/ui/dock_widgets/ucs_list/lc_dlgucslistoptions.ui" line="216"/>
@@ -12433,7 +12433,7 @@ Sind Sie sicher, dass Sie Änderungen verwerfen werden?</translation>
         <location filename="../src/ui/dock_widgets/ucs_list/lc_dlgucsproperties.cpp" line="48"/>
         <location filename="../src/ui/dock_widgets/ucs_list/lc_dlgucsproperties.cpp" line="51"/>
         <source>UCS Edit</source>
-        <translation>UCS bearbeiten</translation>
+        <translation>BKS bearbeiten</translation>
     </message>
     <message>
         <location filename="../src/ui/dock_widgets/ucs_list/lc_dlgucsproperties.ui" line="37"/>
@@ -12471,12 +12471,12 @@ Sind Sie sicher, dass Sie Änderungen verwerfen werden?</translation>
     <message>
         <location filename="../src/ui/dock_widgets/ucs_list/lc_dlgucsproperties.ui" line="141"/>
         <source>UCS Name:</source>
-        <translation>UCS-Name:</translation>
+        <translation>BKS-Name:</translation>
     </message>
     <message>
         <location filename="../src/ui/dock_widgets/ucs_list/lc_dlgucsproperties.cpp" line="48"/>
         <source>Please specify name of UCS</source>
-        <translation>Bitte geben Sie den Namen von UCS an</translation>
+        <translation>Bitte geben Sie den Namen von BKS an</translation>
     </message>
     <message>
         <location filename="../src/ui/dock_widgets/ucs_list/lc_dlgucsproperties.cpp" line="51"/>
@@ -12487,7 +12487,7 @@ Sind Sie sicher, dass Sie Änderungen verwerfen werden?</translation>
         <location filename="../src/ui/dock_widgets/ucs_list/lc_dlgucsproperties.cpp" line="97"/>
         <location filename="../src/ui/dock_widgets/ucs_list/lc_dlgucsproperties.cpp" line="113"/>
         <source>Ortho</source>
-        <translation>Orthopädie</translation>
+        <translation>Ortho</translation>
     </message>
     <message>
         <location filename="../src/ui/dock_widgets/ucs_list/lc_dlgucsproperties.cpp" line="100"/>
@@ -12497,7 +12497,7 @@ Sind Sie sicher, dass Sie Änderungen verwerfen werden?</translation>
     <message>
         <location filename="../src/ui/dock_widgets/ucs_list/lc_dlgucsproperties.cpp" line="104"/>
         <source>Right</source>
-        <translation>Richtig</translation>
+        <translation>Rechts</translation>
     </message>
     <message>
         <location filename="../src/ui/dock_widgets/ucs_list/lc_dlgucsproperties.cpp" line="109"/>
@@ -12580,7 +12580,7 @@ Sind Sie sicher, dass Sie Änderungen verwerfen werden?</translation>
     <message>
         <location filename="../src/ui/dialogs/creators/lc_dlg_widget_creator.ui" line="198"/>
         <source>NONE</source>
-        <translation>EIN</translation>
+        <translation>KEINE</translation>
     </message>
     <message>
         <location filename="../src/ui/dialogs/creators/lc_dlg_widget_creator.ui" line="205"/>
@@ -12605,7 +12605,7 @@ Sind Sie sicher, dass Sie Änderungen verwerfen werden?</translation>
     <message>
         <location filename="../src/ui/dialogs/creators/lc_dlg_widget_creator.ui" line="234"/>
         <source>Assign</source>
-        <translation>Empfänger</translation>
+        <translation>Zuweisen</translation>
     </message>
     <message>
         <location filename="../src/ui/dialogs/creators/lc_dlg_widget_creator.ui" line="261"/>
@@ -12670,7 +12670,7 @@ Sind Sie sicher, dass Sie Änderungen verwerfen werden?</translation>
     <message>
         <location filename="../src/ui/dialogs/creators/lc_dlg_widget_creator.ui" line="384"/>
         <source>Bottom</source>
-        <translation>Boden</translation>
+        <translation>Unten</translation>
     </message>
     <message>
         <location filename="../src/ui/dialogs/creators/lc_dlg_widget_creator.ui" line="389"/>
@@ -12680,7 +12680,7 @@ Sind Sie sicher, dass Sie Änderungen verwerfen werden?</translation>
     <message>
         <location filename="../src/ui/dialogs/creators/lc_dlg_widget_creator.ui" line="394"/>
         <source>Right</source>
-        <translation>Richtig</translation>
+        <translation>Rechts</translation>
     </message>
     <message>
         <location filename="../src/ui/dialogs/creators/lc_dlg_widget_creator.ui" line="399"/>
@@ -12821,7 +12821,7 @@ Sind Sie sicher, dass Sie Änderungen verwerfen werden?</translation>
     <message>
         <location filename="../src/ui/main/persistence/lc_documentsstorage.cpp" line="148"/>
         <source>Unnamed</source>
-        <translation>Name</translation>
+        <translation>Unbenannt</translation>
     </message>
     <message>
         <location filename="../src/ui/main/persistence/lc_documentsstorage.cpp" line="281"/>
@@ -13573,7 +13573,7 @@ Sind Sie sicher, dass Sie Änderungen verwerfen werden?</translation>
     <message>
         <location filename="../src/ui/components/utils/lc_entitymetauiutils.cpp" line="102"/>
         <source>Insert</source>
-        <translation>Einfügung</translation>
+        <translation>Einfügen</translation>
     </message>
 </context>
 <context>
@@ -13849,7 +13849,7 @@ Sind Sie sicher, dass Sie Änderungen verwerfen werden?</translation>
     <message>
         <location filename="../src/ui/dialogs/file/export/image/lc_exporttoimageservice.cpp" line="59"/>
         <source>Exported: %1</source>
-        <translation>Ausfuhr: %1</translation>
+        <translation>Exportiert: %1</translation>
     </message>
     <message>
         <location filename="../src/ui/dialogs/file/export/image/lc_exporttoimageservice.cpp" line="62"/>
@@ -14291,7 +14291,7 @@ Sind Sie sicher, dass Sie Änderungen verwerfen werden?</translation>
     <message>
         <location filename="../src/ui/dialogs/entity/lc_propertieseditingwidget_image.ui" line="98"/>
         <source>Insert Point(x):</source>
-        <translation>Einsatzpunkt(x):</translation>
+        <translation>Einfügepunkt (x):</translation>
     </message>
     <message>
         <location filename="../src/ui/dialogs/entity/lc_propertieseditingwidget_image.ui" line="121"/>
@@ -14347,7 +14347,7 @@ Sind Sie sicher, dass Sie Änderungen verwerfen werden?</translation>
     <message>
         <location filename="../src/ui/dialogs/entity/lc_propertieseditingwidget_image.ui" line="91"/>
         <source>Insert Point (y):</source>
-        <translation>Einsatzpunkt (y):</translation>
+        <translation>Einfügepunkt (y):</translation>
     </message>
     <message>
         <location filename="../src/ui/dialogs/entity/lc_propertieseditingwidget_image.ui" line="253"/>
@@ -14488,7 +14488,7 @@ Sind Sie sicher, dass Sie Änderungen verwerfen werden?</translation>
     <message>
         <location filename="../src/ui/dialogs/entity/lc_propertieseditingwidget_insert.ui" line="41"/>
         <source>Insertion point (x):</source>
-        <translation>Einsatzpunkt (x):</translation>
+        <translation>Einfügepunkt (x):</translation>
     </message>
     <message>
         <location filename="../src/ui/dialogs/entity/lc_propertieseditingwidget_insert.ui" line="60"/>
@@ -14503,7 +14503,7 @@ Sind Sie sicher, dass Sie Änderungen verwerfen werden?</translation>
     <message>
         <location filename="../src/ui/dialogs/entity/lc_propertieseditingwidget_insert.ui" line="92"/>
         <source>Insertion point (y):</source>
-        <translation>Einsatzpunkt (y):</translation>
+        <translation>Einfügepunkt (y):</translation>
     </message>
     <message>
         <location filename="../src/ui/dialogs/entity/lc_propertieseditingwidget_insert.ui" line="111"/>
@@ -14656,7 +14656,7 @@ Sind Sie sicher, dass Sie Änderungen verwerfen werden?</translation>
     <message>
         <location filename="../src/ui/dock_widgets/layers_tree/lc_layerdialog_ex.ui" line="122"/>
         <source>Dimensions</source>
-        <translation>Bemaßung</translation>
+        <translation>Bemaßungen</translation>
     </message>
     <message>
         <location filename="../src/ui/dock_widgets/layers_tree/lc_layerdialog_ex.ui" line="132"/>
@@ -14768,12 +14768,12 @@ Sind Sie sicher, dass Sie Änderungen verwerfen werden?</translation>
     <message>
         <location filename="../src/ui/dialogs/file/export/layers/lc_layerexportoptions.ui" line="96"/>
         <source>If checked, UCSs from the document will be included into exported drawings. Otherwise, UCSs are not included.</source>
-        <translation>Wenn aktiviert, werden UCS aus dem Dokument in die exportierten Zeichnungen übernommen. Andernfalls werden keine UCS übernommen.</translation>
+        <translation>Wenn aktiviert, werden BKS aus dem Dokument in die exportierten Zeichnungen übernommen. Andernfalls werden keine BKS übernommen.</translation>
     </message>
     <message>
         <location filename="../src/ui/dialogs/file/export/layers/lc_layerexportoptions.ui" line="99"/>
         <source>Export UCSs too</source>
-        <translation>UCS auch exportieren</translation>
+        <translation>BKS auch exportieren</translation>
     </message>
 </context>
 <context>
@@ -16606,7 +16606,7 @@ Damit lassen sich Zeichnungen wiederherstellen, die mit früheren Versionen der 
     <message>
         <location filename="../src/ui/action_options/line/lc_line_parallel_through_options_filler.cpp" line="39"/>
         <source>Within</source>
-        <translation>Dazwischen</translation>
+        <translation>Innerhalb</translation>
     </message>
     <message>
         <location filename="../src/ui/action_options/line/lc_line_parallel_through_options_filler.cpp" line="40"/>
@@ -16659,7 +16659,7 @@ Damit lassen sich Zeichnungen wiederherstellen, die mit früheren Versionen der 
     <message>
         <location filename="../src/ui/action_options/line/lc_line_parallel_through_options_widget.ui" line="121"/>
         <source>Within</source>
-        <translation>Dazwischen</translation>
+        <translation>Innerhalb</translation>
     </message>
 </context>
 <context>
@@ -18594,7 +18594,7 @@ Damit lassen sich Zeichnungen wiederherstellen, die mit früheren Versionen der 
         <location filename="../src/lib/selection/metaentity/entities/lc_matchdescriptor_dimbase.h" line="576"/>
         <location filename="../src/lib/selection/metaentity/entities/lc_matchdescriptor_dimbase.h" line="677"/>
         <source>Engineering</source>
-        <translation>Ingenieur</translation>
+        <translation>Technisch</translation>
     </message>
     <message>
         <location filename="../src/lib/selection/metaentity/entities/lc_matchdescriptor_dimbase.h" line="577"/>
@@ -19287,7 +19287,7 @@ Damit lassen sich Zeichnungen wiederherstellen, die mit früheren Versionen der 
     <message>
         <location filename="../src/lib/selection/metaentity/entities/lc_matchdescriptor_dimordinate.cpp" line="43"/>
         <source>Ordinate</source>
-        <translation>Koordinate</translation>
+        <translation>Ordinate</translation>
     </message>
     <message>
         <location filename="../src/lib/selection/metaentity/entities/lc_matchdescriptor_dimordinate.cpp" line="43"/>
@@ -19926,7 +19926,7 @@ Damit lassen sich Zeichnungen wiederherstellen, die mit früheren Versionen der 
     <message>
         <location filename="../src/lib/selection/metaentity/entities/lc_matchdescriptor_insert.cpp" line="35"/>
         <source>Insert</source>
-        <translation>Einfügung</translation>
+        <translation>Einfügen</translation>
     </message>
     <message>
         <location filename="../src/lib/selection/metaentity/entities/lc_matchdescriptor_insert.cpp" line="40"/>
@@ -21679,7 +21679,7 @@ Damit lassen sich Zeichnungen wiederherstellen, die mit früheren Versionen der 
     <message>
         <location filename="../src/ui/action_options/modify/lc_align_options_widget.ui" line="154"/>
         <source>Entity</source>
-        <translation>Eintragung</translation>
+        <translation>Objekt</translation>
     </message>
     <message>
         <location filename="../src/ui/action_options/modify/lc_align_options_widget.ui" line="159"/>
@@ -21694,7 +21694,7 @@ Damit lassen sich Zeichnungen wiederherstellen, die mit früheren Versionen der 
     <message>
         <location filename="../src/ui/action_options/modify/lc_align_options_widget.ui" line="172"/>
         <source>If selected, relative positions of entities within selection will be unchanged. Otherwise, each entity will be positioned individually.</source>
-        <translation>Wenn ausgewählt, werden relative Positionen von Einheiten innerhalb der Auswahl unverändert. Ansonsten wird jede Einheit einzeln positioniert.</translation>
+        <translation>Wenn aktiviert, bleiben die relativen Positionen der Objekte in der Auswahl unverändert. Andernfalls wird jedes Objekt einzeln positioniert.</translation>
     </message>
     <message>
         <location filename="../src/ui/action_options/modify/lc_align_options_widget.ui" line="175"/>
@@ -22239,7 +22239,7 @@ Warnung: Diese Aktion kann NICHT rückgängig gemacht werden!</translation>
         <location filename="../src/ui/dock_widgets/views_list/lc_namedviewsmodel.cpp" line="302"/>
         <location filename="../src/ui/dock_widgets/views_list/lc_namedviewsmodel.cpp" line="314"/>
         <source>Ortho</source>
-        <translation>Orthopädie</translation>
+        <translation>Ortho</translation>
     </message>
     <message>
         <location filename="../src/ui/dock_widgets/views_list/lc_namedviewsmodel.cpp" line="304"/>
@@ -22249,7 +22249,7 @@ Warnung: Diese Aktion kann NICHT rückgängig gemacht werden!</translation>
     <message>
         <location filename="../src/ui/dock_widgets/views_list/lc_namedviewsmodel.cpp" line="307"/>
         <source>Right</source>
-        <translation>Richtig</translation>
+        <translation>Rechts</translation>
     </message>
     <message>
         <location filename="../src/ui/dock_widgets/views_list/lc_namedviewsmodel.cpp" line="311"/>
@@ -22260,12 +22260,12 @@ Warnung: Diese Aktion kann NICHT rückgängig gemacht werden!</translation>
         <location filename="../src/ui/dock_widgets/views_list/lc_namedviewsmodel.cpp" line="370"/>
         <location filename="../src/ui/dock_widgets/views_list/lc_namedviewsmodel.cpp" line="374"/>
         <source>WCS</source>
-        <translation>WC</translation>
+        <translation>WKS</translation>
     </message>
     <message>
         <location filename="../src/ui/dock_widgets/views_list/lc_namedviewsmodel.cpp" line="378"/>
         <source>UCS</source>
-        <translation>UCS</translation>
+        <translation>BKS</translation>
     </message>
     <message>
         <location filename="../src/ui/dock_widgets/views_list/lc_namedviewsmodel.cpp" line="383"/>
@@ -22291,12 +22291,12 @@ Warnung: Diese Aktion kann NICHT rückgängig gemacht werden!</translation>
         <location filename="../src/ui/dock_widgets/views_list/lc_namedviewsmodel.cpp" line="389"/>
         <location filename="../src/ui/dock_widgets/views_list/lc_namedviewsmodel.cpp" line="398"/>
         <source>UCS: </source>
-        <translation>UCS:</translation>
+        <translation>BKS:</translation>
     </message>
     <message>
         <location filename="../src/ui/dock_widgets/views_list/lc_namedviewsmodel.cpp" line="398"/>
         <source>UCS Name: </source>
-        <translation>UCS-Name:</translation>
+        <translation>BKS-Name:</translation>
     </message>
     <message>
         <location filename="../src/ui/dock_widgets/views_list/lc_namedviewsmodel.cpp" line="399"/>
@@ -22306,17 +22306,17 @@ Warnung: Diese Aktion kann NICHT rückgängig gemacht werden!</translation>
     <message>
         <location filename="../src/ui/dock_widgets/views_list/lc_namedviewsmodel.cpp" line="400"/>
         <source>UCS Origin X: </source>
-        <translation>UCS Herkunft X:</translation>
+        <translation>BKS Herkunft X:</translation>
     </message>
     <message>
         <location filename="../src/ui/dock_widgets/views_list/lc_namedviewsmodel.cpp" line="400"/>
         <source>UCS Origin Y: </source>
-        <translation>UCS Herkunft Y:</translation>
+        <translation>BKS Herkunft Y:</translation>
     </message>
     <message>
         <location filename="../src/ui/dock_widgets/views_list/lc_namedviewsmodel.cpp" line="401"/>
         <source>UCS Angle: </source>
-        <translation>UCS Winkel:</translation>
+        <translation>BKS Winkel:</translation>
     </message>
     <message>
         <location filename="../src/ui/dock_widgets/views_list/lc_namedviewsmodel.cpp" line="404"/>
@@ -22497,7 +22497,7 @@ Warnung: Diese Aktion kann NICHT rückgängig gemacht werden!</translation>
         <location filename="../src/ui/components/containers/lc_optionswidgetsholder.cpp" line="37"/>
         <location filename="../src/ui/components/containers/lc_optionswidgetsholder.cpp" line="110"/>
         <source>Default</source>
-        <translation>Fehler</translation>
+        <translation>Standard</translation>
     </message>
 </context>
 <context>
@@ -22819,7 +22819,7 @@ Warnung: Diese Aktion kann NICHT rückgängig gemacht werden!</translation>
     <message>
         <location filename="../src/ui/dock_widgets/pen_palette/lc_peninforegistry.cpp" line="266"/>
         <source>Default</source>
-        <translation>Fehler</translation>
+        <translation>Standard</translation>
     </message>
     <message>
         <location filename="../src/ui/dock_widgets/pen_palette/lc_peninforegistry.cpp" line="267"/>
@@ -22954,7 +22954,7 @@ Warnung: Diese Aktion kann NICHT rückgängig gemacht werden!</translation>
     <message>
         <location filename="../src/ui/dock_widgets/pen_palette/lc_peninforegistry.cpp" line="302"/>
         <source>Dot</source>
-        <translation>Dose</translation>
+        <translation>Gepunktet</translation>
     </message>
     <message>
         <location filename="../src/ui/dock_widgets/pen_palette/lc_peninforegistry.cpp" line="303"/>
@@ -22974,7 +22974,7 @@ Warnung: Diese Aktion kann NICHT rückgängig gemacht werden!</translation>
     <message>
         <location filename="../src/ui/dock_widgets/pen_palette/lc_peninforegistry.cpp" line="306"/>
         <source>Dash</source>
-        <translation>Das</translation>
+        <translation>Gestrichelt</translation>
     </message>
     <message>
         <location filename="../src/ui/dock_widgets/pen_palette/lc_peninforegistry.cpp" line="307"/>
@@ -23054,7 +23054,7 @@ Warnung: Diese Aktion kann NICHT rückgängig gemacht werden!</translation>
     <message>
         <location filename="../src/ui/dock_widgets/pen_palette/lc_peninforegistry.cpp" line="318"/>
         <source>Center</source>
-        <translation>Zentrum</translation>
+        <translation>Mittellinie</translation>
     </message>
     <message>
         <location filename="../src/ui/dock_widgets/pen_palette/lc_peninforegistry.cpp" line="319"/>
@@ -23094,7 +23094,7 @@ Warnung: Diese Aktion kann NICHT rückgängig gemacht werden!</translation>
     <message>
         <location filename="../src/ui/dock_widgets/pen_palette/lc_peninforegistry.cpp" line="322"/>
         <source>Border</source>
-        <translation>Grenzen</translation>
+        <translation>Rand</translation>
     </message>
     <message>
         <location filename="../src/ui/dock_widgets/pen_palette/lc_peninforegistry.cpp" line="323"/>
@@ -23377,7 +23377,7 @@ Warnung: Diese Aktion kann NICHT rückgängig gemacht werden!</translation>
     <message>
         <location filename="../src/ui/dock_widgets/pen_palette/lc_penpaletteoptionsdialog.ui" line="280"/>
         <source>Show info message if no entities may be selected by pen</source>
-        <translation>Zeige Info-Nachricht, wenn keine Entitäten durch Stift ausgewählt werden können</translation>
+        <translation>Zeige Info-Nachricht, wenn keine Objekte durch Stift ausgewählt werden können</translation>
     </message>
     <message>
         <location filename="../src/ui/dock_widgets/pen_palette/lc_penpaletteoptionsdialog.ui" line="162"/>
@@ -23436,7 +23436,7 @@ Warnung: Diese Aktion kann NICHT rückgängig gemacht werden!</translation>
     <message>
         <location filename="../src/ui/dock_widgets/pen_palette/lc_penpalettewidget.ui" line="137"/>
         <source>Apply Pen To Selection</source>
-        <translation>Bewerben Stift zur Auswahl</translation>
+        <translation>Stift auf Auswahl anwenden</translation>
     </message>
     <message>
         <location filename="../src/ui/dock_widgets/pen_palette/lc_penpalettewidget.ui" line="154"/>
@@ -23446,7 +23446,7 @@ Warnung: Diese Aktion kann NICHT rückgängig gemacht werden!</translation>
     <message>
         <location filename="../src/ui/dock_widgets/pen_palette/lc_penpalettewidget.ui" line="171"/>
         <source>Apply Editor Pen As Current Pen</source>
-        <translation>Bewerben Editor Pen als aktueller Pen</translation>
+        <translation>Editor-Stift als aktuellen Stift übernehmen</translation>
     </message>
     <message>
         <location filename="../src/ui/dock_widgets/pen_palette/lc_penpalettewidget.ui" line="174"/>
@@ -23486,7 +23486,7 @@ Warnung: Diese Aktion kann NICHT rückgängig gemacht werden!</translation>
     <message>
         <location filename="../src/ui/dock_widgets/pen_palette/lc_penpalettewidget.ui" line="242"/>
         <source>Delete Pen</source>
-        <translation>Löschen von Bleistift</translation>
+        <translation>Stift löschen</translation>
     </message>
     <message>
         <location filename="../src/ui/dock_widgets/pen_palette/lc_penpalettewidget.ui" line="339"/>
@@ -23541,7 +23541,7 @@ Warnung: Diese Aktion kann NICHT rückgängig gemacht werden!</translation>
     <message>
         <location filename="../src/ui/dock_widgets/pen_palette/lc_penpalettewidget.ui" line="550"/>
         <source>If checked, matched pens are highlighted, otherwise non-matching pens are hidden.</source>
-        <translation>Wenn überprüft, werden übereinstimmende Stifte hervorgehoben, sonst werden nicht übereinstimmende Stifte versteckt.</translation>
+        <translation>Wenn aktiviert, werden übereinstimmende Stifte hervorgehoben, sonst werden nicht übereinstimmende Stifte versteckt.</translation>
     </message>
     <message>
         <location filename="../src/ui/dock_widgets/pen_palette/lc_penpalettewidget.ui" line="553"/>
@@ -26950,7 +26950,7 @@ Bitte beachten Sie: Wenn Sie den Stift über den Editor ohne Neustart speichern,
     <message>
         <location filename="../src/ui/dock_widgets/property_sheet/metaentity/entities/lc_propertyprovider_utils.cpp" line="235"/>
         <source>Engineering</source>
-        <translation>Ingenieur</translation>
+        <translation>Technisch</translation>
     </message>
     <message>
         <location filename="../src/ui/dock_widgets/property_sheet/metaentity/entities/lc_propertyprovider_utils.cpp" line="236"/>
@@ -30709,13 +30709,13 @@ Bitte beachten Sie: Wenn Sie den Stift über den Editor ohne Neustart speichern,
         <location filename="../src/ui/dock_widgets/entity_info/lc_quickinfoentitydata.cpp" line="264"/>
         <location filename="../src/ui/dock_widgets/entity_info/lc_quickinfoentitydata.cpp" line="413"/>
         <source>CONSTRUCTION</source>
-        <translation>BAUGEWERBE</translation>
+        <translation>CONSTRUCTION</translation>
     </message>
     <message>
         <location filename="../src/ui/dock_widgets/entity_info/lc_quickinfoentitydata.cpp" line="267"/>
         <location filename="../src/ui/dock_widgets/entity_info/lc_quickinfoentitydata.cpp" line="416"/>
         <source>UNKNOWN</source>
-        <translation>UNKNOWEN</translation>
+        <translation>UNBEKANNT</translation>
     </message>
     <message>
         <location filename="../src/ui/dock_widgets/entity_info/lc_quickinfoentitydata.cpp" line="560"/>
@@ -30751,7 +30751,7 @@ Bitte beachten Sie: Wenn Sie den Stift über den Editor ohne Neustart speichern,
         <location filename="../src/ui/dock_widgets/entity_info/lc_quickinfoentitydata.cpp" line="844"/>
         <location filename="../src/ui/dock_widgets/entity_info/lc_quickinfoentitydata.cpp" line="850"/>
         <source>POINT</source>
-        <translation>GESAMT</translation>
+        <translation>POINT</translation>
     </message>
     <message>
         <location filename="../src/ui/dock_widgets/entity_info/lc_quickinfoentitydata.cpp" line="856"/>
@@ -30821,18 +30821,18 @@ Bitte beachten Sie: Wenn Sie den Stift über den Editor ohne Neustart speichern,
         <location filename="../src/ui/dock_widgets/entity_info/lc_quickinfoentitydata.cpp" line="1031"/>
         <location filename="../src/ui/dock_widgets/entity_info/lc_quickinfoentitydata.cpp" line="1049"/>
         <source>Centered</source>
-        <translation>Mitten</translation>
+        <translation>Zentriert</translation>
     </message>
     <message>
         <location filename="../src/ui/dock_widgets/entity_info/lc_quickinfoentitydata.cpp" line="1033"/>
         <location filename="../src/ui/dock_widgets/entity_info/lc_quickinfoentitydata.cpp" line="1051"/>
         <source>Right</source>
-        <translation>Richtig</translation>
+        <translation>Rechts</translation>
     </message>
     <message>
         <location filename="../src/ui/dock_widgets/entity_info/lc_quickinfoentitydata.cpp" line="1053"/>
         <source>Aligned</source>
-        <translation>Zulässig</translation>
+        <translation>Ausgerichtet</translation>
     </message>
     <message>
         <location filename="../src/ui/dock_widgets/entity_info/lc_quickinfoentitydata.cpp" line="570"/>
@@ -30989,7 +30989,7 @@ Bitte beachten Sie: Wenn Sie den Stift über den Editor ohne Neustart speichern,
         <location filename="../src/ui/dock_widgets/entity_info/lc_quickinfoentitydata.cpp" line="836"/>
         <location filename="../src/ui/dock_widgets/entity_info/lc_quickinfoentitydata.cpp" line="1365"/>
         <source>Area</source>
-        <translation>Gebiet</translation>
+        <translation>Fläche</translation>
     </message>
     <message>
         <location filename="../src/ui/dock_widgets/entity_info/lc_quickinfoentitydata.cpp" line="659"/>
@@ -31059,7 +31059,7 @@ Bitte beachten Sie: Wenn Sie den Stift über den Editor ohne Neustart speichern,
         <location filename="../src/ui/dock_widgets/entity_info/lc_quickinfoentitydata.cpp" line="698"/>
         <location filename="../src/ui/dock_widgets/entity_info/lc_quickinfoentitydata.cpp" line="896"/>
         <source>Bulge</source>
-        <translation>Bulg</translation>
+        <translation>Wölbung</translation>
     </message>
     <message>
         <location filename="../src/ui/dock_widgets/entity_info/lc_quickinfoentitydata.cpp" line="717"/>
@@ -31169,7 +31169,7 @@ Bitte beachten Sie: Wenn Sie den Stift über den Editor ohne Neustart speichern,
         <location filename="../src/ui/dock_widgets/entity_info/lc_quickinfoentitydata.cpp" line="945"/>
         <location filename="../src/ui/dock_widgets/entity_info/lc_quickinfoentitydata.cpp" line="966"/>
         <source>Rows</source>
-        <translation>Kühe</translation>
+        <translation>Zeilen</translation>
     </message>
     <message>
         <location filename="../src/ui/dock_widgets/entity_info/lc_quickinfoentitydata.cpp" line="946"/>
@@ -31348,7 +31348,7 @@ Ebene: </translation>
     <message>
         <location filename="../src/ui/dock_widgets/entity_info/lc_quickinfoentitydata.cpp" line="1057"/>
         <source>Fit</source>
-        <translation>Fit</translation>
+        <translation>Anpassen</translation>
     </message>
     <message>
         <location filename="../src/ui/dock_widgets/entity_info/lc_quickinfoentitydata.cpp" line="1071"/>
@@ -31359,7 +31359,7 @@ Ebene: </translation>
         <location filename="../src/ui/dock_widgets/entity_info/lc_quickinfoentitydata.cpp" line="1073"/>
         <location filename="../src/ui/dock_widgets/entity_info/lc_quickinfoentitydata.cpp" line="1091"/>
         <source>Bottom</source>
-        <translation>Boden</translation>
+        <translation>Unten</translation>
     </message>
     <message>
         <location filename="../src/ui/dock_widgets/entity_info/lc_quickinfoentitydata.cpp" line="1077"/>
@@ -31400,7 +31400,7 @@ Ebene: </translation>
         <location filename="../src/ui/dock_widgets/entity_info/lc_quickinfoentitydata.cpp" line="1129"/>
         <location filename="../src/ui/dock_widgets/entity_info/lc_quickinfoentitydata.cpp" line="1160"/>
         <source>Lines</source>
-        <translation>Zeilen</translation>
+        <translation>Linien</translation>
     </message>
     <message>
         <location filename="../src/ui/dock_widgets/entity_info/lc_quickinfoentitydata.cpp" line="1142"/>
@@ -31454,7 +31454,7 @@ Ebene: </translation>
         <location filename="../src/ui/dock_widgets/entity_info/lc_quickinfoentitydata.cpp" line="1217"/>
         <location filename="../src/ui/dock_widgets/entity_info/lc_quickinfoentitydata.cpp" line="1240"/>
         <source>IMAGE</source>
-        <translation>EINZELUNG</translation>
+        <translation>IMAGE</translation>
     </message>
     <message>
         <location filename="../src/ui/dock_widgets/entity_info/lc_quickinfoentitydata.cpp" line="1219"/>
@@ -31502,7 +31502,7 @@ Ebene: </translation>
         <location filename="../src/ui/dock_widgets/entity_info/lc_quickinfoentitydata.cpp" line="1287"/>
         <location filename="../src/ui/dock_widgets/entity_info/lc_quickinfoentitydata.cpp" line="1309"/>
         <source>SPLINEPOINTS</source>
-        <translation>SPLINEPOINTEN</translation>
+        <translation>SPLINEPOINTS</translation>
     </message>
     <message>
         <location filename="../src/ui/dock_widgets/entity_info/lc_quickinfoentitydata.cpp" line="1289"/>
@@ -31576,7 +31576,7 @@ Ebene: </translation>
         <location filename="../src/ui/dock_widgets/entity_info/lc_quickinfoentitydata.cpp" line="1359"/>
         <location filename="../src/ui/dock_widgets/entity_info/lc_quickinfoentitydata.cpp" line="1375"/>
         <source>HATCH</source>
-        <translation>HAT FOLGENDE VERORDNUNG ERLASSEN:</translation>
+        <translation>HATCH</translation>
     </message>
     <message>
         <location filename="../src/ui/dock_widgets/entity_info/lc_quickinfoentitydata.cpp" line="1360"/>
@@ -31596,7 +31596,7 @@ Ebene: </translation>
         <location filename="../src/ui/dock_widgets/entity_info/lc_quickinfoentitydata.cpp" line="1362"/>
         <location filename="../src/ui/dock_widgets/entity_info/lc_quickinfoentitydata.cpp" line="1385"/>
         <source>Scale</source>
-        <translation>Skala</translation>
+        <translation>Maßstab</translation>
     </message>
     <message>
         <location filename="../src/ui/dock_widgets/entity_info/lc_quickinfoentitydata.cpp" line="1294"/>
@@ -31643,7 +31643,7 @@ Ebene: </translation>
         <location filename="../src/ui/dock_widgets/entity_info/lc_quickinfoentitydata.cpp" line="1467"/>
         <location filename="../src/ui/dock_widgets/entity_info/lc_quickinfoentitydata.cpp" line="1475"/>
         <source>DIMDIAMETRIC</source>
-        <translation>DIMDIAMETAR</translation>
+        <translation>DIMDIAMETRIC</translation>
     </message>
     <message>
         <location filename="../src/ui/dock_widgets/entity_info/lc_quickinfoentitydata.cpp" line="1470"/>
@@ -31661,7 +31661,7 @@ Ebene: </translation>
         <location filename="../src/ui/dock_widgets/entity_info/lc_quickinfoentitydata.cpp" line="1483"/>
         <location filename="../src/ui/dock_widgets/entity_info/lc_quickinfoentitydata.cpp" line="1495"/>
         <source>DIMRADIAL</source>
-        <translation>DIMRADIEN</translation>
+        <translation>DIMRADIAL</translation>
     </message>
     <message>
         <location filename="../src/ui/dock_widgets/entity_info/lc_quickinfoentitydata.cpp" line="1520"/>
@@ -31694,19 +31694,19 @@ Ebene: </translation>
         <location filename="../src/ui/dock_widgets/entity_info/lc_quickinfoentitydata.cpp" line="1528"/>
         <location filename="../src/ui/dock_widgets/entity_info/lc_quickinfoentitydata.cpp" line="1545"/>
         <source>Oblique</source>
-        <translation>Obligatorisch</translation>
+        <translation>Schräg</translation>
     </message>
     <message>
         <location filename="../src/ui/dock_widgets/entity_info/lc_quickinfoentitydata.cpp" line="1549"/>
         <location filename="../src/ui/dock_widgets/entity_info/lc_quickinfoentitydata.cpp" line="1562"/>
         <source>DIMORDINATE</source>
-        <translation>DIMORDINIERUNG</translation>
+        <translation>DIMORDINATE</translation>
     </message>
     <message>
         <location filename="../src/ui/dock_widgets/entity_info/lc_quickinfoentitydata.cpp" line="1552"/>
         <location filename="../src/ui/dock_widgets/entity_info/lc_quickinfoentitydata.cpp" line="1567"/>
         <source>Ordinate</source>
-        <translation>Orinat</translation>
+        <translation>Ordinate</translation>
     </message>
     <message>
         <location filename="../src/ui/dock_widgets/entity_info/lc_quickinfoentitydata.cpp" line="1553"/>
@@ -31739,7 +31739,7 @@ Ebene: </translation>
         <location filename="../src/ui/dock_widgets/entity_info/lc_quickinfoentitydata.cpp" line="1574"/>
         <location filename="../src/ui/dock_widgets/entity_info/lc_quickinfoentitydata.cpp" line="1589"/>
         <source>DIMALIGNED</source>
-        <translation>AUSBILDUNG</translation>
+        <translation>DIMALIGNED</translation>
     </message>
 </context>
 <context>
@@ -31792,7 +31792,7 @@ Ebene: </translation>
     <message>
         <location filename="../src/ui/dock_widgets/entity_info/lc_quickinfowidget.ui" line="61"/>
         <source>Select entity for properties</source>
-        <translation>Wählen Sie Einheit für Eigenschaften</translation>
+        <translation>Objekt für Eigenschaften wählen</translation>
     </message>
     <message>
         <location filename="../src/ui/dock_widgets/entity_info/lc_quickinfowidget.ui" line="64"/>
@@ -31823,7 +31823,7 @@ Ebene: </translation>
     <message>
         <location filename="../src/ui/dock_widgets/entity_info/lc_quickinfowidget.ui" line="120"/>
         <source>Clear</source>
-        <translation>Klar</translation>
+        <translation>Leeren</translation>
     </message>
     <message>
         <location filename="../src/ui/dock_widgets/entity_info/lc_quickinfowidget.ui" line="134"/>
@@ -31914,7 +31914,7 @@ p, li { white-space: pre-wrap; }
     <message>
         <location filename="../src/ui/dock_widgets/entity_info/lc_quickinfowidget.cpp" line="393"/>
         <source>&amp;Select Entity</source>
-        <translation>Entität auswählen</translation>
+        <translation>Objekt auswählen</translation>
     </message>
     <message>
         <location filename="../src/ui/dock_widgets/entity_info/lc_quickinfowidget.cpp" line="396"/>
@@ -31939,7 +31939,7 @@ p, li { white-space: pre-wrap; }
     <message>
         <location filename="../src/ui/dock_widgets/entity_info/lc_quickinfowidget.cpp" line="786"/>
         <source>No data - select entity of coordinates first...</source>
-        <translation>Keine Daten - Wählen Sie Einheit von Koordinaten zuerst...</translation>
+        <translation>Keine Daten - zuerst ein Objekt oder Koordinaten wählen...</translation>
     </message>
 </context>
 <context>
@@ -31982,12 +31982,12 @@ p, li { white-space: pre-wrap; }
     <message>
         <location filename="../src/ui/dock_widgets/entity_info/lc_quickinfowidgetoptionsdialog.ui" line="81"/>
         <source>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;If selected, more detailed information about lines and arcs that are part of polyline will be shown in Entity Info widget.&lt;br/&gt;Otherwise, only information about vertexes/bulges will be displayed.&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</source>
-        <translation>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;Wenn aktiviert, werden im Entitätsinformations-Widget detailliertere Informationen zu Linien und Bögen, die Teil einer Polylinie sind, angezeigt.&lt;br/&gt;Andernfalls werden nur Informationen zu Stützpunkten/Auswölbungen angezeigt.&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</translation>
+        <translation>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;Wenn aktiviert, werden im Objektinformations-Widget detailliertere Informationen zu Linien und Bögen, die Teil einer Polylinie sind, angezeigt.&lt;br/&gt;Andernfalls werden nur Informationen zu Stützpunkten/Auswölbungen angezeigt.&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</translation>
     </message>
     <message>
         <location filename="../src/ui/dock_widgets/entity_info/lc_quickinfowidgetoptionsdialog.ui" line="84"/>
         <source>Include polyline child entities information to vertexes</source>
-        <translation>Inklusive polyline kind Entitäten Informationen zu Vertexen</translation>
+        <translation>Informationen der Polylinien-Unterobjekte zu Scheitelpunkten einbeziehen</translation>
     </message>
     <message>
         <location filename="../src/ui/dock_widgets/entity_info/lc_quickinfowidgetoptionsdialog.ui" line="91"/>
@@ -32017,7 +32017,7 @@ p, li { white-space: pre-wrap; }
     <message>
         <location filename="../src/ui/dock_widgets/entity_info/lc_quickinfowidgetoptionsdialog.ui" line="126"/>
         <source>If selected, entities under mouse cursor will be examined for theif settings, if there is no active action</source>
-        <translation>Wenn Sie ausgewählt werden, werden Entitäten unter Maus-Cursor auf die if-Einstellungen geprüft, wenn es keine aktive Aktion gibt</translation>
+        <translation>Wenn Sie ausgewählt werden, werden Objekte unter Maus-Cursor auf die if-Einstellungen geprüft, wenn es keine aktive Aktion gibt</translation>
     </message>
     <message>
         <location filename="../src/ui/dock_widgets/entity_info/lc_quickinfowidgetoptionsdialog.ui" line="129"/>
@@ -34024,17 +34024,17 @@ p, li { white-space: pre-wrap; }
     <message>
         <location filename="../src/ui/action_options/selection/lc_selectwindowoptions.ui" line="39"/>
         <source>Dimension</source>
-        <translation>Abmessungen</translation>
+        <translation>Bemaßung</translation>
     </message>
     <message>
         <location filename="../src/ui/action_options/selection/lc_selectwindowoptions.ui" line="46"/>
         <source>Insert</source>
-        <translation>Einsatz</translation>
+        <translation>Einfügen</translation>
     </message>
     <message>
         <location filename="../src/ui/action_options/selection/lc_selectwindowoptions.ui" line="53"/>
         <source>Spline</source>
-        <translation>Splinte</translation>
+        <translation>Spline</translation>
     </message>
     <message>
         <location filename="../src/ui/action_options/selection/lc_selectwindowoptions.ui" line="60"/>
@@ -34049,7 +34049,7 @@ p, li { white-space: pre-wrap; }
     <message>
         <location filename="../src/ui/action_options/selection/lc_selectwindowoptions.ui" line="74"/>
         <source>Polyline</source>
-        <translation>Polylin</translation>
+        <translation>Polylinie</translation>
     </message>
     <message>
         <location filename="../src/ui/action_options/selection/lc_selectwindowoptions.ui" line="81"/>
@@ -34064,7 +34064,7 @@ p, li { white-space: pre-wrap; }
     <message>
         <location filename="../src/ui/action_options/selection/lc_selectwindowoptions.ui" line="95"/>
         <source>Entity type</source>
-        <translation>Eintragungsart</translation>
+        <translation>Objekttyp</translation>
     </message>
     <message>
         <location filename="../src/ui/action_options/selection/lc_selectwindowoptions.ui" line="102"/>
@@ -34074,12 +34074,12 @@ p, li { white-space: pre-wrap; }
     <message>
         <location filename="../src/ui/action_options/selection/lc_selectwindowoptions.ui" line="109"/>
         <source>Hatch</source>
-        <translation>Hass</translation>
+        <translation>Schraffur</translation>
     </message>
     <message>
         <location filename="../src/ui/action_options/selection/lc_selectwindowoptions.ui" line="116"/>
         <source>Wipeout</source>
-        <translation>Witwen</translation>
+        <translation>Abdecken</translation>
     </message>
     <message>
         <location filename="../src/ui/action_options/selection/lc_selectwindowoptions.ui" line="123"/>
@@ -35006,7 +35006,7 @@ p, li { white-space: pre-wrap; }
     <message>
         <location filename="../src/ui/dialogs/entity/lc_propertieseditingwidget_spline.ui" line="20"/>
         <source>Edit properties of a spline entity, including degree, closed state, control points, and knot vector</source>
-        <translation>Eigenschaften einer Spline-Entität bearbeiten, einschließlich Grad, geschlossener Zustand, Kontrollpunkte und Knotenvektor</translation>
+        <translation>Eigenschaften einem Spline-Objekt bearbeiten, einschließlich Grad, geschlossener Zustand, Kontrollpunkte und Knotenvektor</translation>
     </message>
     <message>
         <location filename="../src/ui/dialogs/entity/lc_propertieseditingwidget_spline.ui" line="47"/>
@@ -35568,7 +35568,7 @@ p, li { white-space: pre-wrap; }
     <message>
         <location filename="../src/ui/main/init/lc_toolbarfactory.cpp" line="53"/>
         <source>Pen</source>
-        <translation>Bleistift</translation>
+        <translation>Stift</translation>
     </message>
     <message>
         <location filename="../src/ui/main/init/lc_toolbarfactory.cpp" line="69"/>
@@ -35605,7 +35605,7 @@ p, li { white-space: pre-wrap; }
     <message>
         <location filename="../src/ui/main/init/lc_toolbarfactory.cpp" line="174"/>
         <source>View</source>
-        <translation>Blick</translation>
+        <translation>Ansicht</translation>
     </message>
     <message>
         <location filename="../src/ui/main/init/lc_toolbarfactory.cpp" line="192"/>
@@ -35615,7 +35615,7 @@ p, li { white-space: pre-wrap; }
     <message>
         <location filename="../src/ui/main/init/lc_toolbarfactory.cpp" line="202"/>
         <source>Creators</source>
-        <translation>Schöpfer</translation>
+        <translation>Ersteller</translation>
     </message>
     <message>
         <location filename="../src/ui/main/init/lc_toolbarfactory.cpp" line="209"/>
@@ -35665,7 +35665,7 @@ p, li { white-space: pre-wrap; }
     <message>
         <location filename="../src/ui/main/init/lc_toolbarfactory.cpp" line="332"/>
         <source>Spline</source>
-        <translation>Splinte</translation>
+        <translation>Spline</translation>
     </message>
     <message>
         <location filename="../src/ui/main/init/lc_toolbarfactory.cpp" line="333"/>
@@ -35675,7 +35675,7 @@ p, li { white-space: pre-wrap; }
     <message>
         <location filename="../src/ui/main/init/lc_toolbarfactory.cpp" line="334"/>
         <source>Polyline</source>
-        <translation>Polylin</translation>
+        <translation>Polylinie</translation>
     </message>
     <message>
         <location filename="../src/ui/main/init/lc_toolbarfactory.cpp" line="335"/>
@@ -35686,7 +35686,7 @@ p, li { white-space: pre-wrap; }
     <message>
         <location filename="../src/ui/main/init/lc_toolbarfactory.cpp" line="336"/>
         <source>Dimension</source>
-        <translation>Abmessungen</translation>
+        <translation>Bemaßung</translation>
     </message>
     <message>
         <location filename="../src/ui/main/init/lc_toolbarfactory.cpp" line="337"/>
@@ -35713,7 +35713,7 @@ p, li { white-space: pre-wrap; }
     <message>
         <location filename="../src/ui/main/init/lc_toolbarfactory.cpp" line="360"/>
         <source>Lines</source>
-        <translation>Zeilen</translation>
+        <translation>Linien</translation>
     </message>
     <message>
         <location filename="../src/ui/main/init/lc_toolbarfactory.cpp" line="361"/>
@@ -35738,7 +35738,7 @@ p, li { white-space: pre-wrap; }
     <message>
         <location filename="../src/ui/main/init/lc_toolbarfactory.cpp" line="364"/>
         <source>Splines</source>
-        <translation>Sprit</translation>
+        <translation>Splines</translation>
     </message>
     <message>
         <location filename="../src/ui/main/init/lc_toolbarfactory.cpp" line="366"/>
@@ -35753,12 +35753,12 @@ p, li { white-space: pre-wrap; }
     <message>
         <location filename="../src/ui/main/init/lc_toolbarfactory.cpp" line="369"/>
         <source>Dimensions</source>
-        <translation>Abmessungen</translation>
+        <translation>Bemaßungen</translation>
     </message>
     <message>
         <location filename="../src/ui/main/init/lc_toolbarfactory.cpp" line="372"/>
         <source>Measure</source>
-        <translation>Maßnahme</translation>
+        <translation>Messen</translation>
     </message>
     <message>
         <location filename="../src/ui/main/init/lc_toolbarfactory.cpp" line="380"/>
@@ -35768,7 +35768,7 @@ p, li { white-space: pre-wrap; }
     <message>
         <location filename="../src/ui/main/init/lc_toolbarfactory.cpp" line="395"/>
         <source>UCS</source>
-        <translation>UCS</translation>
+        <translation>BKS</translation>
     </message>
     <message>
         <location filename="../src/ui/main/init/lc_toolbarfactory.cpp" line="416"/>
@@ -35919,7 +35919,7 @@ p, li { white-space: pre-wrap; }
         <location filename="../src/ui/dock_widgets/ucs_list/lc_ucslistmodel.cpp" line="241"/>
         <location filename="../src/ui/dock_widgets/ucs_list/lc_ucslistmodel.cpp" line="253"/>
         <source>Ortho</source>
-        <translation>Orthopädie</translation>
+        <translation>Ortho</translation>
     </message>
     <message>
         <location filename="../src/ui/dock_widgets/ucs_list/lc_ucslistmodel.cpp" line="243"/>
@@ -35929,7 +35929,7 @@ p, li { white-space: pre-wrap; }
     <message>
         <location filename="../src/ui/dock_widgets/ucs_list/lc_ucslistmodel.cpp" line="246"/>
         <source>Right</source>
-        <translation>Richtig</translation>
+        <translation>Rechts</translation>
     </message>
     <message>
         <location filename="../src/ui/dock_widgets/ucs_list/lc_ucslistmodel.cpp" line="250"/>
@@ -35969,7 +35969,7 @@ p, li { white-space: pre-wrap; }
     <message>
         <location filename="../src/ui/dock_widgets/ucs_list/lc_ucslistmodel.cpp" line="333"/>
         <source>UCS: </source>
-        <translation>UCS:</translation>
+        <translation>BKS:</translation>
     </message>
     <message>
         <location filename="../src/ui/dock_widgets/ucs_list/lc_ucslistmodel.cpp" line="333"/>
@@ -36007,17 +36007,17 @@ p, li { white-space: pre-wrap; }
     <message>
         <location filename="../src/ui/dock_widgets/ucs_list/lc_ucslistwidget.ui" line="121"/>
         <source>Saves currently used coordinate system (it is usefull if UCS comes from saved view)</source>
-        <translation>Speichert derzeit verwendetes Koordinatensystem (es ist nützlich, wenn UCS aus gespeicherter Ansicht kommt)</translation>
+        <translation>Speichert derzeit verwendetes Koordinatensystem (es ist nützlich, wenn BKS aus gespeicherter Ansicht kommt)</translation>
     </message>
     <message>
         <location filename="../src/ui/dock_widgets/ucs_list/lc_ucslistwidget.ui" line="80"/>
         <source>Set UCS by ordinate dimension</source>
-        <translation>UCS nach Ordinate-Dimension einstellen</translation>
+        <translation>BKS nach Ordinatenbemaßung festlegen</translation>
     </message>
     <message>
         <location filename="../src/ui/dock_widgets/ucs_list/lc_ucslistwidget.ui" line="66"/>
         <source>Edit selected user coordinates name. No-name UCS are temporary and are not saved.</source>
-        <translation>Bearbeiten Sie den ausgewählten Benutzerkoordinatennamen. Der Name UCS ist vorübergehend und nicht gespeichert.</translation>
+        <translation>Bearbeiten Sie den ausgewählten Benutzerkoordinatennamen. Der Name BKS ist vorübergehend und nicht gespeichert.</translation>
     </message>
     <message>
         <location filename="../src/ui/dock_widgets/ucs_list/lc_ucslistwidget.ui" line="148"/>
@@ -36042,83 +36042,83 @@ p, li { white-space: pre-wrap; }
     <message>
         <location filename="../src/ui/dock_widgets/ucs_list/lc_ucslistwidget.cpp" line="350"/>
         <source>Delete All UCS</source>
-        <translation>Alle UCS löschen</translation>
+        <translation>Alle BKS löschen</translation>
     </message>
     <message>
         <location filename="../src/ui/dock_widgets/ucs_list/lc_ucslistwidget.cpp" line="351"/>
         <source>Are you sure to delete ALL UCS?
  Warning: this action can NOT be undone!</source>
-        <translation>Sind Sie sicher, ALLE UCS zu löschen?
+        <translation>Sind Sie sicher, ALLE BKS zu löschen?
 Warnung: Diese Aktion kann NICHT rückgängig gemacht werden!</translation>
     </message>
     <message>
         <location filename="../src/ui/dock_widgets/ucs_list/lc_ucslistwidget.cpp" line="367"/>
         <source>Delete UCS</source>
-        <translation>Löschen Sie UCS</translation>
+        <translation>Löschen Sie BKS</translation>
     </message>
     <message>
         <location filename="../src/ui/dock_widgets/ucs_list/lc_ucslistwidget.cpp" line="368"/>
         <source>Are you sure to delete UCS
  &quot;%1&quot;?
  Warning: this action can NOT be undone!</source>
-        <translation>Sind Sie sicher, UCS zu löschen
+        <translation>Sind Sie sicher, BKS zu löschen
 &quot;%1&quot;?
 Warnung: Diese Aktion kann NICHT rückgängig gemacht werden!</translation>
     </message>
     <message>
         <location filename="../src/ui/dock_widgets/ucs_list/lc_ucslistwidget.cpp" line="412"/>
         <source>Delete UCSs</source>
-        <translation>UCS löschen</translation>
+        <translation>BKS löschen</translation>
     </message>
     <message>
         <location filename="../src/ui/dock_widgets/ucs_list/lc_ucslistwidget.cpp" line="413"/>
         <source>Are you sure to delete UCS %1?
 Warning: this action can NOT be undone!</source>
-        <translation>Sind Sie sicher, UCS %1 zu löschen?
+        <translation>Sind Sie sicher, BKS %1 zu löschen?
 Warnung: Diese Aktion kann NICHT rückgängig gemacht werden!</translation>
     </message>
     <message>
         <location filename="../src/ui/dock_widgets/ucs_list/lc_ucslistwidget.cpp" line="478"/>
         <location filename="../src/ui/dock_widgets/ucs_list/lc_ucslistwidget.cpp" line="491"/>
         <source>Rename UCS</source>
-        <translation>UCS umbenennen</translation>
+        <translation>BKS umbenennen</translation>
     </message>
     <message>
         <location filename="../src/ui/dock_widgets/ucs_list/lc_ucslistwidget.cpp" line="479"/>
         <source>UCS name:</source>
-        <translation>UCS Name:</translation>
+        <translation>BKS Name:</translation>
     </message>
     <message>
         <location filename="../src/ui/dock_widgets/ucs_list/lc_ucslistwidget.cpp" line="492"/>
         <source>UCS with provided name already exists, select another one</source>
-        <translation>UCS mit bereitgestelltem Namen bereits vorhanden, wählen Sie eine andere</translation>
+        <translation>BKS mit bereitgestelltem Namen bereits vorhanden, wählen Sie eine andere</translation>
     </message>
     <message>
         <location filename="../src/ui/dock_widgets/ucs_list/lc_ucslistwidget.cpp" line="538"/>
         <location filename="../src/ui/dock_widgets/ucs_list/lc_ucslistwidget.cpp" line="548"/>
         <location filename="../src/ui/dock_widgets/ucs_list/lc_ucslistwidget.cpp" line="574"/>
         <source>&amp;Save UCS</source>
-        <translation>&gt; UCS</translation>
+        <translation>&gt; BKS</translation>
     </message>
     <message>
         <location filename="../src/ui/dock_widgets/ucs_list/lc_ucslistwidget.cpp" line="541"/>
         <source>&amp;Update UCS</source>
-        <translation>UCS aktualisieren</translation>
+        <translation>BKS aktualisieren</translation>
     </message>
     <message>
         <location filename="../src/ui/dock_widgets/ucs_list/lc_ucslistwidget.cpp" line="542"/>
         <source>R&amp;emove Selected UCSs</source>
-        <translation>R&amp;emove ausgewählte UCS</translation>
+        <translation>R&amp;emove ausgewählte BKS</translation>
     </message>
     <message>
         <location filename="../src/ui/dock_widgets/ucs_list/lc_ucslistwidget.cpp" line="555"/>
         <source>&amp;Apply UCS</source>
-        <translation>UCS anwenden</translation>
+        <translation>BKS anwenden</translation>
     </message>
     <message>
         <location filename="../src/ui/dock_widgets/ucs_list/lc_ucslistwidget.cpp" line="556"/>
         <source>&amp;Preview UCS</source>
-        <translation>&amp;Vorschau UCS</translation>
+        <translation>&amp;Vorschau BKS</translation>
     </message>
     <message>
         <location filename="../src/ui/dock_widgets/ucs_list/lc_ucslistwidget.cpp" line="559"/>
@@ -36128,13 +36128,13 @@ Warnung: Diese Aktion kann NICHT rückgängig gemacht werden!</translation>
     <message>
         <location filename="../src/ui/dock_widgets/ucs_list/lc_ucslistwidget.cpp" line="560"/>
         <source>R&amp;emove UCS</source>
-        <translation>UCS</translation>
+        <translation>BKS &amp;entfernen</translation>
     </message>
     <message>
         <location filename="../src/ui/dock_widgets/ucs_list/lc_ucslistwidget.cpp" line="565"/>
         <location filename="../src/ui/dock_widgets/ucs_list/lc_ucslistwidget.cpp" line="581"/>
         <source>Remove A&amp;ll UCSs</source>
-        <translation>A&amp;ll UCS entfernen</translation>
+        <translation>&amp;Alle BKS entfernen</translation>
     </message>
 </context>
 <context>
@@ -36163,7 +36163,7 @@ Warnung: Diese Aktion kann NICHT rückgängig gemacht werden!</translation>
     <message>
         <location filename="../src/ui/components/status_bar/lc_ucsstatewidget.ui" line="115"/>
         <source>Position of origin and angle of current UCS&apos;s in world coordinates.</source>
-        <translation>Position des Ursprungs und Winkels der aktuellen UCS in Weltkoordinaten.</translation>
+        <translation>Position des Ursprungs und Winkels der aktuellen BKS in Weltkoordinaten.</translation>
     </message>
 </context>
 <context>
@@ -36212,12 +36212,12 @@ Warnung: Diese Aktion kann NICHT rückgängig gemacht werden!</translation>
     <message>
         <location filename="../src/ui/main/init/lc_widgetfactory.cpp" line="137"/>
         <source>Polyline</source>
-        <translation>Polylin</translation>
+        <translation>Polylinie</translation>
     </message>
     <message>
         <location filename="../src/ui/main/init/lc_widgetfactory.cpp" line="139"/>
         <source>Dimension</source>
-        <translation>Abmessungen</translation>
+        <translation>Bemaßung</translation>
     </message>
     <message>
         <location filename="../src/ui/main/init/lc_widgetfactory.cpp" line="140"/>
@@ -36263,7 +36263,7 @@ Warnung: Diese Aktion kann NICHT rückgängig gemacht werden!</translation>
     <message>
         <location filename="../src/ui/main/init/lc_widgetfactory.cpp" line="135"/>
         <source>Spline</source>
-        <translation>Splinte</translation>
+        <translation>Spline</translation>
     </message>
     <message>
         <location filename="../src/ui/main/init/lc_widgetfactory.cpp" line="174"/>
@@ -36294,7 +36294,7 @@ Warnung: Diese Aktion kann NICHT rückgängig gemacht werden!</translation>
     <message>
         <location filename="../src/ui/main/init/lc_widgetfactory.cpp" line="224"/>
         <source>UCSs</source>
-        <translation>UCS</translation>
+        <translation>BKS</translation>
     </message>
     <message>
         <location filename="../src/ui/main/init/lc_widgetfactory.cpp" line="236"/>
@@ -36386,7 +36386,7 @@ Warnung: Diese Aktion kann NICHT rückgängig gemacht werden!</translation>
     <message>
         <location filename="../src/ui/main/init/lc_widgetfactory.cpp" line="542"/>
         <source>UCS Status</source>
-        <translation>UCS-Status</translation>
+        <translation>BKS-Status</translation>
     </message>
     <message>
         <location filename="../src/ui/main/init/lc_widgetfactory.cpp" line="543"/>
@@ -36572,7 +36572,7 @@ Warnung: Diese Aktion kann NICHT rückgängig gemacht werden!</translation>
     <message>
         <location filename="../src/ui/dialogs/settings/options_widget/lc_widgetoptionsdialog.ui" line="452"/>
         <source>If checked, buttons for picking values from drawing will be flat</source>
-        <translation>Wenn Sie geprüft werden, werden die Tasten für die Auswahl von Werten aus der Zeichnung flach sein</translation>
+        <translation>Wenn aktiviert, werden die Tasten für die Auswahl von Werten aus der Zeichnung flach sein</translation>
     </message>
     <message>
         <location filename="../src/ui/dialogs/settings/options_widget/lc_widgetoptionsdialog.ui" line="455"/>
@@ -36610,7 +36610,7 @@ Warnung: Diese Aktion kann NICHT rückgängig gemacht werden!</translation>
     <message>
         <location filename="../src/ui/dialogs/settings/options_widget/lc_widgetoptionsdialog.ui" line="785"/>
         <source>If not checked, dock areas can only contain a single row (horizontal or vertical) of dock widgets. If checked, the area occupied by a dock widget can be split in either direction to contain more dock widgets.</source>
-        <translation>Falls nicht geprüft, können die Docking-Bereiche nur eine einzelne Zeile (horizontal oder vertikal) der Docking-Widgets enthalten. Wenn überprüft, kann der Bereich, der von einem Dock-Widget besetzt wird, in beide Richtung aufgeteilt werden, um mehr Dock-Widgets enthalten.</translation>
+        <translation>Wenn nicht aktiviert, können die Docking-Bereiche nur eine einzelne Zeile (horizontal oder vertikal) der Docking-Widgets enthalten. Wenn überprüft, kann der Bereich, der von einem Dock-Widget besetzt wird, in beide Richtung aufgeteilt werden, um mehr Dock-Widgets enthalten.</translation>
     </message>
     <message>
         <location filename="../src/ui/dialogs/settings/options_widget/lc_widgetoptionsdialog.ui" line="788"/>
@@ -36676,7 +36676,7 @@ Warnung: Diese Aktion kann NICHT rückgängig gemacht werden!</translation>
     <message>
         <location filename="../src/ui/dialogs/settings/options_widget/lc_widgetoptionsdialog.cpp" line="423"/>
         <source>Icons overrides directory changed. Please restart the application to apply.</source>
-        <translation>Icons überschreiben Verzeichnis geändert. Bitte starten Sie die Bewerbung neu.</translation>
+        <translation>Verzeichnis für eigene Symbole geändert. Bitte starten Sie die Anwendung neu, um die Änderung zu übernehmen.</translation>
     </message>
 </context>
 <context>
@@ -36993,11 +36993,11 @@ Das Original wird in einem separaten Dokument geöffnet. Gemischte Kodierungen u
     </message>
     <message>
         <source>Right</source>
-        <translation>Richtig</translation>
+        <translation>Rechts</translation>
     </message>
     <message>
         <source>Intersection</source>
-        <translation>Abschnitt</translation>
+        <translation>Schnittpunkt</translation>
     </message>
     <message>
         <source>Use this only for known older R12–R2004 DXF files that contain UTF-8 text but declare the ANSI_1252 code page. This is not automatic encoding detection.
@@ -37431,7 +37431,7 @@ Das Original wird in einem separaten Dokument geöffnet. Gemischte Kodierungen u
     <message>
         <location filename="../src/ui/dock_widgets/command_line/qg_commandhistory.cpp" line="44"/>
         <source>Clear</source>
-        <translation>Entfernen</translation>
+        <translation>Leeren</translation>
     </message>
 </context>
 <context>
@@ -37560,17 +37560,17 @@ Das Original wird in einem separaten Dokument geöffnet. Gemischte Kodierungen u
     <message>
         <location filename="../src/ui/dialogs/entity/qg_dimensionlabeleditor.ui" line="94"/>
         <source>Symbol before dimensional text</source>
-        <translation>Symbol vor dem dimensionalen Text</translation>
+        <translation>Symbol vor dem Bemaßungstext</translation>
     </message>
     <message>
         <location filename="../src/ui/dialogs/entity/qg_dimensionlabeleditor.ui" line="62"/>
         <source>Superscript</source>
-        <translation>Superscript</translation>
+        <translation>Hochgestellt</translation>
     </message>
     <message>
         <location filename="../src/ui/dialogs/entity/qg_dimensionlabeleditor.ui" line="146"/>
         <source>Subscript</source>
-        <translation>Unterschrift</translation>
+        <translation>Tiefgestellt</translation>
     </message>
     <message>
         <location filename="../src/ui/dialogs/entity/qg_dimensionlabeleditor.ui" line="124"/>
@@ -37585,7 +37585,7 @@ Das Original wird in einem separaten Dokument geöffnet. Gemischte Kodierungen u
     <message>
         <location filename="../src/ui/dialogs/entity/qg_dimensionlabeleditor.ui" line="187"/>
         <source>Format of the dimension text, &lt;&gt; can be used as a placeholder for the dimension measurement value</source>
-        <translation>Format des Dimensionstextes, &lt;&gt; kann als Platzhalter für den Dimensionsmesswert verwendet werden</translation>
+        <translation>Format des Bemaßungstextes, &lt;&gt; kann als Platzhalter für den Bemaßungsmesswert verwendet werden</translation>
     </message>
     <message>
         <location filename="../src/ui/dialogs/entity/qg_dimensionlabeleditor.ui" line="200"/>
@@ -37678,7 +37678,7 @@ Dies verändert alle Elemente des Block rekursiv.</translation>
     <message>
         <location filename="../src/ui/dialogs/entity/qg_dlg_attributes.cpp" line="61"/>
         <source>Pen</source>
-        <translation>Bleistift</translation>
+        <translation>Stift</translation>
     </message>
 </context>
 <context>
@@ -37696,7 +37696,7 @@ Dies verändert alle Elemente des Block rekursiv.</translation>
     <message>
         <location filename="../src/ui/dialogs/entity/qg_dlg_hatch.ui" line="28"/>
         <source>Scale factor for hatch pattern</source>
-        <translation>Skalenfaktor für Lukenmuster</translation>
+        <translation>Skalierungsfaktor für das Schraffurmuster</translation>
     </message>
     <message>
         <location filename="../src/ui/dialogs/entity/qg_dlg_hatch.ui" line="35"/>
@@ -37711,12 +37711,12 @@ Dies verändert alle Elemente des Block rekursiv.</translation>
     <message>
         <location filename="../src/ui/dialogs/entity/qg_dlg_hatch.ui" line="55"/>
         <source>Rotation angle for the hatch</source>
-        <translation>Drehwinkel für die Luke</translation>
+        <translation>Drehwinkel der Schraffur</translation>
     </message>
     <message>
         <location filename="../src/ui/dialogs/entity/qg_dlg_hatch.ui" line="62"/>
         <source>If checked, solid will will be used instead of pattern hatch</source>
-        <translation>Wenn überprüft, wird fest anstelle der Musterluke verwendet werden</translation>
+        <translation>Wenn aktiviert, wird eine Volltonfüllung statt eines Schraffurmusters verwendet</translation>
     </message>
     <message>
         <location filename="../src/ui/dialogs/entity/qg_dlg_hatch.ui" line="65"/>
@@ -37726,7 +37726,7 @@ Dies verändert alle Elemente des Block rekursiv.</translation>
     <message>
         <location filename="../src/ui/dialogs/entity/qg_dlg_hatch.ui" line="72"/>
         <source>Pattern of hatch</source>
-        <translation>Muster der Luke</translation>
+        <translation>Schraffurmuster</translation>
     </message>
     <message>
         <location filename="../src/ui/dialogs/entity/qg_dlg_hatch.ui" line="95"/>
@@ -37736,7 +37736,7 @@ Dies verändert alle Elemente des Block rekursiv.</translation>
     <message>
         <location filename="../src/ui/dialogs/entity/qg_dlg_hatch.ui" line="101"/>
         <source>If enabled, preview of hatch pattern will be shown below</source>
-        <translation>Wenn aktiviert, wird die Vorschau des Lukenmusters unten angezeigt</translation>
+        <translation>Wenn aktiviert, wird unten eine Vorschau des Schraffurmusters angezeigt</translation>
     </message>
     <message>
         <location filename="../src/ui/dialogs/entity/qg_dlg_hatch.ui" line="104"/>
@@ -37746,7 +37746,7 @@ Dies verändert alle Elemente des Block rekursiv.</translation>
     <message>
         <location filename="../src/ui/dialogs/entity/qg_dlg_hatch.ui" line="117"/>
         <source>Area</source>
-        <translation>Gebiet</translation>
+        <translation>Fläche</translation>
     </message>
     <message>
         <location filename="../src/ui/dialogs/entity/qg_dlg_hatch.ui" line="124"/>
@@ -37872,7 +37872,7 @@ Dies verändert alle Elemente des Block rekursiv.</translation>
     <message>
         <location filename="../src/ui/dialogs/entity/qg_dlg_mtext.ui" line="144"/>
         <source>If checked, default line spacing will be used</source>
-        <translation>Wird geprüft, wird der Standardzeilenabstand verwendet</translation>
+        <translation>Wenn aktiviert, wird der Standardzeilenabstand verwendet</translation>
     </message>
     <message>
         <location filename="../src/ui/dialogs/entity/qg_dlg_mtext.ui" line="192"/>
@@ -38637,7 +38637,7 @@ Dies verändert alle Elemente des Block rekursiv.</translation>
     <message>
         <location filename="../src/ui/dialogs/entity/qg_dlg_mtext.cpp" line="250"/>
         <source>Pen</source>
-        <translation>Bleistift</translation>
+        <translation>Stift</translation>
     </message>
 </context>
 <context>
@@ -38816,17 +38816,17 @@ Dies verändert alle Elemente des Block rekursiv.</translation>
     <message>
         <location filename="../src/ui/dialogs/settings/options_drawing/qg_dlgoptionsdrawing.cpp" line="627"/>
         <source>Dimension style editing - </source>
-        <translation>Dimension Style Editing -</translation>
+        <translation>Bemaßungsstil bearbeiten - </translation>
     </message>
     <message>
         <location filename="../src/ui/dialogs/settings/options_drawing/qg_dlgoptionsdrawing.cpp" line="651"/>
         <source>Rename Dimension Style</source>
-        <translation>Dimensionsstil umbenennen</translation>
+        <translation>Bemaßungsstil umbenennen</translation>
     </message>
     <message>
         <location filename="../src/ui/dialogs/settings/options_drawing/qg_dlgoptionsdrawing.cpp" line="652"/>
         <source>Enter new unique name of dimension style (was &quot;%1&quot;):</source>
-        <translation>Geben Sie neuen einzigartigen Namen des Dimensionsstils ein (was &quot;%1&quot;):</translation>
+        <translation>Neuen eindeutigen Namen für den Bemaßungsstil eingeben (bisher „%1“):</translation>
     </message>
     <message>
         <location filename="../src/ui/dialogs/settings/options_drawing/qg_dlgoptionsdrawing.cpp" line="671"/>
@@ -38834,27 +38834,27 @@ Dies verändert alle Elemente des Block rekursiv.</translation>
         <location filename="../src/ui/dialogs/settings/options_drawing/qg_dlgoptionsdrawing.cpp" line="692"/>
         <location filename="../src/ui/dialogs/settings/options_drawing/qg_dlgoptionsdrawing.cpp" line="699"/>
         <source>Removing Dimension Style</source>
-        <translation>Entfernen Dimension Stil</translation>
+        <translation>Bemaßungsstil entfernen</translation>
     </message>
     <message>
         <location filename="../src/ui/dialogs/settings/options_drawing/qg_dlgoptionsdrawing.cpp" line="672"/>
         <source>Can&apos;t delete last dimension style. At least one should be present! </source>
-        <translation>Kann den letzten Dimensionsstil nicht löschen. Wenigstens sollte man anwesend sein!</translation>
+        <translation>Kann den letzten Bemaßungsstil nicht löschen. Wenigstens sollte man anwesend sein!</translation>
     </message>
     <message>
         <location filename="../src/ui/dialogs/settings/options_drawing/qg_dlgoptionsdrawing.cpp" line="685"/>
         <source>Can&apos;t delete dimension style as it&apos;s children is used in drawing. Only unused style may be deleted.</source>
-        <translation>Kann Dimensionsstil nicht löschen, da Kinder in der Zeichnung verwendet werden. Nur ungenutzter Stil kann gelöscht werden.</translation>
+        <translation>Kann Bemaßungsstil nicht löschen, da Kinder in der Zeichnung verwendet werden. Nur ungenutzter Stil kann gelöscht werden.</translation>
     </message>
     <message>
         <location filename="../src/ui/dialogs/settings/options_drawing/qg_dlgoptionsdrawing.cpp" line="693"/>
         <source>Are you sure you want to remove the dimension style &quot;%1&quot; together with child styles?</source>
-        <translation>Sind Sie sicher, dass Sie den Dimensionsstil &quot;%1&quot; zusammen mit Kinderstilen entfernen möchten?</translation>
+        <translation>Sind Sie sicher, dass Sie den Bemaßungsstil &quot;%1&quot; zusammen mit Kinderstilen entfernen möchten?</translation>
     </message>
     <message>
         <location filename="../src/ui/dialogs/settings/options_drawing/qg_dlgoptionsdrawing.cpp" line="700"/>
         <source>Are you sure you want to remove the dimension style &quot;%1&quot;?</source>
-        <translation>Bist du sicher, dass du den Dimensionsstil &quot;%1&quot; entfernen willst?</translation>
+        <translation>Bist du sicher, dass du den Bemaßungsstil &quot;%1&quot; entfernen willst?</translation>
     </message>
     <message>
         <location filename="../src/ui/dialogs/settings/options_drawing/qg_dlgoptionsdrawing.cpp" line="936"/>
@@ -38867,7 +38867,7 @@ Dies verändert alle Elemente des Block rekursiv.</translation>
     <message>
         <location filename="../src/ui/dialogs/settings/options_drawing/qg_dlgoptionsdrawing.cpp" line="1215"/>
         <source>VOID</source>
-        <translation>BEGRÜNDUNG</translation>
+        <translation>VOID</translation>
     </message>
     <message>
         <location filename="../src/ui/dialogs/settings/options_drawing/qg_dlgoptionsdrawing.cpp" line="1218"/>
@@ -38877,12 +38877,12 @@ Dies verändert alle Elemente des Block rekursiv.</translation>
     <message>
         <location filename="../src/ui/dialogs/settings/options_drawing/qg_dlgoptionsdrawing.cpp" line="1222"/>
         <source>DOUBLE</source>
-        <translation>TEIL</translation>
+        <translation>DOUBLE</translation>
     </message>
     <message>
         <location filename="../src/ui/dialogs/settings/options_drawing/qg_dlgoptionsdrawing.cpp" line="1226"/>
         <source>STRING</source>
-        <translation>STRUKTUR</translation>
+        <translation>STRING</translation>
     </message>
     <message>
         <location filename="../src/ui/dialogs/settings/options_drawing/qg_dlgoptionsdrawing.cpp" line="1230"/>
@@ -39008,7 +39008,7 @@ Dies verändert alle Elemente des Block rekursiv.</translation>
     <message>
         <location filename="../src/ui/dialogs/settings/options_drawing/qg_dlgoptionsdrawing.ui" line="2013"/>
         <source>Splines</source>
-        <translation>Sprit</translation>
+        <translation>Splines</translation>
     </message>
     <message>
         <location filename="../src/ui/dialogs/settings/options_drawing/qg_dlgoptionsdrawing.ui" line="2056"/>
@@ -39131,7 +39131,7 @@ Dies verändert alle Elemente des Block rekursiv.</translation>
     <message>
         <location filename="../src/ui/dialogs/settings/options_drawing/qg_dlgoptionsdrawing.ui" line="576"/>
         <source>Zero base angle relative to the current user coordinate system. Affects polar coordinates input, snap to angle. 0.0 is 3pm.</source>
-        <translation>Null-Basiswinkel relativ zum aktuellen Benutzerkoordinatensystem. Stellt polare Koordinaten ein, schnappen Sie sich. 0,0 ist 3pm.</translation>
+        <translation>Nullwinkel relativ zum aktuellen Benutzerkoordinatensystem. Wirkt sich auf die Eingabe polarer Koordinaten und den Winkelfang aus. 0,0 entspricht 3 Uhr.</translation>
     </message>
     <message>
         <location filename="../src/ui/dialogs/settings/options_drawing/qg_dlgoptionsdrawing.ui" line="586"/>
@@ -39181,12 +39181,12 @@ Dies verändert alle Elemente des Block rekursiv.</translation>
     <message>
         <location filename="../src/ui/dialogs/settings/options_drawing/qg_dlgoptionsdrawing.ui" line="804"/>
         <source>If checked, grid will be shown for this drawing</source>
-        <translation>Wird geprüft, wird für diese Zeichnung das Raster angezeigt</translation>
+        <translation>Wenn aktiviert, wird für diese Zeichnung das Raster angezeigt</translation>
     </message>
     <message>
         <location filename="../src/ui/dialogs/settings/options_drawing/qg_dlgoptionsdrawing.ui" line="826"/>
         <source>Top isometric grid</source>
-        <translation>Top isometrische Gitter</translation>
+        <translation>Oberes isometrisches Raster</translation>
     </message>
     <message>
         <location filename="../src/ui/dialogs/settings/options_drawing/qg_dlgoptionsdrawing.ui" line="829"/>
@@ -39201,7 +39201,7 @@ Dies verändert alle Elemente des Block rekursiv.</translation>
     <message>
         <location filename="../src/ui/dialogs/settings/options_drawing/qg_dlgoptionsdrawing.ui" line="858"/>
         <source>Draw Grid:</source>
-        <translation>Gitter zeichnen:</translation>
+        <translation>Raster zeichnen:</translation>
     </message>
     <message>
         <location filename="../src/ui/dialogs/settings/options_drawing/qg_dlgoptionsdrawing.ui" line="865"/>
@@ -39383,7 +39383,7 @@ Dies verändert alle Elemente des Block rekursiv.</translation>
     <message>
         <location filename="../src/ui/dialogs/settings/options_drawing/qg_dlgoptionsdrawing.ui" line="1798"/>
         <source>Dimensions</source>
-        <translation>Abmessungen</translation>
+        <translation>Bemaßungen</translation>
     </message>
     <message>
         <location filename="../src/ui/dialogs/settings/options_drawing/qg_dlgoptionsdrawing.ui" line="1810"/>
@@ -39413,17 +39413,17 @@ Dies verändert alle Elemente des Block rekursiv.</translation>
     <message>
         <location filename="../src/ui/dialogs/settings/options_drawing/qg_dlgoptionsdrawing.ui" line="1877"/>
         <source>Marks style as active one. Active style will be used during creation of dimensions.</source>
-        <translation>Marks Stil als aktiv. Aktiver Stil wird bei der Erstellung von Dimensionen verwendet.</translation>
+        <translation>Marks Stil als aktiv. Aktiver Stil wird bei der Erstellung von Bemaßungen verwendet.</translation>
     </message>
     <message>
         <location filename="../src/ui/dialogs/settings/options_drawing/qg_dlgoptionsdrawing.ui" line="1904"/>
         <source>Export</source>
-        <translation>Ausfuhr</translation>
+        <translation>Exportieren</translation>
     </message>
     <message>
         <location filename="../src/ui/dialogs/settings/options_drawing/qg_dlgoptionsdrawing.ui" line="1918"/>
         <source>Import</source>
-        <translation>Einfuhr</translation>
+        <translation>Importieren</translation>
     </message>
     <message>
         <location filename="../src/ui/dialogs/settings/options_drawing/qg_dlgoptionsdrawing.ui" line="1963"/>
@@ -39438,7 +39438,7 @@ Dies verändert alle Elemente des Block rekursiv.</translation>
     <message>
         <location filename="../src/ui/dialogs/settings/options_drawing/qg_dlgoptionsdrawing.ui" line="1986"/>
         <source>If checked, used non-default arrow blocks will be added during drawing&apos;s saving. Embedding arrow blocks is needed for drawings that are later opened in AutoCAD.  This check may be unset if all editing is performed in FableCAD. </source>
-        <translation>Wenn überprüft, verwendet nicht-Standard Pfeilblöcke werden während der Zeichnungsersparnis hinzugefügt. Die Einbettung von Pfeilblöcken ist für Zeichnungen erforderlich, die später in AutoCAD geöffnet werden. Diese Überprüfung kann nicht erfolgen, wenn alle Bearbeitungen in FableCAD durchgeführt werden.</translation>
+        <translation>Wenn aktiviert, verwendet nicht-Standard Pfeilblöcke werden während der Zeichnungsersparnis hinzugefügt. Die Einbettung von Pfeilblöcken ist für Zeichnungen erforderlich, die später in AutoCAD geöffnet werden. Diese Überprüfung kann nicht erfolgen, wenn alle Bearbeitungen in FableCAD durchgeführt werden.</translation>
     </message>
     <message>
         <location filename="../src/ui/dialogs/settings/options_drawing/qg_dlgoptionsdrawing.ui" line="1989"/>
@@ -39448,7 +39448,7 @@ Dies verändert alle Elemente des Block rekursiv.</translation>
     <message>
         <location filename="../src/ui/dialogs/settings/options_drawing/qg_dlgoptionsdrawing.ui" line="2069"/>
         <source>Lines</source>
-        <translation>Zeilen</translation>
+        <translation>Linien</translation>
     </message>
     <message>
         <location filename="../src/ui/dialogs/settings/options_drawing/qg_dlgoptionsdrawing.ui" line="2075"/>
@@ -39475,7 +39475,7 @@ Dies verändert alle Elemente des Block rekursiv.</translation>
     <message>
         <location filename="../src/ui/dialogs/settings/options_drawing/qg_dlgoptionsdrawing.ui" line="2101"/>
         <source>Square</source>
-        <translation>Platz</translation>
+        <translation>Quadrat</translation>
     </message>
     <message>
         <location filename="../src/ui/dialogs/settings/options_drawing/qg_dlgoptionsdrawing.ui" line="2109"/>
@@ -39490,7 +39490,7 @@ Dies verändert alle Elemente des Block rekursiv.</translation>
     <message>
         <location filename="../src/ui/dialogs/settings/options_drawing/qg_dlgoptionsdrawing.ui" line="2135"/>
         <source>Flat</source>
-        <translation>Flachs</translation>
+        <translation>Flach</translation>
     </message>
     <message>
         <location filename="../src/ui/dialogs/settings/options_drawing/qg_dlgoptionsdrawing.ui" line="3245"/>
@@ -39991,7 +39991,7 @@ Dies verändert alle Elemente des Block rekursiv.</translation>
     <message>
         <location filename="../src/ui/dialogs/settings/options_general/qg_dlgoptionsgeneral.ui" line="5267"/>
         <source>RIght Isometric Grid</source>
-        <translation>Rechtes isometrisches Gitter</translation>
+        <translation>Rechtes isometrisches Raster</translation>
     </message>
     <message>
         <location filename="../src/ui/dialogs/settings/options_general/qg_dlgoptionsgeneral.ui" line="5205"/>
@@ -40044,12 +40044,12 @@ Dies verändert alle Elemente des Block rekursiv.</translation>
     <message>
         <location filename="../src/ui/dialogs/settings/options_general/qg_dlgoptionsgeneral.ui" line="4829"/>
         <source>Active preview&apos;s explanatory entity&apos;s Color:</source>
-        <translation>Farbe der erklärenden Einheit der aktiven Vorschau:</translation>
+        <translation>Farbe der Hilfsobjekte der aktiven Vorschau:</translation>
     </message>
     <message>
         <location filename="../src/ui/dialogs/settings/options_general/qg_dlgoptionsgeneral.ui" line="4882"/>
         <source>Preview&apos;s explanatory entity&apos;s Color:</source>
-        <translation>Die Farbe der erklärenden Einheit der Vorschau:</translation>
+        <translation>Farbe der Hilfsobjekte der Vorschau:</translation>
     </message>
     <message>
         <location filename="../src/ui/dialogs/settings/options_general/qg_dlgoptionsgeneral.ui" line="3725"/>
@@ -40084,7 +40084,7 @@ Dies verändert alle Elemente des Block rekursiv.</translation>
     <message>
         <location filename="../src/ui/dialogs/settings/options_general/qg_dlgoptionsgeneral.ui" line="5450"/>
         <source>If checked, the icon for current action will be shown in options toolbar before action&apos;s options</source>
-        <translation>Wenn überprüft, wird das Symbol für die aktuelle Aktion in der Options-Toolleiste angezeigt, bevor die Optionen der Aktion</translation>
+        <translation>Wenn aktiviert, wird das Symbol für die aktuelle Aktion in der Options-Toolleiste angezeigt, bevor die Optionen der Aktion</translation>
     </message>
     <message>
         <location filename="../src/ui/dialogs/settings/options_general/qg_dlgoptionsgeneral.ui" line="5453"/>
@@ -40114,7 +40114,7 @@ Dies verändert alle Elemente des Block rekursiv.</translation>
     <message>
         <location filename="../src/ui/dialogs/settings/options_general/qg_dlgoptionsgeneral.ui" line="5785"/>
         <source>If checked, prompt messages of actions will be also shown in bottom statusbar</source>
-        <translation>Wenn Sie geprüft werden, werden in der unteren Statusleiste auch Eingabeaufforderungen angezeigt</translation>
+        <translation>Wenn aktiviert, werden in der unteren Statusleiste auch Eingabeaufforderungen angezeigt</translation>
     </message>
     <message>
         <location filename="../src/ui/dialogs/settings/options_general/qg_dlgoptionsgeneral.ui" line="5791"/>
@@ -40124,7 +40124,7 @@ Dies verändert alle Elemente des Block rekursiv.</translation>
     <message>
         <location filename="../src/ui/dialogs/settings/options_general/qg_dlgoptionsgeneral.ui" line="5376"/>
         <source>If checked, new drawing will be created with grid disabled</source>
-        <translation>Wenn überprüft, wird neue Zeichnung mit Netz deaktiviert erstellt</translation>
+        <translation>Wenn aktiviert, werden neue Zeichnungen mit ausgeschaltetem Raster erstellt</translation>
     </message>
     <message>
         <location filename="../src/ui/dialogs/settings/options_general/qg_dlgoptionsgeneral.ui" line="5379"/>
@@ -40283,7 +40283,7 @@ Dies verändert alle Elemente des Block rekursiv.</translation>
     <message>
         <location filename="../src/ui/dialogs/settings/options_general/qg_dlgoptionsgeneral.cpp" line="1329"/>
         <source>Select Hatch Patterns Folder</source>
-        <translation>Wählen Sie Luke Muster Ordner</translation>
+        <translation>Ordner für Schraffurmuster wählen</translation>
     </message>
     <message>
         <location filename="../src/ui/dialogs/settings/options_general/qg_dlgoptionsgeneral.cpp" line="1336"/>
@@ -40303,7 +40303,7 @@ Dies verändert alle Elemente des Block rekursiv.</translation>
     <message>
         <location filename="../src/ui/dialogs/settings/options_general/qg_dlgoptionsgeneral.ui" line="1064"/>
         <source>Minimal Grid Spacing (p&amp;x):</source>
-        <translation>Minimaler Gitterabstand (p&amp;x)</translation>
+        <translation>Minimaler Rasterabstand (p&amp;x)</translation>
     </message>
     <message>
         <location filename="../src/ui/dialogs/settings/options_general/qg_dlgoptionsgeneral.ui" line="4753"/>
@@ -40348,17 +40348,17 @@ Dies verändert alle Elemente des Block rekursiv.</translation>
     <message>
         <location filename="../src/ui/dialogs/settings/options_general/qg_dlgoptionsgeneral.ui" line="1571"/>
         <source>Snap</source>
-        <translation>Schnapper</translation>
+        <translation>Fang</translation>
     </message>
     <message>
         <location filename="../src/ui/dialogs/settings/options_general/qg_dlgoptionsgeneral.ui" line="1606"/>
         <source>If checked, snap indicator will be shown</source>
-        <translation>Wird geprüft, wird der Snap-Indikator angezeigt</translation>
+        <translation>Wenn aktiviert, wird die Fanganzeige eingeblendet</translation>
     </message>
     <message>
         <location filename="../src/ui/dialogs/settings/options_general/qg_dlgoptionsgeneral.ui" line="1766"/>
         <source>Type of snap lines indicator</source>
-        <translation>Art der Schnapplinienanzeige</translation>
+        <translation>Art der Fanglinienanzeige</translation>
     </message>
     <message>
         <location filename="../src/ui/dialogs/settings/options_general/qg_dlgoptionsgeneral.ui" line="1773"/>
@@ -40368,12 +40368,12 @@ Dies verändert alle Elemente des Block rekursiv.</translation>
     <message>
         <location filename="../src/ui/dialogs/settings/options_general/qg_dlgoptionsgeneral.ui" line="1778"/>
         <source>Crosshair</source>
-        <translation>Kreuzhaar</translation>
+        <translation>Fadenkreuz</translation>
     </message>
     <message>
         <location filename="../src/ui/dialogs/settings/options_general/qg_dlgoptionsgeneral.ui" line="1783"/>
         <source>Spiderweb</source>
-        <translation>Spinnen</translation>
+        <translation>Spinnennetz</translation>
     </message>
     <message>
         <location filename="../src/ui/dialogs/settings/options_general/qg_dlgoptionsgeneral.ui" line="1609"/>
@@ -40384,7 +40384,7 @@ Dies verändert alle Elemente des Block rekursiv.</translation>
     <message>
         <location filename="../src/ui/dialogs/settings/options_general/qg_dlgoptionsgeneral.ui" line="1583"/>
         <source>Color for snap lines indicator</source>
-        <translation>Farbe für Schnapplinienanzeige</translation>
+        <translation>Farbe für Fanglinienanzeige</translation>
     </message>
     <message>
         <location filename="../src/ui/dialogs/settings/options_general/qg_dlgoptionsgeneral.ui" line="280"/>
@@ -40433,7 +40433,7 @@ Dies verändert alle Elemente des Block rekursiv.</translation>
     <message>
         <location filename="../src/ui/dialogs/settings/options_general/qg_dlgoptionsgeneral.ui" line="1736"/>
         <source>Type of line to draw snap indicator</source>
-        <translation>Art der Linie, um Snap-Indikator zu zeichnen</translation>
+        <translation>Art der Linie, um Fanganzeige zu zeichnen</translation>
     </message>
     <message>
         <location filename="../src/ui/dialogs/settings/options_general/qg_dlgoptionsgeneral.ui" line="1743"/>
@@ -40443,12 +40443,12 @@ Dies verändert alle Elemente des Block rekursiv.</translation>
     <message>
         <location filename="../src/ui/dialogs/settings/options_general/qg_dlgoptionsgeneral.ui" line="1750"/>
         <source>Width of line for snap indicator</source>
-        <translation>Breite der Linie für Schnappanzeige</translation>
+        <translation>Breite der Linie für Fanganzeige</translation>
     </message>
     <message>
         <location filename="../src/ui/dialogs/settings/options_general/qg_dlgoptionsgeneral.ui" line="1726"/>
         <source>If checked, a shap for snap will be drawn</source>
-        <translation>Wenn überprüft, wird ein Schiefer für Snap gezogen</translation>
+        <translation>Wenn aktiviert, wird eine Form für den Fang gezeichnet</translation>
     </message>
     <message>
         <location filename="../src/ui/dialogs/settings/options_general/qg_dlgoptionsgeneral.ui" line="1729"/>
@@ -40458,7 +40458,7 @@ Dies verändert alle Elemente des Block rekursiv.</translation>
     <message>
         <location filename="../src/ui/dialogs/settings/options_general/qg_dlgoptionsgeneral.ui" line="1656"/>
         <source>Type of snap indicator shape</source>
-        <translation>Art der Schnappanzeige Form</translation>
+        <translation>Art der Fanganzeige Form</translation>
     </message>
     <message>
         <location filename="../src/ui/dialogs/settings/options_general/qg_dlgoptionsgeneral.ui" line="1663"/>
@@ -40473,7 +40473,7 @@ Dies verändert alle Elemente des Block rekursiv.</translation>
     <message>
         <location filename="../src/ui/dialogs/settings/options_general/qg_dlgoptionsgeneral.ui" line="1673"/>
         <source>Square</source>
-        <translation>Platz</translation>
+        <translation>Quadrat</translation>
     </message>
     <message>
         <location filename="../src/ui/dialogs/settings/options_general/qg_dlgoptionsgeneral.ui" line="1678"/>
@@ -40543,17 +40543,17 @@ Dies verändert alle Elemente des Block rekursiv.</translation>
     <message>
         <location filename="../src/ui/dialogs/settings/options_general/qg_dlgoptionsgeneral.ui" line="1807"/>
         <source>If checked, cursor will be hidden during snapping</source>
-        <translation>Wenn überprüft, Cursor wird beim Snapping versteckt</translation>
+        <translation>Wenn aktiviert, wird der Cursor beim Fangen ausgeblendet</translation>
     </message>
     <message>
         <location filename="../src/ui/dialogs/settings/options_general/qg_dlgoptionsgeneral.ui" line="1817"/>
         <source>If checked, snap options (middle, distance) will be shown in snap toolbar instead of tool properties toolbar</source>
-        <translation>Wenn überprüft, werden Snap-Optionen (Mitte, Distanz) in Snap-Toolbar anstelle von Werkzeugeigenschaften Symbolleiste angezeigt</translation>
+        <translation>Wenn aktiviert, werden die Fangoptionen (Mitte, Abstand) in der Fang-Werkzeugleiste statt in der Werkzeugeigenschaften-Leiste angezeigt</translation>
     </message>
     <message>
         <location filename="../src/ui/dialogs/settings/options_general/qg_dlgoptionsgeneral.ui" line="1820"/>
         <source>Show snap options in Snap Selection Toolbar</source>
-        <translation>Snap-Optionen anzeigen in Snap Selection Toolbar</translation>
+        <translation>Fangoptionen anzeigen in Snap Selection Toolbar</translation>
     </message>
     <message>
         <location filename="../src/ui/dialogs/settings/options_general/qg_dlgoptionsgeneral.ui" line="745"/>
@@ -40568,17 +40568,17 @@ Dies verändert alle Elemente des Block rekursiv.</translation>
     <message>
         <location filename="../src/ui/dialogs/settings/options_general/qg_dlgoptionsgeneral.ui" line="809"/>
         <source>Color of end handle for entity</source>
-        <translation>Farbe des Endgriffs für Entität</translation>
+        <translation>Farbe des Endgriffs für Objekt</translation>
     </message>
     <message>
         <location filename="../src/ui/dialogs/settings/options_general/qg_dlgoptionsgeneral.ui" line="771"/>
         <source>Color for start handle of entity</source>
-        <translation>Farbe für Startgriff der Einheit</translation>
+        <translation>Farbe des Startgriffs eines Objekts</translation>
     </message>
     <message>
         <location filename="../src/ui/dialogs/settings/options_general/qg_dlgoptionsgeneral.ui" line="854"/>
         <source>Color of non-endpoint handle of entity</source>
-        <translation>Farbe des Nichtendpunktgriffs der Einheit</translation>
+        <translation>Farbe der Griffe eines Objekts, die keine Endpunkte sind</translation>
     </message>
     <message>
         <location filename="../src/ui/dialogs/settings/options_general/qg_dlgoptionsgeneral.ui" line="847"/>
@@ -40789,7 +40789,7 @@ Dies verändert alle Elemente des Block rekursiv.</translation>
     <message>
         <location filename="../src/ui/dialogs/settings/options_general/qg_dlgoptionsgeneral.ui" line="1298"/>
         <source>Color for Meta Grid lines if grid drawn by points</source>
-        <translation>Farbe für Meta Grid Linien, wenn Gitter durch Punkte gezogen</translation>
+        <translation>Farbe für Meta Grid Linien, wenn Raster durch Punkte gezogen</translation>
     </message>
     <message>
         <location filename="../src/ui/dialogs/settings/options_general/qg_dlgoptionsgeneral.ui" line="1316"/>
@@ -40805,7 +40805,7 @@ Dies verändert alle Elemente des Block rekursiv.</translation>
     <message>
         <location filename="../src/ui/dialogs/settings/options_general/qg_dlgoptionsgeneral.ui" line="1462"/>
         <source>Width of grid lines</source>
-        <translation>Breite der Gitterlinien</translation>
+        <translation>Breite der Rasterlinien</translation>
     </message>
     <message>
         <location filename="../src/ui/dialogs/settings/options_general/qg_dlgoptionsgeneral.ui" line="1478"/>
@@ -40815,17 +40815,17 @@ Dies verändert alle Elemente des Block rekursiv.</translation>
     <message>
         <location filename="../src/ui/dialogs/settings/options_general/qg_dlgoptionsgeneral.ui" line="1485"/>
         <source>Color for grid lines</source>
-        <translation>Farbe für Gitterlinien</translation>
+        <translation>Farbe für Rasterlinien</translation>
     </message>
     <message>
         <location filename="../src/ui/dialogs/settings/options_general/qg_dlgoptionsgeneral.ui" line="1365"/>
         <source>Type of Meta Grid lines if grid is drawn by lines</source>
-        <translation>Art der Meta-Grid-Linien, wenn Gitter durch Linien gezogen wird</translation>
+        <translation>Art der Meta-Grid-Linien, wenn Raster durch Linien gezogen wird</translation>
     </message>
     <message>
         <location filename="../src/ui/dialogs/settings/options_general/qg_dlgoptionsgeneral.ui" line="1372"/>
         <source>Width of Meta Grid lines if grid is drawn by lines</source>
-        <translation>Breite der Meta-Grid-Linien, wenn Gitter durch Linien gezogen wird</translation>
+        <translation>Breite der Meta-Grid-Linien, wenn Raster durch Linien gezogen wird</translation>
     </message>
     <message>
         <location filename="../src/ui/dialogs/settings/options_general/qg_dlgoptionsgeneral.ui" line="1402"/>
@@ -40860,7 +40860,7 @@ Dies verändert alle Elemente des Block rekursiv.</translation>
     <message>
         <location filename="../src/ui/dialogs/settings/options_general/qg_dlgoptionsgeneral.ui" line="3418"/>
         <source>If checked, axises will be inifinite lines</source>
-        <translation>Wenn überprüft, Achsen werden unifinite Linien sein</translation>
+        <translation>Wenn aktiviert, Achsen werden unifinite Linien sein</translation>
     </message>
     <message>
         <location filename="../src/ui/dialogs/settings/options_general/qg_dlgoptionsgeneral.ui" line="3421"/>
@@ -40944,12 +40944,12 @@ Dies verändert alle Elemente des Block rekursiv.</translation>
     <message>
         <location filename="../src/ui/dialogs/settings/options_general/qg_dlgoptionsgeneral.ui" line="962"/>
         <source>If checked, grid wil be drawn</source>
-        <translation>Wenn überprüft, Raster wil gezogen werden</translation>
+        <translation>Wenn aktiviert, Raster wil gezogen werden</translation>
     </message>
     <message>
         <location filename="../src/ui/dialogs/settings/options_general/qg_dlgoptionsgeneral.ui" line="1054"/>
         <source>If checked, grid will not be adjusted to current units of drawing</source>
-        <translation>Wenn überprüft, wird das Raster nicht auf aktuelle Zeicheneinheiten eingestellt</translation>
+        <translation>Wenn aktiviert, wird das Raster nicht auf aktuelle Zeicheneinheiten eingestellt</translation>
     </message>
     <message>
         <location filename="../src/ui/dialogs/settings/options_general/qg_dlgoptionsgeneral.ui" line="1057"/>
@@ -40959,22 +40959,22 @@ Dies verändert alle Elemente des Block rekursiv.</translation>
     <message>
         <location filename="../src/ui/dialogs/settings/options_general/qg_dlgoptionsgeneral.ui" line="1005"/>
         <source>If checked, grid will not be drawn within view pan by mouse operation</source>
-        <translation>Wenn überprüft, wird das Raster nicht innerhalb der Ansichtsschale durch Mausbetrieb gezogen</translation>
+        <translation>Wenn aktiviert, wird das Raster nicht innerhalb der Ansichtsschale durch Mausbetrieb gezogen</translation>
     </message>
     <message>
         <location filename="../src/ui/dialogs/settings/options_general/qg_dlgoptionsgeneral.ui" line="1008"/>
         <source>Don&apos;t draw grid on panning</source>
-        <translation>Ziehen Sie kein Gitter auf Panning</translation>
+        <translation>Raster beim Verschieben nicht zeichnen</translation>
     </message>
     <message>
         <location filename="../src/ui/dialogs/settings/options_general/qg_dlgoptionsgeneral.ui" line="1044"/>
         <source>If checked, Meta Grid lines will be drawn on top of grid. Simple grid is faster yet is less visually lean.</source>
-        <translation>Wenn überprüft, werden Meta Grid-Linien auf dem Raster gezeichnet. Einfaches Raster ist schneller aber ist weniger visuell schlank.</translation>
+        <translation>Wenn aktiviert, werden Meta Grid-Linien auf dem Raster gezeichnet. Einfaches Raster ist schneller aber ist weniger visuell schlank.</translation>
     </message>
     <message>
         <location filename="../src/ui/dialogs/settings/options_general/qg_dlgoptionsgeneral.ui" line="1096"/>
         <source>Minimal spacing between grid until grid rescale</source>
-        <translation>Minimaler Abstand zwischen Gitter bis Gitterreskala</translation>
+        <translation>Minimaler Rasterabstand, bevor das Raster neu skaliert wird</translation>
     </message>
     <message>
         <location filename="../src/ui/dialogs/settings/options_general/qg_dlgoptionsgeneral.ui" line="1031"/>
@@ -40984,12 +40984,12 @@ Dies verändert alle Elemente des Block rekursiv.</translation>
     <message>
         <location filename="../src/ui/dialogs/settings/options_general/qg_dlgoptionsgeneral.ui" line="1036"/>
         <source>Lines</source>
-        <translation>Zeilen</translation>
+        <translation>Linien</translation>
     </message>
     <message>
         <location filename="../src/ui/dialogs/settings/options_general/qg_dlgoptionsgeneral.ui" line="982"/>
         <source>If checked, the grid will be scalled automatically</source>
-        <translation>Wenn überprüft, wird das Raster automatisch s genannt</translation>
+        <translation>Wenn aktiviert, wird das Raster automatisch s genannt</translation>
     </message>
     <message>
         <location filename="../src/ui/dialogs/settings/options_general/qg_dlgoptionsgeneral.ui" line="1077"/>
@@ -41048,7 +41048,7 @@ Dies verändert alle Elemente des Block rekursiv.</translation>
     <message>
         <location filename="../src/ui/dialogs/settings/options_general/qg_dlgoptionsgeneral.ui" line="4723"/>
         <source>If checked, more informative and explaining preview will be drawn for operations</source>
-        <translation>Wenn überprüft, werden mehr informative und erklären Vorschau für Operationen gezogen</translation>
+        <translation>Wenn aktiviert, werden mehr informative und erklären Vorschau für Operationen gezogen</translation>
     </message>
     <message>
         <location filename="../src/ui/dialogs/settings/options_general/qg_dlgoptionsgeneral.ui" line="4766"/>
@@ -41068,7 +41068,7 @@ Dies verändert alle Elemente des Block rekursiv.</translation>
     <message>
         <location filename="../src/ui/dialogs/settings/options_general/qg_dlgoptionsgeneral.ui" line="3719"/>
         <source>Highlight</source>
-        <translation>Höhepunkt</translation>
+        <translation>Hervorheben</translation>
     </message>
     <message>
         <location filename="../src/ui/dialogs/settings/options_general/qg_dlgoptionsgeneral.ui" line="3786"/>
@@ -41078,7 +41078,7 @@ Dies verändert alle Elemente des Block rekursiv.</translation>
     <message>
         <location filename="../src/ui/dialogs/settings/options_general/qg_dlgoptionsgeneral.ui" line="3789"/>
         <source>Highlight entities on mouse hover</source>
-        <translation>Entitäten auf Maushover markieren</translation>
+        <translation>Objekte auf Maushover markieren</translation>
     </message>
     <message>
         <location filename="../src/ui/dialogs/settings/options_general/qg_dlgoptionsgeneral.ui" line="3758"/>
@@ -41274,12 +41274,12 @@ Dies verändert alle Elemente des Block rekursiv.</translation>
     <message>
         <location filename="../src/ui/dialogs/settings/options_general/qg_dlgoptionsgeneral.ui" line="1827"/>
         <source>If checked, &quot;Snap To Grid&quot; is ignored if grid is not drawn.</source>
-        <translation>Wenn überprüft, wird &quot;Snap To Grid&quot; ignoriert, wenn das Gitter nicht gezogen wird.</translation>
+        <translation>Wenn aktiviert, wird &quot;Snap To Grid&quot; ignoriert, wenn das Raster nicht gezogen wird.</translation>
     </message>
     <message>
         <location filename="../src/ui/dialogs/settings/options_general/qg_dlgoptionsgeneral.ui" line="1830"/>
         <source>Ignore &quot;Snap to Grid&quot; if grid is not drawn</source>
-        <translation>Ignorieren &quot;Snap to Grid&quot;, wenn Gitter nicht gezogen wird</translation>
+        <translation>Ignorieren &quot;Snap to Grid&quot;, wenn Raster nicht gezogen wird</translation>
     </message>
     <message>
         <location filename="../src/ui/dialogs/settings/options_general/qg_dlgoptionsgeneral.ui" line="3114"/>
@@ -41324,12 +41324,12 @@ Dies verändert alle Elemente des Block rekursiv.</translation>
     <message>
         <location filename="../src/ui/dialogs/settings/options_general/qg_dlgoptionsgeneral.ui" line="2884"/>
         <source>Color for absolute snap coordinates.</source>
-        <translation>Farbe für absolute Schnappkoordinaten.</translation>
+        <translation>Farbe für absolute Fangkoordinaten.</translation>
     </message>
     <message>
         <location filename="../src/ui/dialogs/settings/options_general/qg_dlgoptionsgeneral.ui" line="2794"/>
         <source>If checked, relative distance and angle from relative zero point to snap point will be shown.</source>
-        <translation>Wird geprüft, wird ein relativer Abstand und Winkel von relativ Nullpunkt zu Schnapppunkt dargestellt.</translation>
+        <translation>Wenn aktiviert, wird ein relativer Abstand und Winkel von relativ Nullpunkt zu Fangpunkt dargestellt.</translation>
     </message>
     <message>
         <location filename="../src/ui/dialogs/settings/options_general/qg_dlgoptionsgeneral.ui" line="2797"/>
@@ -41339,12 +41339,12 @@ Dies verändert alle Elemente des Block rekursiv.</translation>
     <message>
         <location filename="../src/ui/dialogs/settings/options_general/qg_dlgoptionsgeneral.ui" line="2907"/>
         <source>Color for snap type/restriction</source>
-        <translation>Farbe für Schnapptyp/Einschnürung</translation>
+        <translation>Farbe für Fangart/Einschränkung</translation>
     </message>
     <message>
         <location filename="../src/ui/dialogs/settings/options_general/qg_dlgoptionsgeneral.ui" line="2844"/>
         <source>If checked, the prompt of the active command will be shown.</source>
-        <translation>Wenn überprüft, wird die Aufforderung des aktiven Befehls angezeigt.</translation>
+        <translation>Wenn aktiviert, wird die Aufforderung des aktiven Befehls angezeigt.</translation>
     </message>
     <message>
         <location filename="../src/ui/dialogs/settings/options_general/qg_dlgoptionsgeneral.ui" line="2847"/>
@@ -41354,7 +41354,7 @@ Dies verändert alle Elemente des Block rekursiv.</translation>
     <message>
         <location filename="../src/ui/dialogs/settings/options_general/qg_dlgoptionsgeneral.ui" line="2771"/>
         <source>If checked, show relative coordinate</source>
-        <translation>Wenn überprüft, relative Koordinaten anzeigen</translation>
+        <translation>Wenn aktiviert, relative Koordinaten anzeigen</translation>
     </message>
     <message>
         <location filename="../src/ui/dialogs/settings/options_general/qg_dlgoptionsgeneral.ui" line="2777"/>
@@ -41364,12 +41364,12 @@ Dies verändert alle Elemente des Block rekursiv.</translation>
     <message>
         <location filename="../src/ui/dialogs/settings/options_general/qg_dlgoptionsgeneral.ui" line="2854"/>
         <source>If checked, information about the type of snap and restrictions will be shown for snap point (if any)</source>
-        <translation>Wenn überprüft, werden Informationen über die Art der Snap und Einschränkungen für Snap Point angezeigt (falls vorhanden)</translation>
+        <translation>Wenn aktiviert, werden für den Fangpunkt Informationen über Fangart und Einschränkungen angezeigt (falls vorhanden)</translation>
     </message>
     <message>
         <location filename="../src/ui/dialogs/settings/options_general/qg_dlgoptionsgeneral.ui" line="2857"/>
         <source>Show snap info /restriction</source>
-        <translation>Schnapp-Info /Beschränkung anzeigen</translation>
+        <translation>Fanginfo/Einschränkung anzeigen</translation>
     </message>
     <message>
         <location filename="../src/ui/dialogs/settings/options_general/qg_dlgoptionsgeneral.ui" line="2973"/>
@@ -41384,7 +41384,7 @@ Dies verändert alle Elemente des Block rekursiv.</translation>
     <message>
         <location filename="../src/ui/dialogs/settings/options_general/qg_dlgoptionsgeneral.ui" line="2784"/>
         <source>If checked, absolute position of snap point will be shown.</source>
-        <translation>Wird geprüft, wird die absolute Position des Schnapppunktes angezeigt.</translation>
+        <translation>Wenn aktiviert, wird die absolute Position des Fangpunktes angezeigt.</translation>
     </message>
     <message>
         <location filename="../src/ui/dialogs/settings/options_general/qg_dlgoptionsgeneral.ui" line="2787"/>
@@ -41394,7 +41394,7 @@ Dies verändert alle Elemente des Block rekursiv.</translation>
     <message>
         <location filename="../src/ui/dialogs/settings/options_general/qg_dlgoptionsgeneral.ui" line="3009"/>
         <source>If checked, name of active command will be shown before command prompt</source>
-        <translation>Wenn überprüft, wird der Name des aktiven Befehls vor der Eingabeaufforderung angezeigt</translation>
+        <translation>Wenn aktiviert, wird der Name des aktiven Befehls vor der Eingabeaufforderung angezeigt</translation>
     </message>
     <message>
         <location filename="../src/ui/dialogs/settings/options_general/qg_dlgoptionsgeneral.ui" line="3015"/>
@@ -41404,7 +41404,7 @@ Dies verändert alle Elemente des Block rekursiv.</translation>
     <message>
         <location filename="../src/ui/dialogs/settings/options_general/qg_dlgoptionsgeneral.ui" line="3022"/>
         <source>If checked, short overview properties of the entity&apos;s that is catched for selection will be shown. </source>
-        <translation>Wenn überprüft, werden kurze Übersichtseigenschaften des Unternehmens angezeigt, die zur Auswahl erfasst werden.</translation>
+        <translation>Wenn aktiviert, wird eine kurze Übersicht der Eigenschaften des zur Auswahl erfassten Objekts angezeigt. </translation>
     </message>
     <message>
         <location filename="../src/ui/dialogs/settings/options_general/qg_dlgoptionsgeneral.ui" line="3028"/>
@@ -41440,7 +41440,7 @@ Dies verändert alle Elemente des Block rekursiv.</translation>
     <message>
         <location filename="../src/ui/dialogs/settings/options_general/qg_dlgoptionsgeneral.ui" line="5440"/>
         <source>If checked, keyboard shortcut will be shown in tooltip for action</source>
-        <translation>Wenn Sie geprüft werden, wird die Tastaturkürzel im Tooltip für Aktion angezeigt</translation>
+        <translation>Wenn aktiviert, wird die Tastaturkürzel im Tooltip für Aktion angezeigt</translation>
     </message>
     <message>
         <location filename="../src/ui/dialogs/settings/options_general/qg_dlgoptionsgeneral.ui" line="5443"/>
@@ -41455,7 +41455,7 @@ Dies verändert alle Elemente des Block rekursiv.</translation>
     <message>
         <location filename="../src/ui/dialogs/settings/options_general/qg_dlgoptionsgeneral.ui" line="5460"/>
         <source>If checked, location of dialog will not be saved, but size will</source>
-        <translation>Wenn Sie geprüft werden, wird der Dialogort nicht gespeichert, aber die Größe wird</translation>
+        <translation>Wenn aktiviert, wird der Dialogort nicht gespeichert, aber die Größe wird</translation>
     </message>
     <message>
         <location filename="../src/ui/dialogs/settings/options_general/qg_dlgoptionsgeneral.ui" line="5466"/>
@@ -41470,7 +41470,7 @@ Dies verändert alle Elemente des Block rekursiv.</translation>
     <message>
         <location filename="../src/ui/dialogs/settings/options_general/qg_dlgoptionsgeneral.ui" line="5524"/>
         <source>If checked, dialogs will be positioned and resized to position/size of last invocation.</source>
-        <translation>Wenn überprüft, werden Dialoge positioniert und in Position/Größe der letzten Invokation wieder eingestellt.</translation>
+        <translation>Wenn aktiviert, werden Dialoge positioniert und in Position/Größe der letzten Invokation wieder eingestellt.</translation>
     </message>
     <message>
         <location filename="../src/ui/dialogs/settings/options_general/qg_dlgoptionsgeneral.ui" line="5527"/>
@@ -41515,7 +41515,7 @@ Dies verändert alle Elemente des Block rekursiv.</translation>
     <message>
         <location filename="../src/ui/dialogs/settings/options_general/qg_dlgoptionsgeneral.ui" line="5756"/>
         <source>If checked, after start the main window will be maximized</source>
-        <translation>Wenn überprüft, nach dem Start wird das Hauptfenster maximiert</translation>
+        <translation>Wenn aktiviert, nach dem Start wird das Hauptfenster maximiert</translation>
     </message>
     <message>
         <location filename="../src/ui/dialogs/settings/options_general/qg_dlgoptionsgeneral.ui" line="1934"/>
@@ -41606,12 +41606,12 @@ Dies verändert alle Elemente des Block rekursiv.</translation>
     <message>
         <location filename="../src/ui/dialogs/settings/options_general/qg_dlgoptionsgeneral.ui" line="3581"/>
         <source>Show WCS zero marker</source>
-        <translation>Zeig WCS Null Marker</translation>
+        <translation>Zeig WKS Null Marker</translation>
     </message>
     <message>
         <location filename="../src/ui/dialogs/settings/options_general/qg_dlgoptionsgeneral.ui" line="3591"/>
         <source>Show UCS zero marker</source>
-        <translation>Zeige UCS Zero Marker</translation>
+        <translation>Zeige BKS Zero Marker</translation>
     </message>
     <message>
         <location filename="../src/ui/dialogs/settings/options_general/qg_dlgoptionsgeneral.ui" line="3156"/>
@@ -41656,7 +41656,7 @@ Dies verändert alle Elemente des Block rekursiv.</translation>
     <message>
         <location filename="../src/ui/dialogs/settings/options_general/qg_dlgoptionsgeneral.ui" line="1021"/>
         <source>Type of grid to be drawn</source>
-        <translation>Art des zu ziehenden Gitters</translation>
+        <translation>Art des zu ziehenden Rasters</translation>
     </message>
     <message>
         <location filename="../src/ui/dialogs/settings/options_general/qg_dlgoptionsgeneral.ui" line="1146"/>
@@ -41706,7 +41706,7 @@ Dies verändert alle Elemente des Block rekursiv.</translation>
     <message>
         <location filename="../src/ui/dialogs/settings/options_general/qg_dlgoptionsgeneral.ui" line="1898"/>
         <source>Min grid cell snap factor:</source>
-        <translation>Min-Gitter-Zell-Schnappfaktor:</translation>
+        <translation>Min-Raster-Zell-Fangfaktor:</translation>
     </message>
     <message>
         <location filename="../src/ui/dialogs/settings/options_general/qg_dlgoptionsgeneral.ui" line="1872"/>
@@ -41747,7 +41747,7 @@ Dies verändert alle Elemente des Block rekursiv.</translation>
     <message>
         <location filename="../src/ui/dialogs/settings/options_general/qg_dlgoptionsgeneral.ui" line="5101"/>
         <source>If checked, it will be possible to enter value of angle in decimal degrees only. Otherwise, angles in surveyor, radiant, imperial degrees and bearing formats are allowed for input.  </source>
-        <translation>Wenn überprüft, wird es möglich sein, nur in dezimalen Grad Wert einzutragen. Ansonsten sind Winkel im Vermessungs-, Strahlungs-, Imperial- und Lagerformate für die Eingabe erlaubt.</translation>
+        <translation>Wenn aktiviert, wird es möglich sein, nur in dezimalen Grad Wert einzutragen. Ansonsten sind Winkel im Vermessungs-, Strahlungs-, Imperial- und Lagerformate für die Eingabe erlaubt.</translation>
     </message>
     <message>
         <location filename="../src/ui/dialogs/settings/options_general/qg_dlgoptionsgeneral.ui" line="5104"/>
@@ -41772,7 +41772,7 @@ Dies verändert alle Elemente des Block rekursiv.</translation>
     <message>
         <location filename="../src/ui/dialogs/settings/options_general/qg_dlgoptionsgeneral.ui" line="5157"/>
         <source>If enabled, it is possible to do with keys - zooming via +/-, scrolling via arrow keys, moving selected entities position via arrow keys and SHIFT/CTRL modifiers.</source>
-        <translation>Wenn aktiviert, ist es möglich, mit Schlüsseln zu tun - zooming über +/-, Scrollen über Pfeiltasten, Verschieben ausgewählter Entitäten Position über Pfeiltasten und SHIFT/CTRL Modifier.</translation>
+        <translation>Wenn aktiviert, ist es möglich, mit Schlüsseln zu tun - zooming über +/-, Scrollen über Pfeiltasten, Verschieben ausgewählter Objekte Position über Pfeiltasten und SHIFT/CTRL Modifier.</translation>
     </message>
     <message>
         <location filename="../src/ui/dialogs/settings/options_general/qg_dlgoptionsgeneral.ui" line="5160"/>
@@ -41792,7 +41792,7 @@ Dies verändert alle Elemente des Block rekursiv.</translation>
     <message>
         <location filename="../src/ui/dialogs/settings/options_general/qg_dlgoptionsgeneral.ui" line="5433"/>
         <source>Separate menu per entity</source>
-        <translation>Separates Menü pro Einheit</translation>
+        <translation>Eigenes Menü pro Objekt</translation>
     </message>
     <message>
         <location filename="../src/ui/dialogs/settings/options_general/qg_dlgoptionsgeneral.ui" line="102"/>
@@ -42304,7 +42304,7 @@ Dies verändert alle Elemente des Block rekursiv.</translation>
     <message>
         <location filename="../src/ui/dialogs/settings/options_general/qg_dlgoptionsgeneral.ui" line="5579"/>
         <source>If checked, toolbars with commands will be enabled. </source>
-        <translation>Wenn Sie geprüft werden, werden Toolbars mit Befehlen aktiviert.</translation>
+        <translation>Wenn aktiviert, werden Toolbars mit Befehlen aktiviert.</translation>
     </message>
     <message>
         <location filename="../src/ui/dialogs/settings/options_general/qg_dlgoptionsgeneral.ui" line="5599"/>
@@ -42389,7 +42389,7 @@ Dies verändert alle Elemente des Block rekursiv.</translation>
     <message>
         <location filename="../src/ui/dialogs/settings/options_general/qg_dlgoptionsgeneral.ui" line="6195"/>
         <source>If checked, archs are drawn using line segments interpolation.  This sliminates drawing artefacts near to endpoints, yet may result drawing of less smooth arcs.  No drawing errors near endpoints on large zooms.</source>
-        <translation>Wenn überprüft, werden Bögen mit Liniensegmenten interpolation gezogen. Diese schleimt Zeichnung Artefakte in der Nähe von Endpunkten, kann aber die Zeichnung von weniger glatten Bögen führen. Keine Zeichnungsfehler in der Nähe von Endpunkten auf großen Zooms.</translation>
+        <translation>Wenn aktiviert, werden Bögen mit Liniensegmenten interpolation gezogen. Diese schleimt Zeichnung Artefakte in der Nähe von Endpunkten, kann aber die Zeichnung von weniger glatten Bögen führen. Keine Zeichnungsfehler in der Nähe von Endpunkten auf großen Zooms.</translation>
     </message>
     <message>
         <location filename="../src/ui/dialogs/settings/options_general/qg_dlgoptionsgeneral.ui" line="6205"/>
@@ -42499,7 +42499,7 @@ Dies verändert alle Elemente des Block rekursiv.</translation>
     <message>
         <location filename="../src/ui/dialogs/settings/options_general/qg_dlgoptionsgeneral.ui" line="5480"/>
         <source>If checked, any changes of zoom or pan for drawing will mark drawing as modified. Otherwise, changing view only will not affect modified status of the drawing. </source>
-        <translation>Wenn überprüft, werden Änderungen von Zoom oder Pfanne für die Zeichnung die Zeichnung als modifiziert markieren. Andernfalls wird die Änderung der Ansicht nur den geänderten Zustand der Zeichnung nicht beeinflussen.</translation>
+        <translation>Wenn aktiviert, werden Änderungen von Zoom oder Pfanne für die Zeichnung die Zeichnung als modifiziert markieren. Andernfalls wird die Änderung der Ansicht nur den geänderten Zustand der Zeichnung nicht beeinflussen.</translation>
     </message>
     <message>
         <location filename="../src/ui/dialogs/settings/options_general/qg_dlgoptionsgeneral.ui" line="5483"/>
@@ -42524,7 +42524,7 @@ Dies verändert alle Elemente des Block rekursiv.</translation>
     <message>
         <location filename="../src/ui/dialogs/settings/options_general/qg_dlgoptionsgeneral.ui" line="5221"/>
         <source>Zero base angle relative to the current user coordinate system. Affects polar coordinates input, snap to angle. 0.0 is 3pm.</source>
-        <translation>Null-Basiswinkel relativ zum aktuellen Benutzerkoordinatensystem. Stellt polare Koordinaten ein, schnappen Sie sich. 0,0 ist 3pm.</translation>
+        <translation>Nullwinkel relativ zum aktuellen Benutzerkoordinatensystem. Wirkt sich auf die Eingabe polarer Koordinaten und den Winkelfang aus. 0,0 entspricht 3 Uhr.</translation>
     </message>
     <message>
         <location filename="../src/ui/dialogs/settings/options_general/qg_dlgoptionsgeneral.ui" line="5260"/>
@@ -42574,7 +42574,7 @@ Dies verändert alle Elemente des Block rekursiv.</translation>
     <message>
         <location filename="../src/ui/dialogs/settings/options_general/qg_dlgoptionsgeneral.ui" line="5983"/>
         <source>Path to folder with hatch patterns</source>
-        <translation>Pfad zum Ordner mit Lukenmustern</translation>
+        <translation>Pfad zum Ordner mit Schraffurmustern</translation>
     </message>
     <message>
         <location filename="../src/ui/dialogs/settings/options_general/qg_dlgoptionsgeneral.ui" line="5941"/>
@@ -42594,7 +42594,7 @@ Dies verändert alle Elemente des Block rekursiv.</translation>
     <message>
         <location filename="../src/ui/dialogs/settings/options_general/qg_dlgoptionsgeneral.ui" line="5150"/>
         <source>Toggle free snap mode when SPACE BAR is pressed</source>
-        <translation>Freier Schnappmodus wechseln, wenn SPACE BAR gedrückt wird</translation>
+        <translation>Freien Fangmodus mit der LEERTASTE umschalten</translation>
     </message>
     <message>
         <location filename="../src/ui/dialogs/settings/options_general/qg_dlgoptionsgeneral.ui" line="5068"/>
@@ -42984,7 +42984,7 @@ so Standardschrittwert zum Backen erforderlich</translation>
     <message>
         <location filename="../src/ui/dialogs/entity/qg_dlg_text.ui" line="499"/>
         <source>Aligned</source>
-        <translation>Zulässig</translation>
+        <translation>Ausgerichtet</translation>
     </message>
     <message>
         <location filename="../src/ui/dialogs/entity/qg_dlg_text.ui" line="630"/>
@@ -43627,7 +43627,7 @@ so Standardschrittwert zum Backen erforderlich</translation>
     <message>
         <location filename="../src/ui/dialogs/entity/qg_dlg_text.cpp" line="213"/>
         <source>Pen</source>
-        <translation>Bleistift</translation>
+        <translation>Stift</translation>
     </message>
 </context>
 <context>
@@ -43992,7 +43992,7 @@ Der Inhalt von Konstruktionsebenen wird nicht ausgedruckt.</translation>
     <message>
         <location filename="../src/ui/dock_widgets/library_widget/qg_librarywidget.cpp" line="93"/>
         <source>Refresh</source>
-        <translation>Refreshing</translation>
+        <translation>Aktualisieren</translation>
     </message>
     <message>
         <location filename="../src/ui/dock_widgets/library_widget/qg_librarywidget.cpp" line="95"/>
@@ -44333,7 +44333,7 @@ p, li { white-space: pre-wrap; }
     </message>
     <message>
         <source>Ortho</source>
-        <translation>Orthopädie</translation>
+        <translation>Ortho</translation>
     </message>
 </context>
 <context>
@@ -44646,7 +44646,7 @@ Bitte geben Sie einen anderen Wert an.</translation>
     <message>
         <location filename="../src/ui/dock_widgets/pen_palette/lc_penpalettewidget.cpp" line="1426"/>
         <source>Pens will be removed from palette, drawing entities will not be affected.</source>
-        <translation>Stifte werden aus der Palette entfernt, Zeichnung Entitäten werden nicht betroffen.</translation>
+        <translation>Stifte werden aus der Palette entfernt, Zeichnung Objekte werden nicht betroffen.</translation>
     </message>
     <message>
         <location filename="../src/ui/dock_widgets/pen_palette/lc_penpalettewidget.cpp" line="1430"/>
@@ -44685,12 +44685,12 @@ Bitte geben Sie einen anderen Wert an.</translation>
     <message>
         <location filename="../src/ui/dock_widgets/pen_palette/lc_penpalettewidget.cpp" line="1466"/>
         <source>Set pen by entity</source>
-        <translation>Schreibe nach Einheit</translation>
+        <translation>Stift von Objekt übernehmen</translation>
     </message>
     <message>
         <location filename="../src/ui/dock_widgets/pen_palette/lc_penpalettewidget.cpp" line="1467"/>
         <source>Please select only one entity to pick pen setting.</source>
-        <translation>Bitte wählen Sie nur eine Einheit, um die Stifteinstellung auszuwählen.</translation>
+        <translation>Bitte wählen Sie nur ein Objekt, um die Stifteinstellung zu übernehmen.</translation>
     </message>
     <message>
         <location filename="../src/ui/dock_widgets/pen_palette/lc_penpalettewidget.cpp" line="1477"/>
@@ -44968,7 +44968,7 @@ Wollen Sie die Datei überschreiben?</translation>
         <location filename="../src/lib/engine/rs_units.cpp" line="927"/>
         <source>Legal</source>
         <comment>Paper format</comment>
-        <translation>Recht</translation>
+        <translation>Legal</translation>
     </message>
     <message>
         <location filename="../src/lib/engine/rs_units.cpp" line="929"/>
@@ -45149,7 +45149,7 @@ Wollen Sie die Datei überschreiben?</translation>
     <message>
         <location filename="../src/main/main.cpp" line="580"/>
         <source>BETA</source>
-        <translation>BETRIEB</translation>
+        <translation>BETA</translation>
     </message>
     <message>
         <location filename="../src/main/main.cpp" line="581"/>
@@ -45386,7 +45386,7 @@ Wollen Sie die Datei überschreiben?</translation>
     <message>
         <location filename="../src/lib/filters/rs_filterdxfrw.cpp" line="1154"/>
         <source>DWG load: %1 vendor-extension entities not rendered (%2). These are typically AutoCAD Mechanical or other vertical-product custom classes that libdxfrw cannot decode.</source>
-        <translation>DWG-Laden: %1 herstellerspezifische Entitäten nicht gerendert (%2). Dies sind typischerweise AutoCAD Mechanical oder andere produktspezifische Klassen, die libdxfrw nicht dekodieren kann.</translation>
+        <translation>DWG-Laden: %1 herstellerspezifische Objekte nicht gerendert (%2). Dies sind typischerweise AutoCAD Mechanical oder andere produktspezifische Klassen, die libdxfrw nicht dekodieren kann.</translation>
     </message>
     <message numerus="yes">
         <location filename="../src/lib/filters/rs_filterdxfrw.cpp" line="1180"/>
@@ -48609,7 +48609,7 @@ Wollen Sie die Datei überschreiben?</translation>
         <location filename="../src/lib/engine/rs_units.cpp" line="909"/>
         <source>Custom</source>
         <comment>Paper format</comment>
-        <translation>Zoll</translation>
+        <translation>Benutzerdefiniert</translation>
     </message>
     <message>
         <location filename="../src/lib/filters/rs_filterinterface.h" line="93"/>
@@ -48837,12 +48837,12 @@ Wollen Sie die Datei überschreiben?</translation>
     <message>
         <location filename="../src/lib/engine/document/patterns/rs_patternlist.cpp" line="66"/>
         <source>Hatch:: no pattern found. Please set pattern path in application preferences</source>
-        <translation>Luke:: kein Muster gefunden. Bitte setzen Sie Musterpfad in Anwendungseinstellungen</translation>
+        <translation>Schraffur:: kein Muster gefunden. Bitte legen Sie den Musterpfad in den Anwendungseinstellungen fest</translation>
     </message>
     <message>
         <location filename="../src/lib/engine/document/patterns/rs_patternlist.cpp" line="93"/>
         <source>Hatch:: loading pattern failed: %1</source>
-        <translation>Luke:: Belastungsmuster fehlgeschlagen: %1</translation>
+        <translation>Schraffur:: Laden des Musters fehlgeschlagen: %1</translation>
     </message>
     <message>
         <location filename="../src/ui/components/comboboxes/qg_widthbox.cpp" line="42"/>
@@ -48852,7 +48852,7 @@ Wollen Sie die Datei überschreiben?</translation>
     <message>
         <location filename="../src/ui/components/comboboxes/qg_widthbox.cpp" line="61"/>
         <source>Default</source>
-        <translation>Fehler</translation>
+        <translation>Standard</translation>
     </message>
     <message>
         <location filename="../src/ui/components/comboboxes/qg_widthbox.cpp" line="64"/>
@@ -48977,7 +48977,7 @@ Wollen Sie die Datei überschreiben?</translation>
     <message>
         <location filename="../src/lib/engine/document/ucs/lc_ucs.cpp" line="133"/>
         <source>WCS</source>
-        <translation>WC</translation>
+        <translation>WKS</translation>
     </message>
     <message>
         <location filename="../src/lib/engine/document/rs_graphic.cpp" line="130"/>
@@ -49112,12 +49112,12 @@ kann nicht geschrieben werden. Bitte Dateinamen und Berechtigungen prüfen.</tra
     <message>
         <location filename="../src/ui/components/creators/lc_menuactivator.cpp" line="484"/>
         <source>Polyline</source>
-        <translation>Polylin</translation>
+        <translation>Polylinie</translation>
     </message>
     <message>
         <location filename="../src/ui/components/creators/lc_menuactivator.cpp" line="488"/>
         <source>Spline</source>
-        <translation>Splinte</translation>
+        <translation>Spline</translation>
     </message>
     <message>
         <location filename="../src/ui/components/creators/lc_menuactivator.cpp" line="492"/>
@@ -49147,12 +49147,12 @@ kann nicht geschrieben werden. Bitte Dateinamen und Berechtigungen prüfen.</tra
     <message>
         <location filename="../src/ui/components/creators/lc_menuactivator.cpp" line="512"/>
         <source>Hatch</source>
-        <translation>Hass</translation>
+        <translation>Schraffur</translation>
     </message>
     <message>
         <location filename="../src/ui/components/creators/lc_menuactivator.cpp" line="516"/>
         <source>Insert</source>
-        <translation>Einsatz</translation>
+        <translation>Einfügen</translation>
     </message>
     <message>
         <location filename="../src/ui/components/creators/lc_menuactivator.cpp" line="520"/>
@@ -49506,7 +49506,7 @@ kann nicht geschrieben werden. Bitte Dateinamen und Berechtigungen prüfen.</tra
     <message>
         <location filename="../src/actions/drawing/rs_actiondefault.cpp" line="1018"/>
         <source>Zoom, pan or select entity</source>
-        <translation>Zoom, Pan oder wählen Sie Einheit</translation>
+        <translation>Zoomen, verschieben oder Objekt wählen</translation>
     </message>
     <message>
         <location filename="../src/actions/drawing/rs_actiondefault.cpp" line="1018"/>
@@ -49516,7 +49516,7 @@ kann nicht geschrieben werden. Bitte Dateinamen und Berechtigungen prüfen.</tra
     <message>
         <location filename="../src/actions/drawing/rs_actiondefault.cpp" line="1018"/>
         <source>Pan / Scroll Vertically / Select Child entities</source>
-        <translation>Pan / Scroll Vertisch / Auswählen von Child-Entitäten</translation>
+        <translation>Verschieben / Vertikal scrollen / Unterobjekte wählen</translation>
     </message>
     <message>
         <location filename="../src/actions/drawing/rs_actiondefault.cpp" line="1023"/>
@@ -49591,7 +49591,7 @@ kann nicht geschrieben werden. Bitte Dateinamen und Berechtigungen prüfen.</tra
     <message>
         <location filename="../src/actions/drawing/draw/dimensions/rs_actiondimlinear.cpp" line="224"/>
         <source>Specify dimension line location</source>
-        <translation>Position der Bemassungslinie angeben</translation>
+        <translation>Position der Maßlinie angeben</translation>
     </message>
     <message>
         <location filename="../src/actions/drawing/draw/dimensions/rs_actiondimlinear.cpp" line="224"/>
@@ -50469,7 +50469,7 @@ Ende: (%8, %9)</translation>
     <message>
         <location filename="../src/lib/actions/rs_snapper.cpp" line="1343"/>
         <source>Entity</source>
-        <translation>Eintragung</translation>
+        <translation>Objekt</translation>
     </message>
     <message>
         <location filename="../src/lib/actions/rs_snapper.cpp" line="1345"/>
@@ -50479,7 +50479,7 @@ Ende: (%8, %9)</translation>
     <message>
         <location filename="../src/lib/actions/rs_snapper.cpp" line="1347"/>
         <source>Intersection</source>
-        <translation>Abschnitt</translation>
+        <translation>Schnittpunkt</translation>
     </message>
     <message>
         <location filename="../src/lib/actions/rs_snapper.cpp" line="1349"/>
@@ -50718,7 +50718,7 @@ Ende: (%8, %9)</translation>
     <message>
         <location filename="../src/ui/action_options/dimensions/qg_dimoptions.ui" line="115"/>
         <source>User-specified dimension&apos;s label. Enter value or either &quot;&lt;&gt;&quot; or just leave empty for automatic measurement.</source>
-        <translation>Das Etikett der benutzerdefinierten Dimension. Geben Sie Wert oder entweder &quot;&gt;&gt;&quot; ein oder lassen Sie einfach leer für die automatische Messung.</translation>
+        <translation>Das Etikett der benutzerdefinierten Bemaßung. Geben Sie Wert oder entweder &quot;&gt;&gt;&quot; ein oder lassen Sie einfach leer für die automatische Messung.</translation>
     </message>
     <message>
         <location filename="../src/ui/action_options/dimensions/qg_dimoptions.ui" line="128"/>
@@ -50785,12 +50785,12 @@ Ende: (%8, %9)</translation>
     <message>
         <location filename="../src/ui/action_options/dimensions/qg_dimoptions.ui" line="287"/>
         <source>Horizontal Dimension</source>
-        <translation>Horizontale Dimension</translation>
+        <translation>Horizontale Bemaßung</translation>
     </message>
     <message>
         <location filename="../src/ui/action_options/dimensions/qg_dimoptions.ui" line="316"/>
         <source>Vertical Dimension</source>
-        <translation>Vertikale Dimension</translation>
+        <translation>Vertikale Bemaßung</translation>
     </message>
     <message>
         <location filename="../src/ui/action_options/dimensions/qg_dimoptions.ui" line="333"/>
@@ -50805,7 +50805,7 @@ Ende: (%8, %9)</translation>
     <message>
         <location filename="../src/ui/action_options/dimensions/qg_dimoptions.ui" line="353"/>
         <source>If checked, distance between dimenions is defined by mouse</source>
-        <translation>Wenn überprüft, wird der Abstand zwischen den Dimenionen durch die Maus definiert</translation>
+        <translation>Wenn aktiviert, wird der Abstand zwischen den Bemaßungen mit der Maus festgelegt</translation>
     </message>
     <message>
         <location filename="../src/ui/action_options/dimensions/qg_dimoptions.ui" line="356"/>
@@ -50816,12 +50816,12 @@ Ende: (%8, %9)</translation>
     <message>
         <location filename="../src/ui/action_options/dimensions/qg_dimoptions.ui" line="376"/>
         <source>Angle for dimension</source>
-        <translation>Winkel für Dimension</translation>
+        <translation>Winkel der Bemaßung</translation>
     </message>
     <message>
         <location filename="../src/ui/action_options/dimensions/qg_dimoptions.ui" line="383"/>
         <source>If checked, angle for dimension is defined by mouse</source>
-        <translation>Wenn überprüft, wird der Winkel für die Dimension durch Maus definiert</translation>
+        <translation>Wenn aktiviert, wird der Winkel der Bemaßung mit der Maus festgelegt</translation>
     </message>
 </context>
 <context>
@@ -50839,7 +50839,7 @@ Ende: (%8, %9)</translation>
     <message>
         <location filename="../src/ui/action_options/snap/qg_snapdistoptions.ui" line="60"/>
         <source>Distance of snap point from initially resolved snap point</source>
-        <translation>Abstand des Schnapppunktes von zunächst gelöstem Schnapppunkt</translation>
+        <translation>Abstand des Fangpunkts vom ursprünglich ermittelten Fangpunkt</translation>
     </message>
     <message>
         <location filename="../src/ui/action_options/snap/qg_snapdistoptions.ui" line="67"/>
@@ -50877,7 +50877,7 @@ Ende: (%8, %9)</translation>
     </message>
     <message>
         <source>Polyline</source>
-        <translation>Polylin</translation>
+        <translation>Polylinie</translation>
     </message>
     <message>
         <source>Rectangle</source>
@@ -50893,7 +50893,7 @@ Ende: (%8, %9)</translation>
     </message>
     <message>
         <source>Hatch</source>
-        <translation>Hass</translation>
+        <translation>Schraffur</translation>
     </message>
     <message>
         <source>Modify</source>
@@ -50921,7 +50921,7 @@ Ende: (%8, %9)</translation>
     </message>
     <message>
         <source>Scale</source>
-        <translation>Skala</translation>
+        <translation>Skalieren</translation>
     </message>
     <message>
         <source>Annotate</source>
@@ -50937,7 +50937,7 @@ Ende: (%8, %9)</translation>
     </message>
     <message>
         <source>Aligned</source>
-        <translation>Zulässig</translation>
+        <translation>Ausgerichtet</translation>
     </message>
     <message>
         <source>Distance</source>
@@ -50945,7 +50945,7 @@ Ende: (%8, %9)</translation>
     </message>
     <message>
         <source>View</source>
-        <translation>Blick</translation>
+        <translation>Ansicht</translation>
     </message>
     <message>
         <source>Fit drawing</source>
