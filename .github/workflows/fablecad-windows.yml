@@ -137,8 +137,12 @@ jobs:
         run: |
           $ErrorActionPreference = 'Stop'
           $version = (Select-String -Path scripts/fablecad-windows.iss -Pattern '#define AppVersion "(.+)"').Matches[0].Groups[1].Value
-          $setup = Start-Process "dist/FableCAD-2027-$version-Windows-x64.exe" -ArgumentList '/VERYSILENT','/SP-','/SUPPRESSMSGBOXES','/LANG=it','/LOG=dist-install.log' -Wait -PassThru
+          # Not -Wait: it also waits for FableCAD, which the installer starts.
+          $setup = Start-Process "dist/FableCAD-2027-$version-Windows-x64.exe" -ArgumentList '/VERYSILENT','/SP-','/SUPPRESSMSGBOXES','/LANG=it','/LOG=dist-install.log' -PassThru
+          $null = $setup.Handle
+          if (!$setup.WaitForExit(600000)) { throw 'The installer did not finish in 10 minutes.' }
           if ($setup.ExitCode) { Get-Content dist-install.log -Tail 40; throw 'The installer failed.' }
+          Start-Sleep -Seconds 5
           Stop-Process -Name FableCAD -Force -ErrorAction SilentlyContinue
           $app = "$env:LOCALAPPDATA\Programs\FableCAD 2027\FableCAD.exe"
           $info = (Get-Item $app).VersionInfo
