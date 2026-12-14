@@ -49,7 +49,10 @@ jobs:
         shell: pwsh
         run: |
           $ErrorActionPreference = 'Stop'
-          $setup = Start-Process ./setup.exe -ArgumentList '/SILENT','/SP-','/NOCANCEL','/SUPPRESSMSGBOXES','/CLOSEAPPLICATIONS','/LOG=install1.log' -Wait -PassThru
+          # Not -Wait: it also waits for FableCAD, which the installer starts.
+          $setup = Start-Process ./setup.exe -ArgumentList '/SILENT','/SP-','/NOCANCEL','/SUPPRESSMSGBOXES','/CLOSEAPPLICATIONS','/LOG=install1.log' -PassThru
+          $null = $setup.Handle
+          if (!$setup.WaitForExit(600000)) { throw 'The installer did not finish in 10 minutes.' }
           "Installer exit code: $($setup.ExitCode)"
           if ($setup.ExitCode) { Get-Content install1.log -Tail 40; throw 'Silent install failed.' }
           $app = "$env:LOCALAPPDATA\Programs\FableCAD 2027"
@@ -91,7 +94,10 @@ jobs:
           $before = Get-Process FableCAD -ErrorAction SilentlyContinue
           if (!$before) { throw 'FableCAD is not running before the update.' }
           $oldId = $before.Id
-          $setup = Start-Process ./setup.exe -ArgumentList '/SILENT','/SP-','/NOCANCEL','/SUPPRESSMSGBOXES','/CLOSEAPPLICATIONS','/LOG=install2.log' -Wait -PassThru
+          # Not -Wait: it also waits for FableCAD, which the installer starts.
+          $setup = Start-Process ./setup.exe -ArgumentList '/SILENT','/SP-','/NOCANCEL','/SUPPRESSMSGBOXES','/CLOSEAPPLICATIONS','/LOG=install2.log' -PassThru
+          $null = $setup.Handle
+          if (!$setup.WaitForExit(600000)) { throw 'The installer did not finish in 10 minutes.' }
           "Installer exit code: $($setup.ExitCode)"
           Select-String -Path install2.log -Pattern 'Restart Manager|close|Closing|shut' | Select-Object -Last 15 | ForEach-Object { $_.Line }
           if ($setup.ExitCode) { Get-Content install2.log -Tail 40; throw 'Update install failed.' }
