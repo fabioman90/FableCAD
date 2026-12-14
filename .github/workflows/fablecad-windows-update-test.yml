@@ -80,6 +80,11 @@ jobs:
           # so its first check comes on the second start, as for a real user.
           Get-Process FableCAD -ErrorAction SilentlyContinue | Stop-Process -Force
           Start-Sleep 3
+          # On a fresh profile the welcome dialog waits for OK before the main
+          # window (and its update check) starts; mark it as already seen.
+          $startup = 'HKCU:\Software\LibreCAD\LibreCAD-2\Startup'
+          New-Item -Path $startup -Force | Out-Null
+          Set-ItemProperty -Path $startup -Name FirstLoad -Value 'false'
           $null = Start-Process "$env:LOCALAPPDATA\Programs\FableCAD 2027\FableCAD.exe" -PassThru
           $checked = $null
           for ($i = 0; $i -lt 60 -and !$checked; $i++) {
