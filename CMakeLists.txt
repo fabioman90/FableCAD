@@ -2486,8 +2486,11 @@ endif()
 if(WIN32)
     if(FABLECAD_EDITION_YEAR STREQUAL "2027")
         set_target_properties(librecad PROPERTIES OUTPUT_NAME FableCAD)
-        target_sources(librecad PRIVATE librecad/res/images/fablecad.rc)
-        target_include_directories(librecad PRIVATE librecad/res/images)
+        # The icon plus the name, version and publisher shown in the file
+        # properties and Task Manager.
+        set(FABLECAD_RC_ICON "${CMAKE_CURRENT_SOURCE_DIR}/librecad/res/images/fablecad.ico")
+        configure_file(librecad/res/images/fablecad.rc.in "${CMAKE_CURRENT_BINARY_DIR}/fablecad.rc" @ONLY)
+        target_sources(librecad PRIVATE "${CMAKE_CURRENT_BINARY_DIR}/fablecad.rc")
     endif()
     # WinSparkle updates the installed program from a signed appcast, like
     # Sparkle on macOS. It uses the same Ed25519 key as the macOS appcast.
