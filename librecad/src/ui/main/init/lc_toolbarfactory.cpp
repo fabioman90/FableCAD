@@ -25,6 +25,7 @@
 #include <QHBoxLayout>
 #include <QMenu>
 #include <QPainter>
+#include <QPointer>
 #include <QScrollArea>
 #include <QScrollBar>
 #include <QSettings>
@@ -350,7 +351,9 @@ void LC_ToolbarFactory::createDraftingToolbar() const {
             button->setToolButtonStyle(Qt::ToolButtonTextBesideIcon);
             button->setIconSize(QSize(20, 20));
             button->setAccessibleName(tool.label);
-            const auto updateAppearance = [action, button, label = tool.label] {
+            // QPointer: while the window closes, the action can go before the button.
+            const auto updateAppearance = [action = QPointer<QAction>(action), button, label = tool.label] {
+                if (action.isNull()) return;
                 button->setText(label);
                 QIcon icon;
                 for (const qreal scale : {1.0, 2.0}) {
