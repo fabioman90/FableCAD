@@ -35,7 +35,7 @@ namespace {
         }, Qt::QueuedConnection);
     }
 
-    bool start() {
+    bool start(const bool automatic) {
         win_sparkle_set_appcast_url(FABLECAD_WINSPARKLE_FEED_URL);
         if (win_sparkle_set_eddsa_public_key(FABLECAD_WINSPARKLE_PUBLIC_KEY) == 0)
             return false;
@@ -45,6 +45,9 @@ namespace {
         win_sparkle_set_lang(QLocale(language).bcp47Name().toUtf8().constData());
         win_sparkle_set_can_shutdown_callback(canShutdown);
         win_sparkle_set_shutdown_request_callback(shutdownRequested);
+        // Before init: WinSparkle decides at init whether to check now, so the
+        // first check comes at the first start, not the second.
+        win_sparkle_set_automatic_check_for_updates(automatic ? 1 : 0);
         win_sparkle_init();
         QObject::connect(qApp, &QCoreApplication::aboutToQuit, [] { win_sparkle_cleanup(); });
         return true;
@@ -52,7 +55,7 @@ namespace {
 }
 
 bool LC_SparkleUpdater::check(bool manual, bool automatic) {
-    static const bool started = start();
+    static const bool started = start(automatic);
     if (!started)
         return false;
     if (win_sparkle_get_automatic_check_for_updates() != (automatic ? 1 : 0))

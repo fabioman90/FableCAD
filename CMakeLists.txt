@@ -2059,6 +2059,8 @@ set (SHARED_SOURCES
      librecad/src/ui/main/support/lc_infocursorsettingsmanager.cpp
      librecad/src/ui/main/support/lc_infocursorsettingsmanager.h
      librecad/src/ui/main/support/lc_lastopenfilesopener.cpp
+     librecad/src/ui/dialogs/main/lc_startdialog.cpp
+     librecad/src/ui/dialogs/main/lc_startdialog.h
      librecad/src/ui/main/support/lc_lastopenfilesopener.h
      librecad/src/ui/main/support/qg_recentfiles.cpp
      librecad/src/ui/main/support/qg_recentfiles.h
@@ -2669,7 +2671,7 @@ foreach(qt_locale it de fr es pt_BR)
     endif()
 endforeach()
 
-foreach(resource_dir fonts patterns library)
+foreach(resource_dir fonts patterns library templates examples)
     install(DIRECTORY "librecad/support/${resource_dir}/"
         DESTINATION "${LIBRECAD_DATA_INSTALL_DIR}/${resource_dir}" COMPONENT Resources)
 endforeach()

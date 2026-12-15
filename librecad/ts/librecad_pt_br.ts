@@ -21602,6 +21602,10 @@ Isso pode recuperar desenhos salvos por versões anteriores do mecanismo de dese
         <source>Light Interface Theme</source>
         <translation>Tema de interface claro</translation>
     </message>
+    <message>
+        <source>Start Page…</source>
+        <translation>Página inicial…</translation>
+    </message>
 </context>
 <context>
     <name>LC_MirrorOptionsFiller</name>
@@ -35787,6 +35791,102 @@ p, li { espaço em branco: pre- wrap; }
         <source>Workspaces</source>
         <translation>Espaços de trabalho</translation>
     </message>
+    <message>
+        <source>Parallel</source>
+        <translation>Paralela</translation>
+    </message>
+    <message>
+        <source>Bisector</source>
+        <translation>Bissetriz</translation>
+    </message>
+    <message>
+        <source>Lengthen</source>
+        <translation>Alongar</translation>
+    </message>
+    <message>
+        <source>Fillet</source>
+        <translation>Concordância</translation>
+    </message>
+    <message>
+        <source>Chamfer</source>
+        <translation>Chanfro</translation>
+    </message>
+    <message>
+        <source>Stretch</source>
+        <translation>Esticar</translation>
+    </message>
+    <message>
+        <source>Divide</source>
+        <translation>Dividir</translation>
+    </message>
+    <message>
+        <source>Explode</source>
+        <translation>Explodir</translation>
+    </message>
+    <message>
+        <source>Delete</source>
+        <translation>Excluir</translation>
+    </message>
+    <message>
+        <source>Paragraph</source>
+        <translation>Parágrafo</translation>
+    </message>
+    <message>
+        <source>Radius</source>
+        <translation>Raio</translation>
+    </message>
+    <message>
+        <source>Diameter</source>
+        <translation>Diâmetro</translation>
+    </message>
+    <message>
+        <source>Angle</source>
+        <translation>Ângulo</translation>
+    </message>
+    <message>
+        <source>Leader</source>
+        <translation>Chamada</translation>
+    </message>
+    <message>
+        <source>Baseline</source>
+        <translation>Linha de base</translation>
+    </message>
+    <message>
+        <source>Continue</source>
+        <translation>Contínua</translation>
+    </message>
+    <message>
+        <source>Area</source>
+        <translation>Área</translation>
+    </message>
+    <message>
+        <source>Total length</source>
+        <translation>Comprimento total</translation>
+    </message>
+    <message>
+        <source>Blocks</source>
+        <translation>Blocos</translation>
+    </message>
+    <message>
+        <source>Create block</source>
+        <translation>Criar bloco</translation>
+    </message>
+    <message>
+        <source>Insert block</source>
+        <translation>Inserir bloco</translation>
+    </message>
+    <message>
+        <source>Edit block</source>
+        <translation>Editar bloco</translation>
+    </message>
+    <message>
+        <source>Image</source>
+        <translation>Imagem</translation>
+    </message>
+    <message>
+        <source>All tools</source>
+        <translation>Todas as ferramentas</translation>
+    </message>
 </context>
 <context>
     <name>LC_TrimAmountOptionsFiller</name>
@@ -37199,6 +37299,14 @@ O original é aberto em um documento separado. Não há garantia de recuperar co
         <source>Could not create the recovered copy. Choose an unused writable file name.</source>
         <translation>Não foi possível criar a cópia recuperada. Escolha um nome de arquivo livre e gravável.</translation>
     </message>
+    <message>
+        <source>New From Template</source>
+        <translation>Novo a partir de modelo</translation>
+    </message>
+    <message>
+        <source>Drawings (*.dxf *.DXF)</source>
+        <translation>Desenhos (*.dxf *.DXF)</translation>
+    </message>
 </context>
 <context>
     <name>QC_MDIWindow</name>
@@ -37797,6 +37905,18 @@ Isso modifica recursivamente todas as entidades do próprio bloco.</translation>
         <location filename="../src/ui/dialogs/main/qg_dlginitial.ui" line="187"/>
         <source>Command Language:</source>
         <translation>Idioma dos comandos:</translation>
+    </message>
+    <message>
+        <source>Interface theme:</source>
+        <translation>Tema da interface:</translation>
+    </message>
+    <message>
+        <source>Dark</source>
+        <translation>Escuro</translation>
+    </message>
+    <message>
+        <source>Light</source>
+        <translation>Claro</translation>
     </message>
 </context>
 <context>
@@ -51009,6 +51129,69 @@ Fim: (%8,%9)</translation>
     <message>
         <source>(VARIES)</source>
         <translation>(VARIA)</translation>
+    </message>
+</context>
+<context>
+    <name>LC_StartDialog</name>
+    <message>
+        <source>Start</source>
+        <translation>Início</translation>
+    </message>
+    <message>
+        <source>New drawing</source>
+        <translation>Novo desenho</translation>
+    </message>
+    <message>
+        <source>Empty drawing (mm)</source>
+        <translation>Desenho vazio (mm)</translation>
+    </message>
+    <message>
+        <source>A4 portrait with title block</source>
+        <translation>A4 retrato com legenda</translation>
+    </message>
+    <message>
+        <source>A4 landscape with title block</source>
+        <translation>A4 paisagem com legenda</translation>
+    </message>
+    <message>
+        <source>A3 landscape with title block</source>
+        <translation>A3 paisagem com legenda</translation>
+    </message>
+    <message>
+        <source>More sheets: File &gt; New From Template.</source>
+        <translation>Mais folhas: Arquivo &gt; Novo a partir de modelo.</translation>
+    </message>
+    <message>
+        <source>Open</source>
+        <translation>Abrir</translation>
+    </message>
+    <message>
+        <source>Open a drawing (DWG, DXF)…</source>
+        <translation>Abrir um desenho (DWG, DXF)…</translation>
+    </message>
+    <message>
+        <source>Open the example drawing</source>
+        <translation>Abrir o desenho de exemplo</translation>
+    </message>
+    <message>
+        <source>Recent drawings</source>
+        <translation>Desenhos recentes</translation>
+    </message>
+    <message>
+        <source>No recent drawings yet.</source>
+        <translation>Ainda não há desenhos recentes.</translation>
+    </message>
+    <message>
+        <source>Online guides: first steps, DWG files, printing</source>
+        <translation>Guias online: primeiros passos, arquivos DWG, impressão</translation>
+    </message>
+    <message>
+        <source>Show this window when FableCAD starts</source>
+        <translation>Mostrar esta janela ao iniciar o FableCAD</translation>
+    </message>
+    <message>
+        <source>Close</source>
+        <translation>Fechar</translation>
     </message>
 </context>
 </TS>

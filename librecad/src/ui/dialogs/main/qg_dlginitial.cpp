@@ -61,7 +61,7 @@ void QG_DlgInitial::init() const {
     // Fill combobox with languages:
     QStringList languageList = RS_SYSTEM->getLanguageList();
     for (const QString &language: std::as_const(languageList)) {
-        QString l = RS_SYSTEM->symbolToLanguage(language);
+        QString l = RS_System::languageDisplayName(language, languageList);
         if (!l.isEmpty() && cbLanguage->findData(language) == -1) {
             cbLanguage->addItem(l, language);
             cbLanguageCmd->addItem(l, language);
@@ -73,6 +73,10 @@ void QG_DlgInitial::init() const {
     for (int i=RS2::None; i<RS2::LastUnit; i++) {
         cbUnit->addItem(RS_Units::unitToString(static_cast<RS2::Unit>(i)), i);
     }
+
+    cbTheme->addItem(tr("Dark"), false);
+    cbTheme->addItem(tr("Light"), true);
+    cbTheme->setCurrentIndex(LC_GET_ONE_BOOL("Widgets", "FableCADLightTheme", false) ? 1 : 0);
 
     // Select by unit, not by text: the names are translated.
     cbUnit->setCurrentIndex(cbUnit->findData(int(RS2::Millimeter)));
@@ -103,6 +107,7 @@ void QG_DlgInitial::ok() {
     // Stored untranslated, like the Application Preferences do.
     const auto unit = static_cast<RS2::Unit>(cbUnit->currentData().toInt());
     LC_SET_ONE("Defaults", "Unit", RS_Units::unitToString(unit, false));
+    LC_SET_ONE("Widgets", "FableCADLightTheme", cbTheme->currentData().toBool());
 
     accept();
 }

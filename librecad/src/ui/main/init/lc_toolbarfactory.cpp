@@ -25,11 +25,14 @@
 #include <QHBoxLayout>
 #include <QMenu>
 #include <QPainter>
+#include <QPointer>
 #include <QScrollArea>
 #include <QScrollBar>
 #include <QSettings>
 #include <QTabBar>
 #include <QTabWidget>
+#include <QEvent>
+#include <functional>
 
 #include <initializer_list>
 
@@ -45,6 +48,26 @@
 #include "qg_pentoolbar.h"
 #include "qg_snaptoolbar.h"
 #include "rs_settings.h"
+
+
+namespace {
+// Calls a function when the widget's palette changes, as it does when the
+// light or dark theme is chosen.
+class LC_PaletteChangeWatcher : public QObject {
+public:
+    LC_PaletteChangeWatcher(QObject* parent, std::function<void()> onChange)
+        : QObject(parent), m_onChange(std::move(onChange)) {}
+protected:
+    bool eventFilter(QObject* watched, QEvent* event) override {
+        if (event->type() == QEvent::PaletteChange || event->type() == QEvent::ApplicationPaletteChange) {
+            m_onChange();
+        }
+        return QObject::eventFilter(watched, event);
+    }
+private:
+    std::function<void()> m_onChange;
+};
+}
 
 LC_ToolbarFactory::LC_ToolbarFactory(QC_ApplicationWindow *mainWin)
  : LC_AppWindowAware(mainWin), m_agm(mainWin->m_actionGroupManager.get()), m_actionFactory{mainWin->m_actionFactory.get()} {
@@ -253,45 +276,47 @@ void LC_ToolbarFactory::createDraftingToolbar() const {
     toolbar->setAllowedAreas(Qt::TopToolBarArea);
     toolbar->setFloatable(false);
     toolbar->setMovable(false);
+    // Colours come from the palette, so the tabs follow the light and dark themes.
     toolbar->setStyleSheet(QStringLiteral(R"(
     QToolBar#draftingtools_toolbar {
-        background: #19303b;
+        background: palette(window);
         border: 0;
         padding: 0;
     }
     QTabWidget#draftingTabs::pane {
         border: 0;
-        background: #203943;
+        background: palette(alternate-base);
     }
     QTabWidget#draftingTabs QTabBar::tab {
-        background: #19303b;
-        color: #c7d8dd;
+        background: palette(window);
+        color: palette(window-text);
+        border: 0;
         border-bottom: 2px solid transparent;
         padding: 4px 12px;
         font-size: 13px;
     }
     QTabWidget#draftingTabs QTabBar::tab:selected {
-        background: #203943;
-        color: #f4fcfc;
-        border-bottom-color: #58c6b8;
+        background: palette(alternate-base);
+        color: palette(window-text);
+        border-bottom-color: palette(link);
     }
     QWidget#draftingPage {
-        background: #203943;
+        background: palette(alternate-base);
     }
     QWidget#draftingPage QToolButton {
         padding: 4px;
         border: 1px solid transparent;
         border-radius: 4px;
-        color: #eef8fa;
+        color: palette(button-text);
         font-size: 13px;
     }
     QWidget#draftingPage QToolButton:hover,
     QWidget#draftingPage QToolButton:checked {
-        background: #2e505b;
-        border-color: #58c6b8;
+        background: palette(button);
+        border-color: palette(link);
     }
     QWidget#draftingPage QToolButton:disabled {
-        color: #a2b4bc;
+        color: palette(placeholder-text);
     }
     )"));
 
@@ -326,7 +351,9 @@ void LC_ToolbarFactory::createDraftingToolbar() const {
             button->setToolButtonStyle(Qt::ToolButtonTextBesideIcon);
             button->setIconSize(QSize(20, 20));
             button->setAccessibleName(tool.label);
-            const auto updateAppearance = [action, button, label = tool.label] {
+            // QPointer: while the window closes, the action can go before the button.
+            const auto updateAppearance = [action = QPointer<QAction>(action), button, label = tool.label] {
+                if (action.isNull()) return;
                 button->setText(label);
                 QIcon icon;
                 for (const qreal scale : {1.0, 2.0}) {
@@ -334,7 +361,7 @@ void LC_ToolbarFactory::createDraftingToolbar() const {
                     if (glyph.isNull()) continue;
                     QPainter painter(&glyph);
                     painter.setCompositionMode(QPainter::CompositionMode_SourceIn);
-                    painter.fillRect(glyph.rect(), QColor("#d0f2ef"));
+                    painter.fillRect(glyph.rect(), button->palette().color(QPalette::ButtonText));
                     painter.end();
                     icon.addPixmap(glyph);
                 }
@@ -342,6 +369,8 @@ void LC_ToolbarFactory::createDraftingToolbar() const {
             };
             updateAppearance();
             connect(action, &QAction::changed, button, updateAppearance);
+            // Tint the icon again when the theme changes the palette.
+            button->installEventFilter(new LC_PaletteChangeWatcher(button, updateAppearance));
             row->addWidget(button);
         }
         row->addStretch();
@@ -369,17 +398,36 @@ void LC_ToolbarFactory::createDraftingToolbar() const {
 
     addPage(tr("Draw"), {
         {actionByName("DrawLine"), tr("Line")}, {actionByName("DrawPolyline"), tr("Polyline")},
-        {actionByName("DrawLineRectangle2Points"), tr("Rectangle")}, {actionByName("DrawCircle"), tr("Circle")},
-        {actionByName("DrawArc3P"), tr("Arc")}, {actionByName("DrawHatch"), tr("Hatch")}
+        {actionByName("DrawLineRectangle2Points"), tr("Rectangle")}, {actionByName("DrawLinePolygonCenCor"), tr("Polygon")},
+        {actionByName("DrawCircle"), tr("Circle")}, {actionByName("DrawArc3P"), tr("Arc")},
+        {actionByName("DrawEllipseAxis"), tr("Ellipse")}, {actionByName("DrawSpline"), tr("Spline")},
+        {actionByName("DrawPoint"), tr("Point")}, {actionByName("DrawHatch"), tr("Hatch")},
+        {actionByName("DrawLineParallel"), tr("Parallel")}, {actionByName("DrawLineBisector"), tr("Bisector")}
     });
     addPage(tr("Modify"), {
-        {actionByName("ModifyMove"), tr("Move / Copy")}, {actionByName("ModifyOffset"), tr("Offset")},
-        {actionByName("ModifyTrim"), tr("Trim")}, {actionByName("ModifyRotate"), tr("Rotate")},
-        {actionByName("ModifyMirror"), tr("Mirror")}, {actionByName("ModifyScale"), tr("Scale")}
+        {actionByName("ModifyMove"), tr("Move / Copy")}, {actionByName("ModifyRotate"), tr("Rotate")},
+        {actionByName("ModifyScale"), tr("Scale")}, {actionByName("ModifyMirror"), tr("Mirror")},
+        {actionByName("ModifyOffset"), tr("Offset")}, {actionByName("ModifyTrim"), tr("Trim")},
+        {actionByName("ModifyTrimAmount"), tr("Lengthen")}, {actionByName("ModifyRound"), tr("Fillet")},
+        {actionByName("ModifyBevel"), tr("Chamfer")}, {actionByName("ModifyStretch"), tr("Stretch")},
+        {actionByName("ModifyCut"), tr("Divide")}, {actionByName("BlocksExplode"), tr("Explode")},
+        {actionByName("ModifyDelete"), tr("Delete")}
     });
     addPage(tr("Annotate"), {
-        {actionByName("DrawText"), tr("Text")}, {actionByName("DimLinear"), tr("Linear")},
-        {actionByName("DimAligned"), tr("Aligned")}, {actionByName("InfoDist"), tr("Distance")}
+        {actionByName("DrawText"), tr("Text")}, {actionByName("DrawMText"), tr("Paragraph")},
+        {actionByName("DimLinear"), tr("Linear")}, {actionByName("DimAligned"), tr("Aligned")},
+        {actionByName("DimRadial"), tr("Radius")}, {actionByName("DimDiametric"), tr("Diameter")},
+        {actionByName("DimAngular"), tr("Angle")}, {actionByName("DimLeader"), tr("Leader")},
+        {actionByName("DimBaseline"), tr("Baseline")}, {actionByName("DimContinue"), tr("Continue")}
+    });
+    addPage(tr("Measure"), {
+        {actionByName("InfoDist"), tr("Distance")}, {actionByName("InfoAngle"), tr("Angle")},
+        {actionByName("InfoArea"), tr("Area")}, {actionByName("InfoTotalLength"), tr("Total length")},
+        {actionByName("InfoPoint"), tr("Point")}
+    });
+    addPage(tr("Blocks"), {
+        {actionByName("BlocksCreate"), tr("Create block")}, {actionByName("BlocksInsert"), tr("Insert block")},
+        {actionByName("BlocksEdit"), tr("Edit block")}, {actionByName("DrawImage"), tr("Image")}
     });
     addPage(tr("View"), {
         {actionByName("ZoomAuto"), tr("Fit drawing")}, {actionByName("ZoomWindow"), tr("Zoom area")},
@@ -393,7 +441,15 @@ void LC_ToolbarFactory::createDraftingToolbar() const {
     auto* restoreWorkspace = actionByName("WorkspaceRestore");
     connect(m_appWin, &QC_ApplicationWindow::workspacesChanged,
             workspacePicker, &LC_WorkspaceListButton::enableSubActions);
+    QAction* allTools = nullptr;
+    for (auto* candidate : m_appWin->findChildren<QToolBar*>()) {
+        if (candidate->property("_fablecad_all_tools").toBool()) {
+            allTools = candidate->toggleViewAction();
+            allTools->setIcon(QIcon(QStringLiteral(":/icons/move_rotate.lci")));
+        }
+    }
     addPage(tr("Workspace"), {
+        {allTools, tr("All tools")},
         {dockAction("layer_dockwidget", ":/icons/layer_list.lci"), tr("Layers")},
         {dockAction("property_sheet", ":/icons/properties.lci"), tr("Properties")},
         {dockAction("command_dockwidget", ":/icons/edit_clear.lci"), tr("Command line")},
@@ -553,6 +609,10 @@ QToolBar *LC_ToolbarFactory::createCategoriesToolbar() {
     toolButton(toolbar, tr("Order"), ":/icons/order.lci", m_actionFactory->orderActions);
 
     addToLeft(toolbar);
+    // The drafting tabs hold the common tools; this full set opens from
+    // Workspace > All tools, so new users start with one place to look.
+    toolbar->setProperty("_fablecad_all_tools", true);
+    toolbar->hide();
     return toolbar;
 }
 

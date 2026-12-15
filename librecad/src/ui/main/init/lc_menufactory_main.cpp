@@ -278,6 +278,9 @@ void LC_MenuFactoryMain::createFileMenu(QMenuBar* menuBar, QList<QMenu*>& topMen
 
     m_menusHolder->m_menuFile = menuFile;
 
+    auto* startPage = menuFile->addAction(tr("Start Page…"));
+    connect(startPage, &QAction::triggered, m_appWin, [window = m_appWin] { window->showStartPage(false); });
+
     auto* recovery = menuFile->addAction(tr("Drawing Recovery…"));
     connect(recovery, &QAction::triggered, m_appWin,
             [window = m_appWin] { window->showDrawingRecovery(false); });

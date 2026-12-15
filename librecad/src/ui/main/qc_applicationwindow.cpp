@@ -124,6 +124,8 @@
 #include "rs_fileio.h"
 #include "rs_settings.h"
 #include "rs_units.h"
+#include "lc_startdialog.h"
+#include "qg_recentfiles.h"
 #include "twostackedlabels.h"
 
 #ifndef QC_APP_ICON
@@ -1575,14 +1577,89 @@ bool QC_ApplicationWindow::newDrawingFromTemplate(const QString& fileName, QC_MD
 /**
  * Menu file -> New (using a predefined Template).
  */
+QString QC_ApplicationWindow::templatesDirectory() {
+    for (const QString& directory : RS_SYSTEM->getDirectoryList("templates")) {
+        if (QDir(directory).exists()) {
+            return directory;
+        }
+    }
+    return {};
+}
+
+QString QC_ApplicationWindow::builtInTemplate(const QString& name) {
+    const QString directory = templatesDirectory();
+    if (directory.isEmpty()) {
+        return {};
+    }
+    const QString path = QDir(directory).filePath(name + QStringLiteral(" (mm, ISO).dxf"));
+    return QFileInfo::exists(path) ? path : QString();
+}
+
 void QC_ApplicationWindow::slotFileNewFromDefaultTemplate() {
     //tried to load template file indicated in RS_Settings
-    const QString templateFileName = LC_GET_ONE_STR("Paths", "Template", "");
+    QString templateFileName = LC_GET_ONE_STR("Paths", "Template", "");
+    // Without a template of their own, metric users start from the ISO
+    // template: the usual layers, line types and dimension sizes.
+    if (templateFileName.isEmpty()
+        && RS_Units::stringToUnit(LC_GET_ONE_STR("Defaults", "Unit", "None")) == RS2::Millimeter) {
+        templateFileName = builtInTemplate(QStringLiteral("Empty"));
+    }
     newDrawingFromTemplate(templateFileName);
 }
 
+void QC_ApplicationWindow::newDrawingFromBuiltInTemplate(const QString& name) {
+    const QString path = builtInTemplate(name);
+    if (path.isEmpty()) {
+        slotFileNewFromDefaultTemplate();
+    }
+    else {
+        newDrawingFromTemplate(path);
+    }
+}
+
+void QC_ApplicationWindow::showStartPage(const bool atStartup) {
+    QStringList recent;
+    for (int i = m_recentFilesList->count() - 1; i >= 0; --i) {
+        recent << m_recentFilesList->get(i);
+    }
+    QString example;
+    for (const QString& directory : RS_SYSTEM->getDirectoryList("examples")) {
+        const QString candidate = QDir(directory).filePath(QStringLiteral("Conveyor project.dxf"));
+        if (QFileInfo::exists(candidate)) {
+            example = candidate;
+            break;
+        }
+    }
+
+    LC_StartDialog dialog(this, recent, example);
+    if (dialog.exec() != QDialog::Accepted) {
+        if (atStartup) {
+            slotFileNewFromDefaultTemplate();
+        }
+        return;
+    }
+    switch (dialog.choice()) {
+        case LC_StartDialog::Choice::Template:
+            newDrawingFromBuiltInTemplate(dialog.file());
+            break;
+        case LC_StartDialog::Choice::File:
+            openFile(dialog.file());
+            break;
+        case LC_StartDialog::Choice::Open:
+            slotFileOpen();
+            break;
+        case LC_StartDialog::Choice::None:
+            break;
+    }
+    if (atStartup && m_windowList.isEmpty()) {
+        // Open was cancelled: keep the usual blank drawing.
+        slotFileNewFromDefaultTemplate();
+    }
+}
+
 void QC_ApplicationWindow::slotFileNewFromTemplate() {
-    const QString fileName = m_dlgHelpr->requestDrawingFileName().first;
+    const QString fileName = QFileDialog::getOpenFileName(this, tr("New From Template"), templatesDirectory(),
+                                                          tr("Drawings (*.dxf *.DXF)"));
     if (fileName.isEmpty()) {
         showStatusMessage(tr("Select Template aborted"), 2000);
         return;
@@ -2717,7 +2794,10 @@ void QC_ApplicationWindow:: keyPressEvent(QKeyEvent* e) {
         case Qt::Key_Return:
         case Qt::Key_Enter:
             // slotKillAllActions();
-            onEnterKey();
+            // Like other CAD programs, Enter with no tool running repeats the last tool.
+            if (!m_actionHandler->repeatLastActionIfIdle()) {
+                onEnterKey();
+            }
             e->accept();
             break;
 

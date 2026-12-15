@@ -128,6 +128,9 @@ bool LC_CustomStyleHelper::loadStyleSheet(const QString& path) {
             QToolBar {
                 spacing: 3px;
                 padding: 1px;
+                /* Without a border rule macOS paints the native (dark) toolbar background. */
+                border: 0;
+                background: palette(window);
             }
             QToolBar QToolButton {
                 padding: 2px;

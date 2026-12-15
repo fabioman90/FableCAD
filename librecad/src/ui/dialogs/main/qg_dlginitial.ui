@@ -204,6 +204,19 @@
            </property>
           </widget>
          </item>
+         <item row="3" column="0">
+          <widget class="QLabel" name="lTheme">
+           <property name="text">
+            <string>Interface theme:</string>
+           </property>
+           <property name="buddy">
+            <cstring>cbTheme</cstring>
+           </property>
+          </widget>
+         </item>
+         <item row="3" column="1">
+          <widget class="QComboBox" name="cbTheme"/>
+         </item>
          <item row="0" column="0">
           <widget class="QLabel" name="lUnit">
            <property name="sizePolicy">

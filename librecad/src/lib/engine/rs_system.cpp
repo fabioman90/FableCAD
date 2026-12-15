@@ -772,6 +772,31 @@ QString RS_System::symbolToLanguage(const QString& symb) {
     return ret;
 }
 
+QString RS_System::languageDisplayName(const QString& symb, const QStringList& available) {
+    const QLocale loc(symb);
+    QString name = loc.nativeLanguageName();
+    if (name.isEmpty()) {
+        return symbolToLanguage(symb);
+    }
+    name[0] = name[0].toUpper();
+    if (symb.contains('_')) {
+        const QString language = symb.section('_', 0, 0);
+        int variants = 0;
+        for (const QString& other : available) {
+            if (other.section('_', 0, 0) == language) {
+                ++variants;
+            }
+        }
+        if (variants > 1) {
+            name += QStringLiteral(" (") + loc.nativeTerritoryName() + ')';
+        }
+    }
+    if (loc.language() != QLocale::English) {
+        name += QStringLiteral(" - ") + QLocale::languageToString(loc.language());
+    }
+    return name;
+}
+
 QString RS_System::systemUiLanguage() const {
     for (const auto& preferred : QLocale::system().uiLanguages()) {
         const auto match = matchLanguage(m_languageList, preferred);

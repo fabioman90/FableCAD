@@ -154,6 +154,12 @@ public:
 
     static QString languageToSymbol(const QString& lang);
     static QString symbolToLanguage(const QString& symb);
+    /**
+     * The name shown in language lists: the language's own name, the region
+     * only when the list has several variants of it, then the English name,
+     * as in "Italiano - Italian" or "Português (Brasil) - Portuguese".
+     */
+    static QString languageDisplayName(const QString& symb, const QStringList& available);
     // Return the entry of languages that stands for lang, empty when none does.
     static QString matchLanguage(const QStringList& languages, const QString& lang);
 
