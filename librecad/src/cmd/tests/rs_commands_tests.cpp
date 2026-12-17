@@ -132,3 +132,42 @@ TEST_CASE("Line gap aliases survive saving and respect user overrides", "[comman
     CHECK(RS_COMMANDS->cmdToAction("bd") == RS2::ActionModifyBreakDivide);
     CHECK(RS_COMMANDS->keycodeToAction("bd") == RS2::ActionModifyBreakDivide);
 }
+
+TEST_CASE("Wrong German defaults in a saved alias file are ignored", "[commands]") {
+    (void)lc::test::application();
+
+    QTemporaryDir dir;
+    REQUIRE(dir.isValid());
+    QFile aliasFile(dir.filePath("librecad.alias"));
+    const auto loadAlias = [&aliasFile](const QByteArray& contents) {
+        REQUIRE(aliasFile.open(QIODevice::WriteOnly | QIODevice::Truncate));
+        aliasFile.write(contents);
+        aliasFile.close();
+        RS_COMMANDS->updateAlias();
+    };
+    const QVariant oldDir = RS_SETTINGS->getSettings()->value("/Paths/OtherSettingsDir");
+    const QVariant oldLanguage = RS_SETTINGS->getSettings()->value("/Appearance/LanguageCmd");
+    LC_SET_ONE("Paths", "OtherSettingsDir", dir.path());
+    const auto restore = qScopeGuard([&] {
+        {
+            const auto paths = RS_SETTINGS->beginGroupGuard("Paths");
+            if (oldDir.isValid()) RS_SETTINGS->write("OtherSettingsDir", oldDir);
+            else RS_SETTINGS->remove("OtherSettingsDir");
+        }
+        const auto appearance = RS_SETTINGS->beginGroupGuard("Appearance");
+        if (oldLanguage.isValid()) RS_SETTINGS->write("LanguageCmd", oldLanguage);
+        else RS_SETTINGS->remove("LanguageCmd");
+    });
+
+    REQUIRE(RS_COMMANDS->cmdToAction("z") == RS2::ActionZoomAuto);
+    LC_SET_ONE("Appearance", "LanguageCmd", QStringLiteral("de"));
+    loadAlias("z\tundo\n");
+    CHECK(RS_COMMANDS->cmdToAction("z") == RS2::ActionZoomAuto);
+
+    // The same line is a choice of the user in any other language.
+    LC_SET_ONE("Appearance", "LanguageCmd", QStringLiteral("en"));
+    loadAlias("z\tundo\n");
+    CHECK(RS_COMMANDS->cmdToAction("z") == RS2::ActionEditUndo);
+    loadAlias("z\tzoomauto\n");
+    CHECK(RS_COMMANDS->cmdToAction("z") == RS2::ActionZoomAuto);
+}

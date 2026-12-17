@@ -1578,10 +1578,19 @@ bool QC_ApplicationWindow::newDrawingFromTemplate(const QString& fileName, QC_MD
  * Menu file -> New (using a predefined Template).
  */
 QString QC_ApplicationWindow::templatesDirectory() {
+    // The sheets in a language folder have their title block in that language;
+    // those in the top folder are in English.
+    const QString language = LC_GET_ONE_STR("Appearance", "Language", RS_SYSTEM->systemUiLanguage())
+                                 .section('_', 0, 0).toLower();
     for (const QString& directory : RS_SYSTEM->getDirectoryList("templates")) {
-        if (QDir(directory).exists()) {
-            return directory;
+        const QDir templates(directory);
+        if (!templates.exists()) {
+            continue;
         }
+        if (!language.isEmpty() && templates.exists(language)) {
+            return templates.filePath(language);
+        }
+        return directory;
     }
     return {};
 }

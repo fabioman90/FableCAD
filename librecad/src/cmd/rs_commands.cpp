@@ -97,6 +97,41 @@ RS2::ActionType findActionIgnoringCase(const QString& command,
     return found;
 }
 
+// Versions before 2.3.0 saved these aliases when the command language was the
+// given one: a wrong translation had taken the place of another command. The
+// saved file would keep them alive after the translations were corrected.
+bool isFormerWrongDefault(const QString& alias, const QString& command) {
+    static const std::map<QString, std::map<QString, QString>> wrongDefaults{
+      {"de", {
+        {"aa", "selectall"}, {"ae", "arc"}, {"alr", "align"}, {"cr", "circle"}, {"h", "free"},
+        {"la", "line2p"}, {"lc", "line2p"}, {"lo", "line2p"}, {"lp", "line2p"}, {"lr", "line2p"},
+        {"lt", "line2p"}, {"mr", "star"}, {"mt", "star"}, {"p", "plineapp"}, {"pr", "plineapp"},
+        {"pt", "plineapp"}, {"rr", "moddelete"}, {"sl", "line2p"}, {"t", "circletan2p"},
+        {"tc", "circletan2p"}, {"x", "modexpltext"}, {"xp", "snaponentity"}, {"z", "undo"},
+        {"zp", "zoomprevious"}
+      }},
+      {"fr", {
+        {"dp", "modmove"}, {"lineoff", "line2p"}, {"mo", "sliney"}, {"np", "snapend"},
+        {"p", "plinedeltwn"}, {"pe", "plinedeltwn"}, {"rg", "restrictvertical"},
+        {"sll", "lineang"}, {"sn", "snapend"}, {"t", "kill"}, {"u", "arc"}, {"zp", "dimvertical"},
+        {"zr", "redo"}
+      }},
+      {"es", {
+        {"zv", "zoompan"}, {"zw", "zoompan"}
+      }},
+      {"pt", {
+        {"ro", "dimradius"}
+      }}
+    };
+    const QString language = LC_GET_ONE_STR("Appearance", "LanguageCmd", "en").section('_', 0, 0).toLower();
+    const auto defaults = wrongDefaults.find(language);
+    if (defaults == wrongDefaults.end()) {
+        return false;
+    }
+    const auto entry = defaults->second.find(alias);
+    return entry != defaults->second.end() && entry->second == command;
+}
+
 // write alias file
 void writeAliasFile(const QString& aliasName,
                     const std::map<QString, RS2::ActionType>& shortCommands,
@@ -333,6 +368,9 @@ std::map<QString, QString> RS_Commands::readAliasFile(const QString& aliasName){
         const QString& cmd = txtList[1];
         // Older builds wrote this exact default into librecad.alias.
         if (alias == QStringLiteral("tr") && cmd == QStringLiteral("circletan2cp")) {
+            continue;
+        }
+        if (isFormerWrongDefault(alias, cmd)) {
             continue;
         }
         const RS2::ActionType action = commandToAction(cmd);
