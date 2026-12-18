@@ -105,7 +105,10 @@ void LC_LastOpenFilesOpener::openLastOpenFiles(QStringList &fileList,  QSplashSc
         if (!files_loaded) {
             if (LC_StartDialog::showAtStartup()) {
                 // After the main window is on screen, so the start window sits on it.
-                QTimer::singleShot(0, m_appWindow, [window = m_appWindow] { window->showStartPage(true); });
+                // macOS delivers a file double-clicked in Finder as an event
+                // shortly after launch, and holds it back while a modal window
+                // is up. Give it time to arrive before showing the start page.
+                QTimer::singleShot(700, m_appWindow, [window = m_appWindow] { window->showStartPage(true); });
             }
             else {
                 m_appWindow->slotFileNewFromDefaultTemplate();

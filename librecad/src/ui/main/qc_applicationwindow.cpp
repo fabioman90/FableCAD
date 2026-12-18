@@ -1627,6 +1627,10 @@ void QC_ApplicationWindow::newDrawingFromBuiltInTemplate(const QString& name) {
 }
 
 void QC_ApplicationWindow::showStartPage(const bool atStartup) {
+    // A drawing double-clicked in Finder arrives just after launch; if it is
+    // already open, the start page is not needed.
+    if (atStartup && !m_windowList.isEmpty())
+        return;
     QStringList recent;
     for (int i = m_recentFilesList->count() - 1; i >= 0; --i) {
         recent << m_recentFilesList->get(i);
