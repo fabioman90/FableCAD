@@ -18,7 +18,11 @@ DisableProgramGroupPage=yes
 PrivilegesRequired=lowest
 ArchitecturesAllowed=x64compatible
 ArchitecturesInstallIn64BitMode=x64compatible
+#ifdef Trial
+OutputBaseFilename=FableCAD-2027-{#AppVersion}-Trial-Windows-x64
+#else
 OutputBaseFilename=FableCAD-2027-{#AppVersion}-Windows-x64
+#endif
 SetupIconFile=..\librecad\res\images\fablecad.ico
 UninstallDisplayIcon={app}\FableCAD.exe
 UninstallDisplayName=FableCAD 2027

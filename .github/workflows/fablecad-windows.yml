@@ -13,6 +13,7 @@ on:
       - 'librecad/res/images/fablecad.*'
       - 'CMakeLists.txt'
       - 'librecad/src/ui/main/release_check/**'
+      - 'librecad/src/main/lc_trial.*'
 
 permissions:
   contents: read
@@ -20,6 +21,13 @@ permissions:
 jobs:
   WindowsX64:
     runs-on: windows-2025
+    strategy:
+      fail-fast: false
+      matrix:
+        edition: [full, trial]
+    env:
+      # The trial runs for 30 days and has no updater: buying the full edition replaces it.
+      SUFFIX: ${{ matrix.edition == 'trial' && '-Trial' || '' }}
     steps:
       - uses: actions/checkout@v4
       - uses: jurplel/install-qt-action@v4
@@ -67,7 +75,12 @@ jobs:
         shell: pwsh
         run: |
           $ErrorActionPreference = 'Stop'
-          cmake -S . -B generated -G Ninja -DCMAKE_BUILD_TYPE=Release "-DBOOST_ROOT=$PWD/boost_1_87_0" -DBUILD_TESTS=OFF -DLIBRECAD_ENABLE_OPENTYPE=OFF -DFABLECAD_EDITION_YEAR=2027 "-DFABLECAD_WINSPARKLE_DIR=$PWD/WinSparkle-0.9.4" -DFABLECAD_WINSPARKLE_FEED_URL=https://github.com/fabioman90/FableCAD/releases/download/2027/appcast-windows.xml -DFABLECAD_WINSPARKLE_PUBLIC_KEY=cMXgThxtsyTy+6K3y55QWTFrC1/UjMfSM2Oyyvh7P9s=
+          if ('${{ matrix.edition }}' -eq 'trial') {
+            $edition = @('-DFABLECAD_TRIAL_DAYS=30')
+          } else {
+            $edition = @("-DFABLECAD_WINSPARKLE_DIR=$PWD/WinSparkle-0.9.4", '-DFABLECAD_WINSPARKLE_FEED_URL=https://github.com/fabioman90/FableCAD/releases/download/2027/appcast-windows.xml', '-DFABLECAD_WINSPARKLE_PUBLIC_KEY=cMXgThxtsyTy+6K3y55QWTFrC1/UjMfSM2Oyyvh7P9s=')
+          }
+          cmake -S . -B generated -G Ninja -DCMAKE_BUILD_TYPE=Release "-DBOOST_ROOT=$PWD/boost_1_87_0" -DBUILD_TESTS=OFF -DLIBRECAD_ENABLE_OPENTYPE=OFF -DFABLECAD_EDITION_YEAR=2027 @edition
           if ($LASTEXITCODE) { exit $LASTEXITCODE }
           cmake --build generated --parallel 4
           if ($LASTEXITCODE) { exit $LASTEXITCODE }
@@ -76,8 +89,11 @@ jobs:
           windeployqt --release --compiler-runtime staging/bin/FableCAD.exe
           if ($LASTEXITCODE) { exit $LASTEXITCODE }
           ./scripts/copy-vc-runtime.ps1 -Architecture AMD64 -Destination staging/bin
-          if (!(Test-Path staging/bin/platforms/qwindows.dll) -or !(Test-Path staging/bin/iconengines/lc_svgiconengine.dll) -or !(Test-Path staging/bin/WinSparkle.dll)) {
+          if (!(Test-Path staging/bin/platforms/qwindows.dll) -or !(Test-Path staging/bin/iconengines/lc_svgiconengine.dll)) {
             throw 'The Windows package is missing a required Qt plugin.'
+          }
+          if ((Test-Path staging/bin/WinSparkle.dll) -ne ('${{ matrix.edition }}' -eq 'full')) {
+            throw 'Only the full edition must contain the WinSparkle updater.'
           }
 
       - name: Bundle the drawing tools
@@ -129,7 +145,9 @@ jobs:
             choco install innosetup --yes --no-progress
             if ($LASTEXITCODE) { exit $LASTEXITCODE }
           }
-          & $compiler "/DStagingDir=$PWD/staging/bin" "/O$PWD/dist" scripts/fablecad-windows.iss
+          $defines = @("/DStagingDir=$PWD/staging/bin", "/O$PWD/dist")
+          if ('${{ matrix.edition }}' -eq 'trial') { $defines += '/DTrial' }
+          & $compiler @defines scripts/fablecad-windows.iss
           if ($LASTEXITCODE) { exit $LASTEXITCODE }
 
       - name: Verify the installed program
@@ -138,7 +156,7 @@ jobs:
           $ErrorActionPreference = 'Stop'
           $version = (Select-String -Path scripts/fablecad-windows.iss -Pattern '#define AppVersion "(.+)"').Matches[0].Groups[1].Value
           # Not -Wait: it also waits for FableCAD, which the installer starts.
-          $setup = Start-Process "dist/FableCAD-2027-$version-Windows-x64.exe" -ArgumentList '/VERYSILENT','/SP-','/SUPPRESSMSGBOXES','/LANG=it','/LOG=dist-install.log' -PassThru
+          $setup = Start-Process "dist/FableCAD-2027-$version$env:SUFFIX-Windows-x64.exe" -ArgumentList '/VERYSILENT','/SP-','/SUPPRESSMSGBOXES','/LANG=it','/LOG=dist-install.log' -PassThru
           $null = $setup.Handle
           if (!$setup.WaitForExit(600000)) { throw 'The installer did not finish in 10 minutes.' }
           if ($setup.ExitCode) { Get-Content dist-install.log -Tail 40; throw 'The installer failed.' }
@@ -164,6 +182,6 @@ jobs:
           'Installed program, file types and desktop shortcut verified.'
       - uses: actions/upload-artifact@v4
         with:
-          name: FableCAD-2027-Windows-x64
-          path: dist/FableCAD-2027-*-Windows-x64.exe
+          name: FableCAD-2027${{ env.SUFFIX }}-Windows-x64
+          path: dist/FableCAD-2027-*${{ env.SUFFIX }}-Windows-x64.exe
           if-no-files-found: error
