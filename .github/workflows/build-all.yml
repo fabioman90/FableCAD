@@ -185,7 +185,7 @@ jobs:
           retention-days: 2
 
   BuildMacOS:
-    runs-on: macos-15
+    runs-on: macos-15-intel
     outputs:
       output1: ${{ steps.artifact-upload-step.outputs.artifact-id }}
     steps:
