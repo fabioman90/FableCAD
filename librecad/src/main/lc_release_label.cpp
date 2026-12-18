@@ -37,8 +37,12 @@ const char* LCVersion() {
 }
 
 const char* LCApplicationDisplayName() {
-#ifdef FABLECAD_EDITION_YEAR
+#if defined(FABLECAD_EDITION_YEAR) && defined(FABLECAD_TRIAL_DAYS)
+    return "FableCAD " XSTR(FABLECAD_EDITION_YEAR) " Trial";
+#elif defined(FABLECAD_EDITION_YEAR)
     return "FableCAD " XSTR(FABLECAD_EDITION_YEAR);
+#elif defined(FABLECAD_TRIAL_DAYS)
+    return "FableCAD Trial";
 #else
     return "FableCAD";
 #endif

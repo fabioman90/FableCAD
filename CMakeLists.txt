@@ -1,5 +1,14 @@
 cmake_minimum_required (VERSION 3.28)
-project (LibreCAD VERSION 2.3.0)
+
+# Without this the Mac editor is built for the SDK's own macOS (27) and will
+# not start on older systems. Qt 6.9 supports macOS 12, so target that.
+# Ignored on other platforms; an explicit value (or MACOSX_DEPLOYMENT_TARGET)
+# still wins.
+if (NOT CMAKE_OSX_DEPLOYMENT_TARGET)
+    set (CMAKE_OSX_DEPLOYMENT_TARGET "12.0" CACHE STRING "Minimum macOS version" FORCE)
+endif ()
+
+project (LibreCAD VERSION 2.3.1)
 
 set (CMAKE_CXX_STANDARD 17)
 set (CMAKE_CXX_STANDARD_REQUIRED ON)
@@ -50,6 +59,13 @@ if(NOT FABLECAD_EDITION_YEAR STREQUAL "")
     endif()
     set_property(SOURCE librecad/src/main/lc_release_label.cpp APPEND PROPERTY
         COMPILE_DEFINITIONS "FABLECAD_EDITION_YEAR=${FABLECAD_EDITION_YEAR}")
+endif()
+set(FABLECAD_TRIAL_DAYS "" CACHE STRING "Build a time-limited trial that runs for this many days")
+if(NOT FABLECAD_TRIAL_DAYS STREQUAL "")
+    if(NOT FABLECAD_TRIAL_DAYS MATCHES "^[1-9][0-9]?$")
+        message(FATAL_ERROR "FABLECAD_TRIAL_DAYS must be a number of days from 1 to 99")
+    endif()
+    add_compile_definitions(FABLECAD_TRIAL_DAYS=${FABLECAD_TRIAL_DAYS})
 endif()
 add_compile_definitions (LC_PRERELEASE=true)
 add_compile_definitions (QT_USE_QSTRINGBUILDER)
@@ -2366,6 +2382,8 @@ endif ()
 set (MAIN_SOURCES
      librecad/src/main/main.cpp
     librecad/src/main/lc_release_label.cpp
+    librecad/src/main/lc_trial.cpp
+    librecad/src/main/lc_trial.h
     librecad/src/main/console_command_utils.cpp
     librecad/src/main/console_command_utils.h
     librecad/src/main/console_dxf2dwg.cpp
@@ -2396,7 +2414,11 @@ if(APPLE)
     set(FABLECAD_SPARKLE_FEED_URL "" CACHE STRING "HTTPS URL of the signed Sparkle appcast")
     set(FABLECAD_SPARKLE_PUBLIC_KEY "" CACHE STRING "Public Ed25519 key for Sparkle")
     set(FABLECAD_SPARKLE_PLIST "")
-    if(NOT FABLECAD_EDITION_YEAR STREQUAL "" AND
+    if(NOT FABLECAD_TRIAL_DAYS STREQUAL "" AND
+       (FABLECAD_SPARKLE_FRAMEWORK OR FABLECAD_SPARKLE_FEED_URL OR FABLECAD_SPARKLE_PUBLIC_KEY))
+        message(FATAL_ERROR "A trial build must not include the Sparkle updater")
+    endif()
+    if(NOT FABLECAD_EDITION_YEAR STREQUAL "" AND FABLECAD_TRIAL_DAYS STREQUAL "" AND
        (NOT FABLECAD_EDITION_YEAR MATCHES "^20[0-9][0-9]$" OR
         NOT FABLECAD_SPARKLE_FEED_URL MATCHES "^https://[^/]+/([^/]+/)*${FABLECAD_EDITION_YEAR}/appcast[.]xml$"))
         message(FATAL_ERROR "An annual edition needs a four-digit year and a matching HTTPS /YEAR/appcast.xml")
@@ -2497,6 +2519,10 @@ if(WIN32)
     set(FABLECAD_WINSPARKLE_DIR "" CACHE PATH "Path to the extracted WinSparkle release")
     set(FABLECAD_WINSPARKLE_FEED_URL "" CACHE STRING "HTTPS URL of the signed Windows appcast")
     set(FABLECAD_WINSPARKLE_PUBLIC_KEY "" CACHE STRING "Public Ed25519 key for WinSparkle")
+    if(NOT FABLECAD_TRIAL_DAYS STREQUAL "" AND
+       (FABLECAD_WINSPARKLE_DIR OR FABLECAD_WINSPARKLE_FEED_URL OR FABLECAD_WINSPARKLE_PUBLIC_KEY))
+        message(FATAL_ERROR "A trial build must not include the WinSparkle updater")
+    endif()
     if(FABLECAD_WINSPARKLE_DIR OR FABLECAD_WINSPARKLE_FEED_URL OR FABLECAD_WINSPARKLE_PUBLIC_KEY)
         string(LENGTH "${FABLECAD_WINSPARKLE_PUBLIC_KEY}" key_length)
         if(CMAKE_SYSTEM_PROCESSOR MATCHES "ARM64|aarch64")
@@ -2882,6 +2908,8 @@ if (BUILD_TESTS)
         librecad/src/lib/creation/tests/lc_action_draw_line_snake_commands_tests.cpp
         librecad/src/lib/creation/tests/lc_closedshapetoolstests.cpp
         librecad/src/cmd/tests/rs_commands_tests.cpp
+        librecad/src/main/lc_trial.cpp
+        librecad/src/main/tests/lc_trial_tests.cpp
         librecad/src/lib/engine/undo/tests/rs_undo_tests.cpp
         librecad/src/lib/filters/tests/dwg_entity_encode_round_trip_tests.cpp
         librecad/src/lib/filters/tests/lc_attrib_embedded_mtext_dwg_tests.cpp

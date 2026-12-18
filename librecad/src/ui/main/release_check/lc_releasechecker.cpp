@@ -146,6 +146,11 @@ LC_ReleaseInfo LC_ReleaseChecker::getOwnReleaseInfo(const QString& tagName, cons
 }
 
 void LC_ReleaseChecker::checkForNewVersion(const bool forceCheck) {
+#ifdef FABLECAD_TRIAL_DAYS
+    // A trial build has no updates: buying the full edition replaces it.
+    Q_UNUSED(forceCheck);
+    return;
+#endif
 #ifdef FABLECAD_SPARKLE
     if (LC_SparkleUpdater::check(forceCheck, LC_GET_ONE_BOOL("Startup", "CheckForNewVersions", true)))
         return;

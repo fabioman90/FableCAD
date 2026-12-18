@@ -1264,11 +1264,19 @@ bool LC_DocumentsStorage::loadGraphic(RS_Graphic* graphic, const QString &filena
         if (!projection.remove())
             return false;
         experimental = std::make_unique<AcadrustSession>(graphic->getGraphicView());
-        if (!experimental->open(helper, filename, projectionPath)) {
+        if (experimental->open(helper, filename, projectionPath)) {
+            input = projectionPath;
+        } else {
+            // A damaged auxiliary record (e.g. a MATERIAL written by an early
+            // FableCAD build) makes the editable reader refuse the whole file.
+            // Open it with the classic reader instead of not opening it at all.
             RS_DIALOGFACTORY->commandMessage(experimental->error);
-            return false;
+            RS_DIALOGFACTORY->commandMessage(
+                tr("This DWG was opened with the compatibility reader."));
+            experimental.reset();
+            QFile::remove(projectionPath);
+            graphic->initForNewDocument();
         }
-        input = projectionPath;
     }
 #endif
     const bool ret = RS_FileIO::instance()->fileImport(*graphic, input, type, nullptr, encoding);

@@ -60,6 +60,7 @@
 #include "main.h"
 
 #include "lc_iconcolorsoptions.h"
+#include "lc_trial.h"
 #include "qc_applicationwindow.h"
 #include "qg_dlginitial.h"
 #include "rs_debug.h"
@@ -498,6 +499,8 @@ int main(int argc, char** argv) {
     initSystem(argv, app);
     loadTranslations();
     showFirstLoadSetupDialog(first_load);
+    if (!LC_Trial::checkOnStartup())
+        return 0;
     if (first_load)
         loadTranslations();
 

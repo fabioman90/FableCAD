@@ -36,6 +36,9 @@ public:
     /** Whether to show it when FableCAD starts (Startup/ShowStartPage). */
     static bool showAtStartup();
 
+    /** Close the page and open \a file, e.g. one macOS asked to open. */
+    void openInstead(const QString& file) { choose(Choice::File, file); }
+
 private:
     void choose(Choice choice, const QString& file);
 
