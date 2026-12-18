@@ -2962,6 +2962,14 @@ bool QC_ApplicationWindow::eventFilter(QObject* obj, QEvent* event) {
     }
     if (QEvent::FileOpen == event->type()) {
         const auto* openEvent = static_cast<QFileOpenEvent*>(event);
+        // macOS can deliver the file FableCAD was launched with after the
+        // start page is already up. Opening it underneath that modal page
+        // and then again from the page's own choice crashed, so let the
+        // page close and open this file through its normal path.
+        if (auto* start = qobject_cast<LC_StartDialog*>(QApplication::activeModalWidget())) {
+            start->openInstead(openEvent->file());
+            return true;
+        }
         openFile(openEvent->file(), RS2::FormatUnknown);
         return true;
     }

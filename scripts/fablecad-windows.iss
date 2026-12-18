@@ -1,4 +1,4 @@
-﻿#define AppVersion "2.3.0"
+﻿#define AppVersion "2.3.1"
 
 [Setup]
 AppId=FableCAD.2027

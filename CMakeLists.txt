@@ -1,5 +1,14 @@
 cmake_minimum_required (VERSION 3.28)
-project (LibreCAD VERSION 2.3.0)
+
+# Without this the Mac editor is built for the SDK's own macOS (27) and will
+# not start on older systems. Qt 6.9 supports macOS 12, so target that.
+# Ignored on other platforms; an explicit value (or MACOSX_DEPLOYMENT_TARGET)
+# still wins.
+if (NOT CMAKE_OSX_DEPLOYMENT_TARGET)
+    set (CMAKE_OSX_DEPLOYMENT_TARGET "12.0" CACHE STRING "Minimum macOS version" FORCE)
+endif ()
+
+project (LibreCAD VERSION 2.3.1)
 
 set (CMAKE_CXX_STANDARD 17)
 set (CMAKE_CXX_STANDARD_REQUIRED ON)
