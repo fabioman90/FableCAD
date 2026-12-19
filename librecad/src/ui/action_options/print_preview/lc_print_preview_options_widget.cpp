@@ -377,6 +377,11 @@ void LC_PrintPreviewOptionsWidget::scale(const QString& newScale, const bool for
             scaleToUse = newScale;
         }
     }
+    // The combo box selects its "Custom" placeholder (or nothing) while its
+    // items are rebuilt; there is no scale to apply then, and nothing to warn about.
+    if (scaleToUse.trimmed().isEmpty() || scaleToUse == tr("Custom")) {
+        return;
+    }
     bool parseOk = false;
     const double factor = parseScaleString(scaleToUse, parseOk);
     if (m_action != nullptr) {

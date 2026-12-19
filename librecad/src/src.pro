@@ -2435,6 +2435,7 @@ HEADERS += \
     plugins/intern/qc_actiongetselect.h \
     plugins/intern/qc_actiongetent.h \
     main/main.h \
+    main/lc_trial.h \
     main/console_dxf2dwg.h \
     main/console_dxf2pdf/console_dxf2pdf.h \
     main/console_dxf2pdf/pdf_print_loop.h
@@ -2446,6 +2447,7 @@ SOURCES += \
     plugins/intern/qc_actiongetselect.cpp \
     plugins/intern/qc_actiongetent.cpp \
     main/main.cpp \
+    main/lc_trial.cpp \
     main/lc_release_label.cpp \
     main/console_dxf2dwg.cpp \
     main/console_dxf2pdf/console_dxf2pdf.cpp \
