@@ -420,6 +420,7 @@ protected:
     m_dwgWriteEntityPlansBySource.clear();
     m_dwgWriteHandleRemap.clear();
     m_dwgWriteKnownHandles.clear();
+    m_dwgWriteStructuralHandles.clear();
     m_dwgWriteEntityHandleByEntity.clear();
     m_dwgWriteEntityHandleMapPrepared = false;
     m_dwgWriteGeneratedEntityHandleByEntity.clear();
@@ -1611,6 +1612,14 @@ protected:
                  : DwgWriteReferenceStatus::Committed;
     }
 
+    // A source object at a structural handle is moved to a fresh one. Without
+    // that move the source has no object there this export writes, and the
+    // record the writer puts under the handle is not the one referred to.
+    if (identityStatus == DwgWriteIdentityLookup::Missing &&
+        m_dwgWriteStructuralHandles.count(sourceHandle) != 0 &&
+        !hasDwgWriteHandleRemap(sourceHandle))
+      return DwgWriteReferenceStatus::Missing;
+
     if (outputHandle != nullptr)
       *outputHandle = resolveDwgWriteHandle(sourceHandle);
     return DwgWriteReferenceStatus::Resolved;
@@ -1665,9 +1674,11 @@ protected:
 
     // These dictionaries are fixed structural objects, not ordinary
     // source-backed OBJECTS. Resolve them before probing entity/object
-    // maps so receipt validation can use their fixed identity.
-    if (sourceHandle == DRW::DwgNamedObjectsDictionaryHandle ||
-        sourceHandle == DRW::DwgAcadGroupDictionaryHandle) {
+    // maps so receipt validation can use their fixed identity. An ordinary
+    // object of the source at one of these handles has been moved away.
+    if ((sourceHandle == DRW::DwgNamedObjectsDictionaryHandle ||
+         sourceHandle == DRW::DwgAcadGroupDictionaryHandle) &&
+        !hasDwgWriteHandleRemap(sourceHandle)) {
       if (outputHandle != nullptr)
         *outputHandle = sourceHandle;
       if (targetKind != nullptr)
@@ -1774,8 +1785,9 @@ protected:
         *outputHandle = DRW::DwgPaperSpaceBlockRecordHandle;
       return DwgWriteReferenceStatus::LegacySpaceAlias;
     }
-    if (sourceHandle == DRW::DwgNamedObjectsDictionaryHandle ||
-        sourceHandle == DRW::DwgAcadGroupDictionaryHandle) {
+    if ((sourceHandle == DRW::DwgNamedObjectsDictionaryHandle ||
+         sourceHandle == DRW::DwgAcadGroupDictionaryHandle) &&
+        !hasDwgWriteHandleRemap(sourceHandle)) {
       if (outputHandle != nullptr)
         *outputHandle = sourceHandle;
       return DwgWriteReferenceStatus::LegacySpaceAlias;
@@ -1888,6 +1900,9 @@ protected:
   // Structural object identities and selected output targets.
   std::map<std::uint32_t, std::uint32_t> m_dwgWriteHandleRemap;
   std::set<std::uint32_t> m_dwgWriteKnownHandles;
+  // Handles the writer's own control objects and table records occupy. They
+  // are known handles, but no source object is written under one of them.
+  std::set<std::uint32_t> m_dwgWriteStructuralHandles;
 
   // Entity source identity and commit state.
   std::map<const RS_Entity *, std::uint32_t> m_dwgWriteEntityHandleByEntity;
@@ -3150,6 +3165,9 @@ private:
   // What the codec left out of the last export (DXF or DWG leftOut()).
   std::map<std::string, std::size_t> m_writeLeftOut;
   std::map<std::string, std::size_t> m_shapeLeftOut;
+  // Hatches writeHatch() could not write. A set, because a DWG export may call
+  // it more than once for the same hatch.
+  std::set<const RS_Hatch *> m_hatchesLeftOut;
   QString m_shapeExportDirectory;
   std::map<std::uint32_t, QString> m_shapeFileResolvedPaths;
   struct ShapeExportRecord {

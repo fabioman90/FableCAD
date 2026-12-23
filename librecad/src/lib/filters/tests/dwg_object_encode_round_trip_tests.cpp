@@ -35,6 +35,7 @@
 
 #include <catch2/catch_approx.hpp>
 #include <catch2/catch_test_macros.hpp>
+#include <catch2/generators/catch_generators.hpp>
 
 #include <limits>
 #include <memory>
@@ -7522,6 +7523,44 @@ TEST_CASE("DRW_MLeaderStyle rejects CMC indices outside unsigned DWG BS",
     CHECK_FALSE(DrwObjectEncodeTestAccess::encodeMLeaderStyle(
         source, DRW::AC1021, &wideBody));
     CHECK(wideBody.data() == wideBytes);
+}
+
+TEST_CASE("DRW_MLeaderStyle encodes the packed colours of a DXF",
+          "[dwg-write][object-encode][mleaderstyle]") {
+    struct Colour {
+        std::uint32_t m_packed;
+        std::uint32_t m_index;     // as the DWG reader reports it
+        std::uint32_t m_indexR2000;
+        std::int32_t m_rgb;        // -1: no true colour
+    };
+    const Colour colour = GENERATE(Colour{0xC0000000u, 256u, 256u, -1},
+                                   Colour{0xC1000000u, 0u, 0u, -1},
+                                   Colour{0xC2FF0000u, 256u, 1u, 0xFF0000},
+                                   Colour{0xC3000005u, 5u, 5u, -1});
+    const DRW::Version version = GENERATE(DRW::AC1015, DRW::AC1018, DRW::AC1032);
+    CAPTURE(colour.m_packed, version);
+
+    DRW_MLeaderStyle source;
+    source.leaderColor = static_cast<int>(colour.m_packed);
+    source.textColor = source.leaderColor;
+    source.blockColor = source.leaderColor;
+    dwgBufferW body;
+    REQUIRE(DrwObjectEncodeTestAccess::encodeMLeaderStyle(source, version, &body));
+
+    auto bytes = snapshot(body);
+    dwgBuffer reader(bytes.data(), bytes.size());
+    if (version >= DRW::AC1024)
+        (void)reader.getBitShort(); // style version
+    for (int i = 0; i < 3; ++i)
+        (void)reader.getBitShort(); // content type, draw orders
+    (void)reader.getBitLong();
+    (void)reader.getBitDouble();
+    (void)reader.getBitDouble();
+    (void)reader.getBitShort(); // leader type
+    std::int32_t rgb = -1;
+    CHECK(reader.getCmColor(version, &rgb) ==
+          (version < DRW::AC1018 ? colour.m_indexR2000 : colour.m_index));
+    CHECK(rgb == (version < DRW::AC1018 ? -1 : colour.m_rgb));
 }
 
 TEST_CASE("DRW_MLeaderStyle rejects non-finite DWG values",

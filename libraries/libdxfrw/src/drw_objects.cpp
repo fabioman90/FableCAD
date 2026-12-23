@@ -72,6 +72,65 @@ bool validUnsignedBitShort(int value) {
         && value <= std::numeric_limits<std::uint16_t>::max();
 }
 
+// MLEADERSTYLE colours hold an ACI index when read from DWG, and the packed
+// CMC value (0xC0 ByLayer, 0xC1 ByBlock, 0xC2 true colour, 0xC3 ACI, in the top
+// byte) when read from DXF, where groups 91, 93 and 94 carry it as is.
+bool isPackedCmColor(int value) {
+    const std::uint32_t type = static_cast<std::uint32_t>(value) >> 24;
+    return type >= 0xC0u && type <= 0xC3u;
+}
+
+bool validCmColor(int value) {
+    return validUnsignedBitShort(value) || isPackedCmColor(value);
+}
+
+std::uint16_t nearestAciColor(int rgb) {
+    const int red = (rgb >> 16) & 0xFF;
+    const int green = (rgb >> 8) & 0xFF;
+    const int blue = rgb & 0xFF;
+    int best = 7;
+    int bestDistance = std::numeric_limits<int>::max();
+    for (int i = 1; i < 256; ++i) {
+        const int dr = red - DRW::dxfColors[i][0];
+        const int dg = green - DRW::dxfColors[i][1];
+        const int db = blue - DRW::dxfColors[i][2];
+        const int distance = dr * dr + dg * dg + db * db;
+        if (distance < bestDistance) {
+            bestDistance = distance;
+            best = i;
+        }
+    }
+    return static_cast<std::uint16_t>(best);
+}
+
+void putIndexedOrPackedCmColor(dwgBufferW *buf, DRW::Version version,
+                               int value) {
+    if (!isPackedCmColor(value)) {
+        buf->putCmColor(version, static_cast<std::uint16_t>(value));
+        return;
+    }
+    const std::uint32_t packed = static_cast<std::uint32_t>(value);
+    switch (packed >> 24) {
+    case 0xC1u:
+        buf->putCmColor(version, 0);
+        break;
+    case 0xC2u: {
+        const int rgb = static_cast<int>(packed & 0xFFFFFFu);
+        // R2000 has no true colour: the nearest index stands in for it.
+        const std::uint16_t index = version < DRW::AC1018
+            ? nearestAciColor(rgb) : std::uint16_t{256};
+        buf->putCmColor(version, index, rgb, UTF8STRING(), UTF8STRING());
+        break;
+    }
+    case 0xC3u:
+        buf->putCmColor(version, static_cast<std::uint16_t>(packed & 0xFFu));
+        break;
+    default:
+        buf->putCmColor(version, 256);
+        break;
+    }
+}
+
 bool validDictionaryHardOwner(int value) {
     return value == 0 || value == 1;
 }
@@ -16123,9 +16182,9 @@ bool DRW_MLeaderStyle::validateDwgPayload(DRW::Version version) const {
         && reactorHandles.size() <= dwgSafety::MaxReactorCount
         && extensionDictionaryFlag() <= 1
         && (version < DRW::AC1024 || styleVersion <= 10)
-        && validUnsignedBitShort(leaderColor)
-        && validUnsignedBitShort(textColor)
-        && validUnsignedBitShort(blockColor)
+        && validCmColor(leaderColor)
+        && validCmColor(textColor)
+        && validCmColor(blockColor)
         && std::isfinite(firstSegmentAngle)
         && std::isfinite(secondSegmentAngle)
         && std::isfinite(landingGap)
@@ -16163,7 +16222,7 @@ bool DRW_MLeaderStyle::encodeDwg(DRW::Version version, dwgBufferW *buf,
     buf->putBitDouble(firstSegmentAngle);
     buf->putBitDouble(secondSegmentAngle);
     buf->putBitShort(leaderType);
-    buf->putCmColor(version, static_cast<std::uint16_t>(leaderColor));
+    putIndexedOrPackedCmColor(buf, version, leaderColor);
     buf->putBitLong(leaderLineWeight);
     buf->putBit(landingEnabled ? 1 : 0);
     buf->putBitDouble(landingGap);
@@ -16179,13 +16238,13 @@ bool DRW_MLeaderStyle::encodeDwg(DRW::Version version, dwgBufferW *buf,
     if (styleVersion >= 2)
         buf->putBitShort(textAngleType);
     buf->putBitShort(textAlignmentType);
-    buf->putCmColor(version, static_cast<std::uint16_t>(textColor));
+    putIndexedOrPackedCmColor(buf, version, textColor);
     buf->putBitDouble(textHeight);
     buf->putBit(textFrameEnabled ? 1 : 0);
     if (styleVersion >= 2)
         buf->putBit(alwaysAlignTextLeft ? 1 : 0);
     buf->putBitDouble(alignSpace);
-    buf->putCmColor(version, static_cast<std::uint16_t>(blockColor));
+    putIndexedOrPackedCmColor(buf, version, blockColor);
     buf->putBitDouble(blockScale.x);
     buf->putBitDouble(blockScale.y);
     buf->putBitDouble(blockScale.z);

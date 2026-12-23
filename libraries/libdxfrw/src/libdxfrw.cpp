@@ -11124,6 +11124,9 @@ bool dxfRW::processObjects() {
         else if (normalizedEntity == "DICTIONARYVAR") {
             processed = processDictionaryVar();
         }
+        else if (normalizedEntity == "ACDBPLACEHOLDER") {
+            processed = processAcDbPlaceholder();
+        }
         else if (normalizedEntity == "XRECORD") {
             processed = processXRecord();
         }
@@ -12336,6 +12339,34 @@ bool dxfRW::processDictionaryVar() {
         }
 
         if (!captureAndParseRawDxfGroup(raw, code, var)) {
+            return setError( DRW::BAD_CODE_PARSED);
+        }
+    }
+
+    return setError(DRW::BAD_READ_OBJECTS);
+}
+
+// The entries of ACAD_PLOTSTYLENAME, its required default among them, are
+// ACDBPLACEHOLDER objects: without the typed object that dictionary has no
+// target in DWG and the whole drawing cannot be saved.
+bool dxfRW::processAcDbPlaceholder() {
+    DRW_DBG("dxfRW::processAcDbPlaceholder");
+    int code;
+    DRW_AcDbPlaceholder placeholder;
+    DRW_RawDxfObject raw;       //data-only type: also preserved for DXF re-emit
+    raw.name = nextentity;
+    while (reader->readRec(&code)) {
+        DRW_DBG(code); DRW_DBG("\n");
+        if (0 == code) {
+            if (!acceptObjectBoundary(code))
+                return setError(DRW::BAD_READ_OBJECTS);
+            DRW_DBG(nextentity); DRW_DBG("\n");
+            iface->addAcDbPlaceholder(placeholder);
+            iface->addRawDxfObject(raw);
+            return true;  //found new entity or ENDSEC, terminate
+        }
+
+        if (!captureAndParseRawDxfGroup(raw, code, placeholder)) {
             return setError( DRW::BAD_CODE_PARSED);
         }
     }

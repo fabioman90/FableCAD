@@ -2645,6 +2645,32 @@ bool isFixedStructuralDwgHandle(std::uint32_t h) {
   return kFixed.count(h) != 0;
 }
 
+// The writer generates the named-objects root at 0xC and ACAD_GROUP at 0xD, so
+// a source record that plays that part is not written a second time. Only the
+// part counts, not the handle: a DXF of another program (ezdxf, for one) numbers
+// its objects freely and may hold any other dictionary there. Taken for the
+// generated ones, those were left out while references to them were kept, and
+// the receipts then refused the whole file.
+bool isGeneratedDwgDictionary(
+    const LC_DwgAdvancedMetadata &metadata,
+    const LC_DwgAdvancedMetadata::DictionaryRecord &record) {
+  if (record.handle != DRW::DwgNamedObjectsDictionaryHandle &&
+      record.handle != DRW::DwgAcadGroupDictionaryHandle)
+    return false;
+  const bool isRoot = record.handle == DRW::DwgNamedObjectsDictionaryHandle;
+  for (const auto &owner : metadata.dictionaries()) {
+    for (const auto &entry : owner.entries) {
+      if (entry.handle != record.handle)
+        continue;
+      // The root is in no dictionary; ACAD_GROUP is in the root at 0xC.
+      if (isRoot || entry.name != "ACAD_GROUP" ||
+          owner.handle != DRW::DwgNamedObjectsDictionaryHandle)
+        return false;
+    }
+  }
+  return true;
+}
+
 bool isRawViewportEntityHeaderControl(
     const LC_DwgAdvancedMetadata::RawObjectRecord &record) {
   return !record.isEntity &&
@@ -10442,36 +10468,20 @@ void RS_FilterDXFRW::addHatch(const DRW_Hatch *data) {
         }
         case DRW::ELLIPSE: {
           const auto e2 = static_cast<DRW_Ellipse *>(ent.get());
-          double ang1 = e2->staparam;
-          double ang2 = e2->endparam;
-          if (fabs(ang2 - 2. * M_PI) < 1.0e-10 && fabs(ang1) < 1.0e-10) {
-            ang2 = 0.0;
-          } else {
+          // A clockwise edge stores the complement of its angles, like an arc.
+          const double sta = e2->isccw ? e2->staparam : 2. * M_PI - e2->staparam;
+          const double end = e2->isccw ? e2->endparam : 2. * M_PI - e2->endparam;
+          double ang1 = 0.0;
+          double ang2 = 0.0;
+          if (fabs(fabs(end - sta) - 2. * M_PI) >= 1.0e-10) {
             // convert angle to parameter
-            ang1 = atan(tan(ang1) / e2->ratio);
-            ang2 = atan(tan(ang2) / e2->ratio);
-            if (ang1 < 0) {
-              // quadrant 2 & 4
-              ang1 += M_PI;
-              if (e2->staparam > M_PI) {
-                // quadrant 4
-                ang1 += M_PI;
-              }
-            } else if (e2->staparam > M_PI) {
-              // 3 quadrant
-              ang1 += M_PI;
-            }
-            if (ang2 < 0) {
-              // quadrant 2 & 4
-              ang2 += M_PI;
-              if (e2->endparam > M_PI) {
-                // quadrant 4
-                ang2 += M_PI;
-              }
-            } else if (e2->endparam > M_PI) {
-              // 3 quadrant
-              ang2 += M_PI;
-            }
+            const auto toParameter = [e2](double angle) {
+              angle = RS_Math::correctAngle(angle);
+              return RS_Math::correctAngle(
+                  atan2(sin(angle), e2->ratio * cos(angle)));
+            };
+            ang1 = toParameter(sta);
+            ang2 = toParameter(end);
           }
           e = new RS_Ellipse{hatchLoop,
                              {{e2->basePoint.x, e2->basePoint.y},
@@ -11700,6 +11710,7 @@ bool RS_FilterDXFRW::fileExport(RS_Graphic &g, const QString &file,
   m_dxfLeftOutRawRecords = 0;
   m_writeLeftOut.clear();
   m_shapeLeftOut.clear();
+  m_hatchesLeftOut.clear();
   m_shapeExportDirectory = QFileInfo(file).absoluteDir().canonicalPath();
   m_exportAttribScaleDataLeftOut = 0;
   // What becomes of each block attribute's text is the same for every
@@ -11837,8 +11848,12 @@ bool RS_FilterDXFRW::fileExport(RS_Graphic &g, const QString &file,
       std::uint32_t highWater = 0x2F;
       for (std::uint32_t handle = 1;
            handle <= DRW::DwgPaperSpaceEndBlockEntityHandle; ++handle) {
-        if (isFixedStructuralDwgHandle(handle))
-          m_dwgWriteKnownHandles.insert(handle);
+        if (!isFixedStructuralDwgHandle(handle))
+          continue;
+        m_dwgWriteKnownHandles.insert(handle);
+        if (handle != DRW::DwgNamedObjectsDictionaryHandle &&
+            handle != DRW::DwgAcadGroupDictionaryHandle)
+          m_dwgWriteStructuralHandles.insert(handle);
       }
       m_dwgWriteKnownHandles.insert(DRW::DwgNamedObjectsDictionaryHandle);
       m_dwgWriteKnownHandles.insert(DRW::DwgAcadGroupDictionaryHandle);
@@ -12015,15 +12030,16 @@ bool RS_FilterDXFRW::fileExport(RS_Graphic &g, const QString &file,
       // and every typed reference to it. Colliding raw objects are
       // blocked in writeObjects instead (verbatim bytes cannot be
       // rewritten).
-      auto remapIfColliding = [&](const auto &records,
-                                  bool skipGeneratedDictionaries = false) {
+      auto remapIfColliding = [&](const auto &records) {
         for (const auto &r : records) {
           if (r.handle == 0 || !isFixedStructuralDwgHandle(r.handle))
             continue;
-          if (skipGeneratedDictionaries &&
-              (r.handle == DRW::DwgNamedObjectsDictionaryHandle ||
-               r.handle == DRW::DwgAcadGroupDictionaryHandle))
-            continue;
+          if constexpr (std::is_same_v<
+                            std::decay_t<decltype(r)>,
+                            LC_DwgAdvancedMetadata::DictionaryRecord>) {
+            if (isGeneratedDwgDictionary(md, r))
+              continue;
+          }
           if (m_dwgWriteHandleRemap.count(r.handle) != 0)
             continue;
           const std::uint32_t target = ++highWater;
@@ -12032,7 +12048,7 @@ bool RS_FilterDXFRW::fileExport(RS_Graphic &g, const QString &file,
         }
       };
       remapIfColliding(md.placeholders());
-      remapIfColliding(md.dictionaries(), true);
+      remapIfColliding(md.dictionaries());
       remapIfColliding(md.xrecords());
       remapIfColliding(md.groups());
       remapIfColliding(md.layouts());
@@ -17207,6 +17223,11 @@ QString RS_FilterDXFRW::exportReport() const {
     lines << QStringLiteral("%1 × %2").arg(count).arg(QString::fromStdString(what));
   for (const auto &[what, count] : m_shapeLeftOut)
     lines << QStringLiteral("%1 × %2").arg(count).arg(QString::fromStdString(what));
+  if (!m_hatchesLeftOut.empty()) {
+    lines << QObject::tr("%1 hatch(es) whose boundary cannot be written",
+                         "RS_FilterDXFRW")
+                 .arg(m_hatchesLeftOut.size());
+  }
   if (m_exportAttribScaleDataLeftOut > 0) {
     lines << QObject::tr(
                  "annotation scale or column data of %1 multi-line attribute(s)",
@@ -22078,11 +22099,7 @@ void RS_FilterDXFRW::writeObjects() {
               hasDwgWriteHandleRemap(sourceHandle) &&
               std::any_of(dictionaries.cbegin(), dictionaries.cend(),
                           [sourceHandle](const auto &record) {
-                            return record.handle == sourceHandle &&
-                                   record.handle !=
-                                       DRW::DwgNamedObjectsDictionaryHandle &&
-                                   record.handle !=
-                                       DRW::DwgAcadGroupDictionaryHandle;
+                            return record.handle == sourceHandle;
                           });
           if (isRemappedDictionary) {
             const std::uint32_t outputHandle = remapHandle(sourceHandle);
@@ -23513,9 +23530,7 @@ void RS_FilterDXFRW::writeObjects() {
       for (const auto &record : metadata.dictionaries()) {
         if (record.replayState ==
                 LC_DwgAdvancedMetadata::ReplayState::ReplayAllowed &&
-            record.handle != 0 &&
-            record.handle != DRW::DwgNamedObjectsDictionaryHandle &&
-            record.handle != DRW::DwgAcadGroupDictionaryHandle) {
+            record.handle != 0 && !isGeneratedDwgDictionary(metadata, record)) {
           if (!canWriteDwgDictionaryRecord(metadata, record,
                                            m_dwgW->getVersion())) {
             if (!metadata.hasRawObjectForHandle(record.handle))
@@ -32858,7 +32873,9 @@ std::shared_ptr<DRW_Spline> makeDrwSplineFromRSSpline(const RS_Spline *sp) {
 // so the per-edge layout stays in one place. The container that encloses
 // an RS_Spline is handled by caller lookup: it reaches here as the
 // (chord-flattened or clone-preserving) container `exportLoops()` built.
-void appendHatchLoopEdges(DRW_HatchLoop& loop,
+// Returns false when an edge has a type no boundary path can hold: without it
+// the path would not close.
+bool appendHatchLoopEdges(DRW_HatchLoop& loop,
                           const RS_EntityContainer& source) {
   std::vector<const RS_Entity*> edges;
   for (const RS_Entity* ed :
@@ -32909,22 +32926,32 @@ void appendHatchLoopEdges(DRW_HatchLoop& loop,
       arc->isccw = true;
       loop.objlist.push_back(arc);
     } else if (ed->rtti() == RS2::EntityEllipse) {
-      const auto* el = static_cast<const RS_Ellipse*>(ed);
+      const std::unique_ptr<RS_Ellipse> el{
+          static_cast<RS_Ellipse*>(ed->clone())};
+      if (el->getRatio() > 1.0)
+        el->switchMajorMinor();
       auto ell = std::make_shared<DRW_Ellipse>();
       ell->basePoint.x = el->getCenter().x;
       ell->basePoint.y = el->getCenter().y;
       ell->secPoint.x = el->getMajorP().x;
       ell->secPoint.y = el->getMajorP().y;
       ell->ratio = el->getRatio();
-      double rot = el->getMajorP().angle();
-      double startAng =
-          el->getCenter().angleTo(el->getStartpoint()) - rot;
-      double endAng = el->getCenter().angleTo(el->getEndpoint()) - rot;
-      if (startAng < 0) startAng = M_PI * 2 + startAng;
-      if (endAng < 0) endAng = M_PI * 2 + endAng;
-      ell->staparam = startAng;
-      ell->endparam = endAng;
-      ell->isccw = !el->isReversed();
+      if (!el->isEllipticArc()) {
+        ell->staparam = 0.0;
+        ell->endparam = 2 * M_PI;
+        ell->isccw = true;
+      } else {
+        const double rot = el->getMajorP().angle();
+        double startAng =
+            el->getCenter().angleTo(el->getStartpoint()) - rot;
+        double endAng = el->getCenter().angleTo(el->getEndpoint()) - rot;
+        if (startAng < 0) startAng = M_PI * 2 + startAng;
+        if (endAng < 0) endAng = M_PI * 2 + endAng;
+        // A clockwise edge stores the complement of its angles, like an arc.
+        ell->isccw = !el->isReversed();
+        ell->staparam = ell->isccw ? startAng : 2 * M_PI - startAng;
+        ell->endparam = ell->isccw ? endAng : 2 * M_PI - endAng;
+      }
       loop.objlist.push_back(ell);
     } else if (ed->rtti() == RS2::EntitySplinePoints) {
       loop.objlist.push_back(makeDrwSplineFromSplinePoints(
@@ -32932,8 +32959,11 @@ void appendHatchLoopEdges(DRW_HatchLoop& loop,
     } else if (ed->rtti() == RS2::EntitySpline) {
       loop.objlist.push_back(makeDrwSplineFromRSSpline(
           static_cast<const RS_Spline*>(ed)));
+    } else {
+      return false;
     }
   }
+  return true;
 }
 
 } // namespace
@@ -32956,6 +32986,8 @@ void RS_FilterDXFRW::writeHatch(RS_Hatch *h) {
       in.colcount = in.rowcount = 1;
       in.colspace = in.rowspace = 0.0;
       noteDxfWrite(m_dxfW->writeInsert(&in));
+    } else {
+      m_hatchesLeftOut.insert(h);
     }
     return;
   }
@@ -32968,6 +33000,7 @@ void RS_FilterDXFRW::writeHatch(RS_Hatch *h) {
   if (loops.empty()) {
     RS_DEBUG->print(RS_Debug::D_WARNING,
                     "RS_FilterDXF::writeHatch: Dropping Hatch");
+    m_hatchesLeftOut.insert(h);
     return;
   }
 
@@ -33017,7 +33050,12 @@ void RS_FilterDXFRW::writeHatch(RS_Hatch *h) {
     if (!loop.edges) continue;
     auto lData = std::make_shared<DRW_HatchLoop>(
         LC_HatchDefinitionLines::boundaryPathFlags(loop.depth));
-    appendHatchLoopEdges(*lData, *loop.edges);
+    if (!appendHatchLoopEdges(*lData, *loop.edges)) {
+      RS_DEBUG->print(RS_Debug::D_WARNING,
+                      "RS_FilterDXF::writeHatch: unsupported boundary edge");
+      m_hatchesLeftOut.insert(h);
+      return;
+    }
     lData->update();
     ha.appendLoop(lData);
   }
