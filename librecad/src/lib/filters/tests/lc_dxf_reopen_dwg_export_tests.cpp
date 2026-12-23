@@ -31,19 +31,25 @@
 #include <catch2/generators/catch_generators_range.hpp>
 
 #include <algorithm>
+#include <cmath>
 #include <cctype>
 #include <cstddef>
 #include <filesystem>
 #include <fstream>
 #include <iterator>
+#include <map>
 #include <string>
+#include <vector>
 
 #include <QCoreApplication>
 #include <QString>
 
 #include "lc_dwgadvancedmetadata.h"
+#include "lc_parabola.h"
+#include "rs_ellipse.h"
 #include "rs_filterdxfrw.h"
 #include "rs_graphic.h"
+#include "rs_hatch.h"
 #include "rs_line.h"
 #include "rs_settings.h"
 
@@ -236,5 +242,233 @@ TEST_CASE("a DXF that declares its viewports is saved as DWG",
     CHECK(exportTo(fromDwg, out, dwg.m_type));
 
     std::filesystem::remove(src);
+    std::filesystem::remove(out);
+}
+
+// The example FableCAD ships, written by ezdxf, which numbers the objects its
+// own way: other dictionaries at the handles DWG keeps for the root and for
+// ACAD_GROUP, objects at those of the control objects. Its default
+// MLEADERSTYLE has packed colours. Any of these made every DWG export fail.
+TEST_CASE("The bundled example is saved as DWG and reopened whole",
+          "[dxf][dwg-write][mleaderstyle][example]") {
+    ensureSettings();
+    const Format dwg = GENERATE(from_range(std::begin(kDwgFormats), std::end(kDwgFormats)));
+    CAPTURE(dwg.m_name);
+    const std::string example = std::string(LIBRECAD_SOURCE_DIR) +
+                                "/librecad/support/examples/Conveyor project.dxf";
+    REQUIRE(std::filesystem::exists(example));
+
+    RS_Graphic drawing;
+    drawing.initForNewDocument();
+    REQUIRE(importFrom(drawing, example, RS2::FormatDXFRW));
+    const auto entitiesByType = [](const RS_Graphic& graphic) {
+        std::map<RS2::EntityType, unsigned> counts;
+        for (const RS_Entity* e : graphic)
+            ++counts[e->rtti()];
+        return counts;
+    };
+    REQUIRE(drawing.count() > 100u);
+    REQUIRE(drawing.dwgAdvancedMetadata().mleaderStyles().size() == 1);
+
+    const std::string out = tempPath(std::string("example_") + dwg.m_name + ".dwg");
+    std::filesystem::remove(out);
+    RS_FilterDXFRW exporter;
+    CHECK(exporter.fileExport(drawing, QString::fromStdString(out), dwg.m_type));
+    CHECK(exporter.exportReport().toStdString() == "");
+
+    RS_Graphic reopened;
+    reopened.initForNewDocument();
+    REQUIRE(importFrom(reopened, out, RS2::FormatDWG));
+    CHECK(reopened.count() == drawing.count());
+    CHECK(entitiesByType(reopened) == entitiesByType(drawing));
+    CHECK(reopened.countLayers() == drawing.countLayers());
+    CHECK(reopened.countBlocks() == drawing.countBlocks());
+
+    const auto& before = drawing.dwgAdvancedMetadata();
+    const auto& after = reopened.dwgAdvancedMetadata();
+    // The style is kept, not left out to make the save succeed.
+    REQUIRE(after.mleaderStyles().size() == 1);
+    const auto& style = after.mleaderStyles().front();
+    CHECK(style.description == "Standard");
+    CHECK(style.leaderColor == 0); // ByBlock, 0xC1000000 in the DXF
+    CHECK(style.textColor == 0);
+    CHECK(style.blockColor == 0);
+    CHECK(style.textHeight == before.mleaderStyles().front().textHeight);
+    CHECK(style.textStyleHandle != DRW::NoHandle);
+    CHECK(after.materials().size() == before.materials().size());
+    CHECK(after.mlineStyles().size() == before.mlineStyles().size());
+    CHECK(after.layouts().size() == before.layouts().size());
+    CHECK(after.dictionaryVars().size() == before.dictionaryVars().size());
+    CHECK(after.placeholders().size() == 1);
+
+    // The dictionaries at 0xC and 0xD of the DXF are neither lost nor merged
+    // with the root and ACAD_GROUP of the DWG.
+    const auto& dictionaries = after.dictionaries();
+    const bool layoutsListed = std::any_of(
+        dictionaries.cbegin(), dictionaries.cend(), [](const auto& dictionary) {
+            return std::any_of(dictionary.entries.cbegin(), dictionary.entries.cend(),
+                               [](const auto& entry) { return entry.name == "Layout1"; });
+        });
+    CHECK(layoutsListed);
+
+    // What was read from the DWG can be saved as DWG again.
+    CHECK(exportTo(reopened, out, dwg.m_type));
+    std::filesystem::remove(out);
+}
+
+// An object of a type this program does not know, at the handle of a DWG
+// control object: the dictionary entry is dropped, as at any other handle.
+TEST_CASE("An unknown object at a structural handle does not block the DWG",
+          "[dxf][dwg-write][example]") {
+    ensureSettings();
+    std::ifstream in(std::string(LIBRECAD_SOURCE_DIR) +
+                         "/librecad/support/examples/Conveyor project.dxf",
+                     std::ios::binary);
+    std::string text((std::istreambuf_iterator<char>(in)), std::istreambuf_iterator<char>());
+    text.erase(std::remove(text.begin(), text.end(), '\r'), text.end());
+    const std::string known = "DICTIONARY\n  5\n14\n";
+    const std::size_t at = text.find(known);
+    REQUIRE(at != std::string::npos);
+    text.replace(at, std::string("DICTIONARY").size(), "SOMEOTHEROBJECT");
+
+    const std::string src = tempPath("unknown.dxf");
+    const std::string out = tempPath("unknown.dwg");
+    std::ofstream(src, std::ios::binary) << text;
+    RS_Graphic drawing;
+    drawing.initForNewDocument();
+    REQUIRE(importFrom(drawing, src, RS2::FormatDXFRW));
+    std::filesystem::remove(out);
+    CHECK(exportTo(drawing, out, RS2::FormatDWG2018));
+    RS_Graphic reopened;
+    reopened.initForNewDocument();
+    REQUIRE(importFrom(reopened, out, RS2::FormatDWG));
+    CHECK(reopened.count() == drawing.count());
+    std::filesystem::remove(src);
+    std::filesystem::remove(out);
+}
+
+namespace {
+
+RS_Hatch* onlyHatch(RS_Graphic& graphic) {
+    return graphic.count() == 1u && graphic.firstEntity()->rtti() == RS2::EntityHatch
+               ? static_cast<RS_Hatch*>(graphic.firstEntity())
+               : nullptr;
+}
+
+// A half turn of the same area on the other side of the chord has another
+// centroid, so both are compared.
+void checkSameRegion(const RS_Hatch& actual, const RS_Hatch& expected) {
+    CHECK(std::abs(actual.getTotalArea() - expected.getTotalArea()) < 1e-6);
+    REQUIRE(expected.getCentroid().valid);
+    REQUIRE(actual.getCentroid().valid);
+    CHECK(actual.getCentroid().distanceTo(expected.getCentroid()) < 1e-6);
+}
+
+// Saves the drawing in every DWG version and as DXF, and reopens it.
+void checkHatchSurvives(RS_Graphic& drawing, const RS_Hatch& expected) {
+    std::vector<Format> formats(std::begin(kDwgFormats), std::end(kDwgFormats));
+    formats.push_back({RS2::FormatDXFRW2018, "dxf"});
+    for (const Format& format : formats) {
+        CAPTURE(format.m_name);
+        const bool dxf = format.m_type == RS2::FormatDXFRW2018;
+        const std::string out =
+            tempPath(std::string("ellipse_hatch_") + format.m_name + (dxf ? ".dxf" : ".dwg"));
+        std::filesystem::remove(out);
+        RS_FilterDXFRW exporter;
+        CHECK(exporter.fileExport(drawing, QString::fromStdString(out), format.m_type));
+        // A DXF of another version leaves unrelated objects behind.
+        CHECK_FALSE(exporter.exportReport().contains("hatch"));
+
+        RS_Graphic reopened;
+        reopened.initForNewDocument();
+        REQUIRE(importFrom(reopened, out, dxf ? RS2::FormatDXFRW : RS2::FormatDWG));
+        const RS_Hatch* hatch = onlyHatch(reopened);
+        REQUIRE(hatch != nullptr);
+        checkSameRegion(*hatch, expected);
+        std::filesystem::remove(out);
+    }
+}
+
+} // namespace
+
+// DRW_Ellipse derives from DRW_Line: the DWG writer took an elliptical edge
+// for a line, the boundary did not close and the hatch was gone on reopening.
+TEST_CASE("A hatch bounded by an elliptical arc is saved as DWG and reopened",
+          "[dxf][dwg-write][hatch][hatch-ellipse]") {
+    ensureSettings();
+    const std::string name = GENERATE(as<std::string>{}, "hatch_moments_half_ellipse_10_5.dxf",
+                                      "hatch_moments_half_ellipse_rot30_10_5.dxf");
+    CAPTURE(name);
+    RS_Graphic drawing;
+    drawing.initForNewDocument();
+    REQUIRE(importFrom(drawing,
+                       std::string(LIBRECAD_SOURCE_DIR) +
+                           "/librecad/src/lib/filters/tests/testdata/dxf/" + name,
+                       RS2::FormatDXFRW));
+    const RS_Hatch* hatch = onlyHatch(drawing);
+    REQUIRE(hatch != nullptr);
+    CHECK(std::abs(hatch->getTotalArea() - 3.0 * M_PI) < 1e-6);
+    checkHatchSurvives(drawing, *hatch);
+}
+
+// Not symmetric about the axes, so that a clockwise edge with angles that are
+// not complemented, or angles taken for parameters, gives another region.
+TEST_CASE("An elliptical hatch edge keeps its side in either direction",
+          "[dxf][dwg-write][hatch][hatch-ellipse]") {
+    ensureSettings();
+    const bool reversed = GENERATE(false, true);
+    const double ratio = GENERATE(0.5, 2.0);
+    const bool whole = GENERATE(false, true);
+    CAPTURE(reversed, ratio, whole);
+    RS_Graphic drawing;
+    drawing.initForNewDocument();
+    auto* hatch = new RS_Hatch(&drawing, RS_HatchData(true, 1.0, 0.0, "SOLID"));
+    auto* loop = new RS_EntityContainer(hatch);
+    const double from = whole ? 0.0 : 0.4;
+    const double to = whole ? 0.0 : 2.1;
+    auto* arc = new RS_Ellipse(loop, {{10.0, 5.0}, {3.0, 1.0}, ratio, reversed ? to : from,
+                                      reversed ? from : to, reversed});
+    loop->addEntity(arc);
+    if (!whole)
+        loop->addEntity(new RS_Line(loop, arc->getEndpoint(), arc->getStartpoint()));
+    hatch->addEntity(loop);
+    drawing.addEntity(hatch);
+    hatch->update();
+    // The area between an arc of parameters t1, t2 and its chord.
+    const double sweep = whole ? 2.0 * M_PI : to - from;
+    REQUIRE(std::abs(hatch->getTotalArea() - 0.5 * 10.0 * ratio * (sweep - std::sin(sweep))) <
+            1e-6);
+    checkHatchSurvives(drawing, *hatch);
+}
+
+// An open boundary, or one with an edge no boundary path can hold: the hatch
+// stays behind, and the report says so.
+TEST_CASE("A hatch that cannot be written is reported",
+          "[dxf][dwg-write][hatch][hatch-ellipse]") {
+    ensureSettings();
+    RS_Graphic drawing;
+    drawing.initForNewDocument();
+    auto* hatch = new RS_Hatch(&drawing, RS_HatchData(true, 1.0, 0.0, "SOLID"));
+    auto* loop = new RS_EntityContainer(hatch);
+    const bool parabola = GENERATE(false, true);
+    CAPTURE(parabola);
+    // A single line bounds nothing; with the parabola the boundary closes.
+    loop->addEntity(new RS_Line(loop, RS_Vector(0.0, 0.0), RS_Vector(5.0, 0.0)));
+    if (parabola) {
+        const auto data = LC_ParabolaData::FromEndPointsTangents(
+            {{RS_Vector(5.0, 0.0), RS_Vector(0.0, 0.0)}},
+            {{RS_Vector(-1.0, 1.0), RS_Vector(-1.0, -1.0)}});
+        REQUIRE(data.isValid());
+        loop->addEntity(new LC_Parabola(loop, data));
+    }
+    hatch->addEntity(loop);
+    drawing.addEntity(hatch);
+    hatch->update();
+    REQUIRE(hatch->exportLoops().empty() == !parabola);
+    const auto type = GENERATE(RS2::FormatDWG2018, RS2::FormatDXFRW2018);
+    const std::string out = tempPath("left_out_hatch");
+    RS_FilterDXFRW exporter;
+    CHECK(exporter.fileExport(drawing, QString::fromStdString(out), type));
+    CHECK(exporter.exportReport().toStdString() == "1 hatch(es) whose boundary cannot be written");
     std::filesystem::remove(out);
 }
